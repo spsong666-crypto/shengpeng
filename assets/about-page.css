@@ -1,0 +1,14 @@
+.about-reading{max-width:720px;margin:0 auto;padding:56px 24px 80px}
+.artist-portrait{margin:0 0 44px}
+.artist-portrait img{display:block;width:100%;max-width:360px;height:auto;object-fit:contain}
+.artist-portrait figcaption{display:block;padding:10px 0 0;color:#96918a;font-size:11.5px;line-height:1.4}
+.about-section{margin:0 0 42px}
+.about-section:last-child{margin-bottom:0}
+.about-kicker{margin:0 0 14px;color:#96918a;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase}
+.about-section h1,.about-section h2{margin:0 0 20px;color:#373430;font-weight:400}
+.about-section h1{font-size:25px;line-height:1.4;letter-spacing:-.025em}
+.about-section h2{font-size:20px;line-height:1.4}
+.about-section p:not(.about-kicker){margin:0 0 20px;color:#514e49;font-size:16px;line-height:1.75}
+.about-section p:not(.about-kicker):last-child{margin-bottom:0}
+.about-section.practice{padding-top:4px}
+@media(max-width:800px){.about-reading{padding:36px 20px 80px}.artist-portrait img{max-width:280px}.about-section{margin-bottom:36px}.about-section h1{font-size:23px}}
