@@ -1,0 +1,22 @@
+/* Homepage-only white-box gallery layout. */
+.home .top{height:72px;padding:0 40px}
+.home .top-inner{width:100%;max-width:1200px;height:72px;margin:0 auto;padding:0;display:flex;justify-content:space-between;align-items:center}
+.home .brand{font-size:13.5px;font-weight:500;letter-spacing:.14em}
+.home .top nav{gap:32px}
+.home .top nav a{font-size:12.5px;font-weight:400;letter-spacing:normal;text-transform:none;color:#555}
+.home .top nav a[aria-current=page]{color:#555}
+.home main{max-width:none;margin:0 auto}
+.home .hero{display:flex;flex-direction:column;align-items:center;padding:56px 40px 80px}
+.home .hero figure{display:flex;flex-direction:column;align-items:center;margin:0}
+.home .hero figure>img{max-height:62vh;max-width:720px;width:auto;height:auto;display:block;object-fit:contain;background:transparent;box-shadow:none;border:0;border-radius:0}
+.home .hero figure figcaption.hero-art-caption{display:flex;justify-content:center;align-items:baseline;padding:14px 0 0;margin:0;color:#777;font-size:11.5px;font-weight:400;line-height:1.45;text-align:center}
+.home footer{max-width:1200px;margin:0 auto;padding:0 40px 16px;display:flex;justify-content:center;border:0;color:#888;font-size:11px;text-align:center}
+@media(max-width:767px){
+ .home .top{padding:0 24px}
+ .home .top-inner{height:72px;padding:0}
+ .home .brand{font-size:13.5px;letter-spacing:.14em}
+ .home .hero{padding:32px 24px 80px}
+ .home .hero figure{width:100%}
+ .home .hero figure>img{max-height:58vh;width:auto;max-width:100%;height:auto;display:block;margin:0 auto}
+ .home footer{padding:0 24px 16px}
+}
