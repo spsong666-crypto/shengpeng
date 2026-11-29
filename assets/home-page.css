@@ -7,10 +7,10 @@
 .home .top nav a{padding:0;border:0;font-size:12.5px;font-weight:400;letter-spacing:normal;text-transform:none;color:#555}
 .home .top nav a[aria-current=page]{color:#555}.home .top nav a{white-space:nowrap;flex:0 0 auto}.home .top-inner{min-width:0}
 .home main{max-width:none;margin:0 auto}
-.home .hero{display:flex;flex-direction:column;align-items:center;padding:56px 24px 0}
-.home .hero figure.home-artwork{display:flex;flex-direction:column;align-items:flex-start;width:fit-content;max-width:100%;margin:0}
-.home .artwork-link{display:block;line-height:0;transition:opacity .3s ease}.home .artwork-link:hover{opacity:.92}.home .hero figure> .artwork-link img{max-height:62vh;max-width:720px;width:auto;height:auto;display:block;object-fit:contain;background:transparent;box-shadow:none;border:0;border-radius:0}
-.home .hero figure figcaption.hero-art-caption{display:block;width:min(720px,46.5vh);max-width:100%;padding:12px 0 0;margin:0;color:#767676;font-size:11.5px;font-weight:400;line-height:1.5;text-align:left}.home .hero figure figcaption .caption-row{display:block}.home .hero figure figcaption .caption-year,.home .hero figure figcaption .caption-details{color:#767676}.home .hero figure figcaption .caption-details{white-space:nowrap}.home .hero figure figcaption .artwork-name{font-style:italic;color:#333}
+.home .hero{display:flex;flex-direction:column;align-items:center;padding:56px 24px 0}.home .home-diptych{width:100%;max-width:960px;margin:0 auto;display:flex;justify-content:center;align-items:flex-start;gap:40px}.home .diptych-work{display:flex;flex-direction:column;align-items:flex-start;width:fit-content;max-width:calc((100% - 40px)/2);margin:0}
+
+.home .artwork-link{display:block;line-height:0;transition:opacity .3s ease}.home .artwork-link:hover{opacity:.92}.home .diptych-work .artwork-link img{height:54vh;max-height:520px;width:auto;max-width:100%;display:block;object-fit:contain;background:transparent;border:1px solid rgba(0,0,0,.06);box-shadow:none;border-radius:0}
+.home .diptych-work figcaption.hero-art-caption{display:block;width:100%;max-width:100%;padding:12px 0 0;margin:0;color:#767676;font-size:11.5px;font-weight:400;line-height:1.5;text-align:left}.home .diptych-work figcaption .caption-row{display:block}.home .diptych-work figcaption .caption-year,.home .diptych-work figcaption .caption-details{color:#767676}.home .diptych-work figcaption .caption-details{white-space:nowrap}.home .diptych-work figcaption .artwork-name{font-style:italic;color:#333}
 .home footer{max-width:900px;margin:72px auto 0;padding:0 24px 16px;display:flex;justify-content:center;border:0;color:#888;font-size:11px;text-align:center}
 @media(max-width:767px){
  .home .top{padding:0 24px}
@@ -21,7 +21,7 @@
  .home .toggle{display:block}
  .home .brand{font-size:13.5px;letter-spacing:.14em}
  .home .hero{padding:32px 24px 0}
- .home .hero figure.home-artwork{width:fit-content;max-width:100%}
- .home .hero figure> .artwork-link img{max-height:58vh;width:auto;max-width:100%;height:auto;display:block;margin:0 auto}.home .hero figure figcaption.hero-art-caption{width:min(100%,43.5vh)}
+ .home .home-diptych{flex-direction:column;align-items:center;gap:44px}.home .diptych-work{width:fit-content;max-width:82vw}.home .diptych-work .artwork-link img{width:auto;height:auto;max-width:82vw;max-height:none}
+
  .home footer{padding:0 24px 16px}
 }
