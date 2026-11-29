@@ -7,7 +7,7 @@
   <meta name="description" content="Selected work by Shengpeng Song, an artist based in Germany.">
   <meta name="theme-color" content="#F2F0EB">
   <link rel="stylesheet" href="assets/site.css?v=15">
-  <link rel="stylesheet" href="assets/home-page.css?v=5">
+  <link rel="stylesheet" href="assets/home-page.css?v=6">
 </head>
 <body class="home">
   <header class="top">
@@ -24,25 +24,99 @@
       </nav>
     </div>
   </header>
-  <main>
-    <section class="hero" aria-label="Selected artworks">
-      <div class="home-diptych">
-        <figure class="diptych-work">
-          <a class="artwork-link" href="gallery.html#selected-works" aria-label="View Looking Within in Works">
-            <img src="selected-works/1_4_detail_1.jpg" alt="Looking Within" fetchpriority="high">
-          </a>
-          <figcaption class="hero-art-caption"><span class="caption-row"><span class="artwork-name">Looking Within</span><span class="caption-year">, 2026</span></span><span class="caption-row caption-details">Acrylic on canvas, 30 × 40 cm</span></figcaption>
-        </figure>
-        <figure class="diptych-work">
-          <a class="artwork-link" href="gallery/series/looking-within/" aria-label="View Looking Within II in the Looking Within series">
-            <img src="series/Looking Within_02/looking_within_02_3.jpg" alt="Looking Within II" fetchpriority="high">
-          </a>
-          <figcaption class="hero-art-caption"><span class="caption-row"><span class="artwork-name">Looking Within II</span><span class="caption-year">, 2026</span></span><span class="caption-row caption-details">Acrylic on canvas, 50 × 70 cm</span></figcaption>
-        </figure>
-      </div>
+  <main class="home-main">
+    <section class="selected-grid" aria-label="Selected works">
+      <figure class="work-card">
+        <a class="artwork-link" href="gallery.html#selected-works" data-title="Looking Within I" data-size="30 × 40 cm" data-images='["1.jpg","1_2.jpg","1_3_side.jpg","1_4_detail_1.jpg","1_5_detail_2.jpg"]' aria-label="View Looking Within I artwork details">
+          <img src="selected-works/1.jpg" alt="Looking Within I" fetchpriority="high" decoding="async">
+        </a>
+        <figcaption class="work-caption"><span class="caption-row"><span class="artwork-name">Looking Within I</span><span class="caption-year">, 2026</span></span><span class="caption-row caption-details">Acrylic on canvas, 30 × 40 cm</span></figcaption>
+      </figure>
+      <figure class="work-card">
+        <a class="artwork-link" href="gallery.html#selected-works" data-title="The Shared Void III" data-size="50 × 70 cm" data-images='["2.jpg","2_2.jpg","2_3_side.jpg","2_4_detail_1.jpg","2_5_detail_2.jpg"]' aria-label="View The Shared Void III artwork details">
+          <img src="selected-works/2.jpg" alt="The Shared Void III" loading="lazy" decoding="async">
+        </a>
+        <figcaption class="work-caption"><span class="caption-row"><span class="artwork-name">The Shared Void III</span><span class="caption-year">, 2026</span></span><span class="caption-row caption-details">Acrylic on canvas, 50 × 70 cm</span></figcaption>
+      </figure>
+      <figure class="work-card">
+        <a class="artwork-link" href="gallery.html#selected-works" data-title="A Quiet Presence II" data-size="50 × 50 cm" data-images='["3.jpg","3_2_side.jpg","3_3_detail_1.jpg","3_4_detail_2.jpg"]' aria-label="View A Quiet Presence II artwork details">
+          <img src="selected-works/3.jpg" alt="A Quiet Presence II" loading="lazy" decoding="async">
+        </a>
+        <figcaption class="work-caption"><span class="caption-row"><span class="artwork-name">A Quiet Presence II</span><span class="caption-year">, 2026</span></span><span class="caption-row caption-details">Acrylic on canvas, 50 × 50 cm</span></figcaption>
+      </figure>
+      <figure class="work-card">
+        <a class="artwork-link" href="gallery.html#selected-works" data-title="A Quiet Presence I" data-size="50 × 70 cm" data-images='["4.jpg","4_2_side.jpg","4_3_detail_1.jpg","4_4_detail_2.jpg"]' aria-label="View A Quiet Presence I artwork details">
+          <img src="selected-works/4.jpg" alt="A Quiet Presence I" loading="lazy" decoding="async">
+        </a>
+        <figcaption class="work-caption"><span class="caption-row"><span class="artwork-name">A Quiet Presence I</span><span class="caption-year">, 2026</span></span><span class="caption-row caption-details">Acrylic on canvas, 50 × 70 cm</span></figcaption>
+      </figure>
+      <figure class="work-card">
+        <a class="artwork-link" href="gallery.html#selected-works" data-title="Embrace I" data-size="50 × 50 cm" data-images='["5.jpg","5_2_restored.jpg","5_3_side.jpg","5_4_detail.jpg"]' aria-label="View Embrace I artwork details">
+          <img src="selected-works/5.jpg" alt="Embrace I" loading="lazy" decoding="async">
+        </a>
+        <figcaption class="work-caption"><span class="caption-row"><span class="artwork-name">Embrace I</span><span class="caption-year">, 2026</span></span><span class="caption-row caption-details">Acrylic on canvas, 50 × 50 cm</span></figcaption>
+      </figure>
+      <figure class="work-card">
+        <a class="artwork-link" href="gallery.html#selected-works" data-title="Embrace II" data-size="50 × 50 cm" data-images='["6.jpg","6_2_side.jpg","6_3_detail_1.jpg","6_4_detail_2.jpg"]' aria-label="View Embrace II artwork details">
+          <img src="selected-works/6.jpg" alt="Embrace II" loading="lazy" decoding="async">
+        </a>
+        <figcaption class="work-caption"><span class="caption-row"><span class="artwork-name">Embrace II</span><span class="caption-year">, 2026</span></span><span class="caption-row caption-details">Acrylic on canvas, 50 × 50 cm</span></figcaption>
+      </figure>
+      <figure class="work-card">
+        <a class="artwork-link" href="gallery.html#selected-works" data-title="Field of Rest I" data-size="50 × 50 cm" data-images='["7.jpg","7_2_side.jpg","7_3_detail.jpg"]' aria-label="View Field of Rest I artwork details">
+          <img src="selected-works/7.jpg" alt="Field of Rest I" loading="lazy" decoding="async">
+        </a>
+        <figcaption class="work-caption"><span class="caption-row"><span class="artwork-name">Field of Rest I</span><span class="caption-year">, 2026</span></span><span class="caption-row caption-details">Acrylic on canvas, 50 × 50 cm</span></figcaption>
+      </figure>
+      <figure class="work-card">
+        <a class="artwork-link" href="gallery.html#selected-works" data-title="Field of Rest IV" data-size="50 × 50 cm" data-images='["8.jpg","8_2_side.jpg","8_3_detail_1.jpg","8_4_detail_2.jpg"]' aria-label="View Field of Rest IV artwork details">
+          <img src="selected-works/8.jpg" alt="Field of Rest IV" loading="lazy" decoding="async">
+        </a>
+        <figcaption class="work-caption"><span class="caption-row"><span class="artwork-name">Field of Rest IV</span><span class="caption-year">, 2026</span></span><span class="caption-row caption-details">Acrylic on canvas, 50 × 50 cm</span></figcaption>
+      </figure>
+      <figure class="work-card">
+        <a class="artwork-link" href="gallery.html#selected-works" data-title="Field of Rest III" data-size="50 × 50 cm" data-images='["9.jpg","9_2_side.jpg","9_3_detail_1.jpg","9_4_detail_2.jpg"]' aria-label="View Field of Rest III artwork details">
+          <img src="selected-works/9.jpg" alt="Field of Rest III" loading="lazy" decoding="async">
+        </a>
+        <figcaption class="work-caption"><span class="caption-row"><span class="artwork-name">Field of Rest III</span><span class="caption-year">, 2026</span></span><span class="caption-row caption-details">Acrylic on canvas, 50 × 50 cm</span></figcaption>
+      </figure>
+      <figure class="work-card">
+        <a class="artwork-link" href="gallery.html#selected-works" data-title="Among Us I" data-size="50 × 70 cm" data-images='["10.jpg","10_2.jpg","10_3_side.jpg","10_4_detail_1.jpg","10_5_detail_2.jpg","10_6_detail_3.jpg"]' aria-label="View Among Us I artwork details">
+          <img src="selected-works/10.jpg" alt="Among Us I" loading="lazy" decoding="async">
+        </a>
+        <figcaption class="work-caption"><span class="caption-row"><span class="artwork-name">Among Us I</span><span class="caption-year">, 2026</span></span><span class="caption-row caption-details">Acrylic on canvas, 50 × 70 cm</span></figcaption>
+      </figure>
+      <figure class="work-card">
+        <a class="artwork-link" href="gallery.html#selected-works" data-title="Stillness IV" data-size="50 × 70 cm" data-images='["11.jpg","11_2_side.jpg","11_3_detail_1.jpg","11_4_detail_2.jpg"]' aria-label="View Stillness IV artwork details">
+          <img src="selected-works/11.jpg" alt="Stillness IV" loading="lazy" decoding="async">
+        </a>
+        <figcaption class="work-caption"><span class="caption-row"><span class="artwork-name">Stillness IV</span><span class="caption-year">, 2026</span></span><span class="caption-row caption-details">Acrylic on canvas, 50 × 70 cm</span></figcaption>
+      </figure>
+      <figure class="work-card">
+        <a class="artwork-link" href="gallery.html#selected-works" data-title="Stillness I" data-size="50 × 70 cm" data-images='["12.jpg","12_2.jpg","12_3 side.jpg","12_4_detail_1.jpg","12_5_detail_2.jpg","12_6_detail_3.jpg"]' aria-label="View Stillness I artwork details">
+          <img src="selected-works/12.jpg" alt="Stillness I" loading="lazy" decoding="async">
+        </a>
+        <figcaption class="work-caption"><span class="caption-row"><span class="artwork-name">Stillness I</span><span class="caption-year">, 2026</span></span><span class="caption-row caption-details">Acrylic on canvas, 50 × 70 cm</span></figcaption>
+      </figure>
     </section>
+    <a class="archive-link" href="gallery.html#archive">View Full Archive →</a>
+    <dialog id="detail">
+      <button class="close" aria-label="Close">×</button>
+      <div class="detail-image"><div class="gallery-viewport" aria-label="Artwork images"><div class="gallery-track"></div></div><div class="gallery-controls"><div class="thumbs" aria-label="Choose artwork image"></div><span class="gallery-count" aria-live="polite"></span></div></div>
+      <div class="detail-copy"><p class="eyebrow">Artwork</p><h2 class="work-title"></h2><p class="description">Artwork details</p><a class="link" href="contact.html">Enquire about this work ↗</a></div>
+    </dialog>
   </main>
   <footer><span>© 2026 Shengpeng Song. All rights reserved.</span></footer>
+  <script src="assets/gallery.js?v=16" defer></script>
   <script src="assets/site.js" defer></script>
+  <script>
+    document.querySelectorAll(".work-card .artwork-link").forEach(link => {
+      link.addEventListener("click", event => {
+        event.preventDefault();
+        const images = JSON.parse(link.dataset.images);
+        window.openArtworkDetail(images, file => "selected-works/" + encodeURIComponent(file), link.dataset.title, {year:"2026", medium:"Acrylic on Canvas", size:link.dataset.size});
+      });
+    });
+  </script>
 </body>
 </html>
