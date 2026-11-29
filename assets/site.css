@@ -118,3 +118,7 @@
 
 /* Slightly lower the mobile artwork stage background brightness. */
 @media(max-width:800px){dialog#detail .detail-image{background:#dedbd5}}
+
+.home .hero figure .hero-art-caption{display:grid;justify-items:start;gap:2px;padding-top:12px;font-size:12px;line-height:1.45;color:var(--muted)}
+.home .hero figure .hero-art-caption .artwork-name{font-size:13px;color:#514e49}
+@media(max-width:480px){.home .hero figure .hero-art-caption{font-size:11px}.home .hero figure .hero-art-caption .artwork-name{font-size:12px}}
