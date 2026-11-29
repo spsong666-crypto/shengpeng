@@ -2,8 +2,9 @@
 .home .top{height:72px;padding:0 40px}
 .home .top-inner{width:100%;max-width:1200px;height:72px;margin:0 auto;padding:0;display:flex;justify-content:space-between;align-items:center}
 .home .brand{font-size:13.5px;font-weight:500;letter-spacing:.14em}
-.home .top nav{gap:32px}
-.home .top nav a{font-size:12.5px;font-weight:400;letter-spacing:normal;text-transform:none;color:#555}
+.home .top nav{display:flex;position:static;align-items:center;flex-direction:row;gap:32px;padding:0;background:transparent;border:0}
+.home .toggle{display:none}
+.home .top nav a{padding:0;border:0;font-size:12.5px;font-weight:400;letter-spacing:normal;text-transform:none;color:#555}
 .home .top nav a[aria-current=page]{color:#555}
 .home main{max-width:none;margin:0 auto}
 .home .hero{display:flex;flex-direction:column;align-items:center;padding:56px 40px 80px}
@@ -14,6 +15,10 @@
 @media(max-width:767px){
  .home .top{padding:0 24px}
  .home .top-inner{height:72px;padding:0}
+ .home .top nav{display:none}
+ .home .top nav.open{display:flex;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:10px 24px 25px;background:var(--bg);border-bottom:1px solid var(--line)}
+ .home .top nav.open a{padding:14px 0;border-bottom:1px solid var(--line)}
+ .home .toggle{display:block}
  .home .brand{font-size:13.5px;letter-spacing:.14em}
  .home .hero{padding:32px 24px 80px}
  .home .hero figure{width:100%}
