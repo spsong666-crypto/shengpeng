@@ -26,3 +26,9 @@
  .gallery .archive-panel{padding-top:48px}
  .gallery .grid{grid-template-columns:1fr;row-gap:52px}
 }
+
+.gallery #archive-grid{display:flex;justify-content:center}
+.gallery #archive-grid .card{width:calc((100% - 96px)/3)}
+.gallery .archive-date{color:#1C1C1B}
+@media(min-width:600px) and (max-width:899px){.gallery #archive-grid .card{width:calc((100% - 40px)/2)}}
+@media(max-width:599px){.gallery #archive-grid .card{width:100%}}
