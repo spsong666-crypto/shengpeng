@@ -22,3 +22,18 @@
  .nav-submenu{position:static;min-width:0;box-shadow:none;border:0;border-left:1px solid var(--line);margin-left:8px;padding:2px 0}
  .top nav .nav-submenu a{padding:10px 14px}
 }
+
+/* Archive opens a compact year selector beneath its navigation item. */
+.top nav .archive-dropdown,.home .top nav .archive-dropdown{position:relative}
+.top nav .archive-trigger,.home .top nav .archive-trigger{appearance:none;list-style:none;padding:0;border:0;background:transparent;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:400;letter-spacing:.04em;text-transform:none;color:#555553;white-space:nowrap;cursor:pointer}
+.top nav .archive-trigger::-webkit-details-marker,.home .top nav .archive-trigger::-webkit-details-marker{display:none}
+.top nav .archive-trigger::marker,.home .top nav .archive-trigger::marker{content:""}
+.top nav .archive-trigger:hover,.top nav .archive-trigger:focus-visible,.home .top nav .archive-trigger:hover,.home .top nav .archive-trigger:focus-visible{color:#1C1C1B}
+.top nav .archive-dropdown[open]>.nav-submenu,.home .top nav .archive-dropdown[open]>.nav-submenu{display:grid}
+.top nav .archive-dropdown .nav-submenu,.home .top nav .archive-dropdown .nav-submenu{left:-12px;min-width:0;width:132px;padding:8px}
+.top nav .archive-dropdown .nav-submenu a,.home .top nav .archive-dropdown .nav-submenu a{display:flex;min-height:42px;align-items:center;justify-content:center;margin:2px;padding:8px 10px;border:1px solid var(--line);text-align:center;white-space:nowrap}
+@media(max-width:800px){
+ .top nav .archive-trigger,.home .top nav .archive-trigger{display:block;width:100%;padding:14px 0;border-bottom:1px solid var(--line);text-align:left}
+ .top nav .archive-dropdown .nav-submenu,.home .top nav .archive-dropdown .nav-submenu{position:static;width:100%;min-width:0;left:auto;margin-left:8px;padding:2px 0;box-shadow:none;border:0;border-left:1px solid var(--line)}
+ .top nav .archive-dropdown .nav-submenu a,.home .top nav .archive-dropdown .nav-submenu a{justify-content:flex-start;margin:0 0 0 8px;padding:10px 12px;border:0;text-align:left}
+}
