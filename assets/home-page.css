@@ -1,26 +1,26 @@
 /* Homepage Selected Works grid and editorial intro. */
 .home .top{width:100%;max-width:1080px;height:72px;margin:0 auto;padding:0 32px;border:0;background:var(--bg)}
 .home .top-inner{width:100%;max-width:none;height:72px;margin:0;padding:0;display:flex;justify-content:space-between;align-items:center;min-width:0}
-.home .brand{font-size:13.5px;font-weight:500;letter-spacing:.14em}
+.home .brand{font-family:Arial,Helvetica,sans-serif;font-size:13.5px;font-weight:500;letter-spacing:.15em;text-transform:uppercase;color:#1C1C1B}
 .home .top nav{display:flex;position:static;align-items:center;flex-direction:row;gap:28px;padding:0;background:transparent;border:0}
 .home .toggle{display:none}
-.home .top nav a{padding:0;border:0;font-size:12.5px;font-weight:400;letter-spacing:normal;text-transform:none;color:#555;white-space:nowrap;flex:0 0 auto}
-.home .top nav a[aria-current=page]{color:#555}
+.home .top nav a{padding:0;border:0;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:400;letter-spacing:.04em;text-transform:none;color:#555553;white-space:nowrap;flex:0 0 auto}
+.home .top nav a[aria-current=page],.home .top nav a:hover,.home .top nav a:focus-visible{color:#1C1C1B}
 .home main.home-main{max-width:none;margin:0 auto}
 .home .editorial-intro{box-sizing:border-box;width:100%;max-width:1080px;margin:0 auto;padding:64px 32px 72px;border-bottom:1px solid rgba(28,28,27,.08);display:flex;justify-content:space-between;align-items:flex-end;gap:48px}
-.home .editorial-thesis{max-width:600px;margin:0;font-family:Georgia,'Times New Roman',serif;font-size:20px;line-height:1.6;color:#1C1C1B;font-weight:400}
-.home .editorial-index{flex:0 0 auto;text-align:right;font-size:11px;letter-spacing:.1em;line-height:1.8;color:#6E6E6A;text-transform:uppercase}
+.home .editorial-thesis{max-width:600px;margin:0;font-family:Georgia,'Times New Roman',serif;font-size:21px;line-height:1.6;color:#1C1C1B;font-weight:400;letter-spacing:-.01em}
+.home .editorial-index{flex:0 0 auto;text-align:right;font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:.1em;line-height:1.8;color:#6E6E6A;text-transform:uppercase}
 .home .editorial-index span{display:block;white-space:nowrap}
 .home .selected-grid{width:100%;max-width:1080px;margin:0 auto;padding:0 32px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:48px;row-gap:80px;align-items:end}
 .home .work-card{min-width:0;margin:0;display:flex;flex-direction:column;align-items:stretch}
 .home .artwork-link{display:block;width:100%;line-height:0;transition:opacity .3s ease}
 .home .artwork-link:hover,.home .artwork-link:focus-visible{opacity:.92}
 .home .work-card .artwork-link img{width:100%;height:auto;display:block;object-fit:contain;background:transparent;border:1px solid rgba(0,0,0,.06);box-shadow:none;border-radius:0}
-.home .work-card figcaption.work-caption{display:block;width:100%;max-width:100%;padding:12px 0 0;margin:0;color:#666666;font-size:11.5px;font-weight:400;line-height:1.5;text-align:left}
+.home .work-card figcaption.work-caption{display:block;width:100%;max-width:100%;padding:12px 0 0;margin:0;color:#6E6E6A;font-size:11.5px;font-weight:400;line-height:1.5;text-align:left}
 .home .work-caption .caption-row{display:block}
-.home .work-caption .caption-year,.home .work-caption .caption-details{color:#666666}
+.home .work-caption .caption-year,.home .work-caption .caption-details{color:#6E6E6A}
 .home .work-caption .caption-details{white-space:nowrap}
-.home .work-caption .artwork-name{font-style:italic;color:#2B2B2B}
+.home .work-caption .artwork-name{font-style:italic;color:#1C1C1B}
 .home .archive-link{display:block;width:max-content;max-width:calc(100% - 48px);margin:80px auto 0;color:#555;font-size:12px;line-height:1.5}
 .home footer{max-width:1080px;margin:64px auto 0;padding:0 32px 24px;display:flex;justify-content:center;border:0;color:#888;font-size:11px;text-align:center}
 @media(min-width:600px) and (max-width:899px){
@@ -35,7 +35,8 @@
  .home .top nav.open{display:flex;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:10px 24px 25px;background:var(--bg);border-bottom:1px solid var(--line)}
  .home .top nav.open a{padding:14px 0;border-bottom:1px solid var(--line)}
  .home .toggle{display:block;border:0;background:transparent;padding:10px}
- .home .brand{font-size:13.5px;letter-spacing:.14em}
+ .home .brand{font-size:13.5px;letter-spacing:.15em}
+ .home .editorial-thesis{font-size:18px}
 }
 @media(max-width:599px){
  .home .editorial-intro{padding-left:24px;padding-right:24px;flex-direction:column;align-items:flex-start;gap:24px}
