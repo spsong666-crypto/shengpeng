@@ -1,5 +1,24 @@
-/* Use one horizontal anchor for the shared Header on every page. */
+/* Shared horizontal alignment for site headers. */
 .home .top-inner,.gallery .top-inner,.about .top-inner,.contact-page .top-inner{padding-inline:clamp(20px,4vw,56px)}
 
-/* Keep the Contact details aligned with that page's title instead of inset farther. */
-body.contact-page main > .contact{padding-inline:clamp(20px,6vw,90px)}
+/* Keep the same compact header and navigation on every page. */
+.top,.home .top{box-sizing:border-box;width:100%;max-width:1080px;height:72px;margin:0 auto;padding:0 32px;border:0;background:var(--bg);display:block}
+.top-inner,.home .top-inner{width:100%;max-width:none;height:72px;margin:0;padding:0;display:flex;justify-content:space-between;align-items:center;min-width:0}
+.brand,.home .brand{font-family:Arial,Helvetica,sans-serif;font-size:13.5px;font-weight:500;letter-spacing:.15em;text-transform:uppercase;color:#1C1C1B}
+.top nav,.home .top nav{display:flex;position:static;align-items:center;flex-direction:row;gap:28px;padding:0;background:transparent;border:0}
+.toggle,.home .toggle{display:none}
+.top nav a,.home .top nav a{padding:0;border:0;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:400;letter-spacing:.04em;text-transform:none;color:#555553;white-space:nowrap;flex:0 0 auto}
+.top nav a[aria-current=page],.home .top nav a[aria-current=page],.top nav a:hover,.home .top nav a:hover,.top nav a:focus-visible,.home .top nav a:focus-visible{color:#1C1C1B}
+@media(max-width:800px){
+ .top,.home .top{height:72px;padding:0 24px}
+ .top-inner,.home .top-inner{height:72px}
+ .brand,.home .brand{font-size:13.5px;letter-spacing:.15em}
+ .toggle,.home .toggle{display:block;border:0;background:transparent;padding:10px}
+ .top nav,.home .top nav{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:10px 24px 25px;background:var(--bg);border-bottom:1px solid var(--line)}
+ .top nav.open,.home .top nav.open{display:flex}
+ .top nav a,.home .top nav a{padding:14px 0;border-bottom:1px solid var(--line)}
+ .nav-dropdown{width:100%;display:flex;flex-direction:column;align-items:stretch}
+ .nav-dropdown>a{display:block;padding:14px 0;border-bottom:1px solid var(--line)}
+ .nav-submenu{position:static;min-width:0;box-shadow:none;border:0;border-left:1px solid var(--line);margin-left:8px;padding:2px 0}
+ .top nav .nav-submenu a{padding:10px 14px}
+}
