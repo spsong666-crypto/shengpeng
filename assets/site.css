@@ -122,3 +122,53 @@
 .home .hero figure .hero-art-caption{display:grid;justify-items:start;gap:2px;padding-top:12px;font-size:12px;line-height:1.45;color:var(--muted)}
 .home .hero figure .hero-art-caption .artwork-name{font-size:13px;color:#514e49}
 @media(max-width:480px){.home .hero figure .hero-art-caption{font-size:11px}.home .hero figure .hero-art-caption .artwork-name{font-size:12px}}
+
+/* P0: footer nav, positioning line, contact enquiries, legal drafts, archive anchor */
+footer{flex-wrap:wrap;align-items:baseline}
+.footer-nav{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:11px;color:var(--muted)}
+.footer-nav a:hover,.footer-nav a:focus-visible{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.home footer{flex-direction:column;align-items:center;gap:10px}
+.positioning-line{max-width:1080px;margin:0 auto;padding:28px 32px 0;font-size:12px;letter-spacing:.04em;color:#6E6E6A}
+.about-reading .positioning-line{padding:0 0 28px}
+@media(max-width:599px){.positioning-line{padding-left:24px;padding-right:24px}.about-reading .positioning-line{padding-left:0;padding-right:0}}
+.enquiry-heading{margin-top:36px}
+.enquiry-list{list-style:none;margin:0;padding:0;display:grid;gap:14px;font-size:15px}
+.enquiry-list a{border-bottom:1px solid var(--line);padding-bottom:3px}
+.enquiry-list a:hover,.enquiry-list a:focus-visible{color:#111;border-bottom-color:currentColor}
+#archive{scroll-margin-top:96px}
+.legal-draft{max-width:720px;margin:0 auto;padding:56px 24px 90px}
+.legal-draft h1{font-size:clamp(30px,4vw,44px);font-weight:400;letter-spacing:-.03em;margin-bottom:18px}
+.legal-draft .draft-notice{border:1px solid var(--line);padding:16px 18px;color:#514e49;background:var(--surface);margin-bottom:34px}
+.legal-draft h2{font-size:18px;font-weight:500;margin:30px 0 10px}
+.legal-draft p,.legal-draft li{color:#514e49;line-height:1.75}
+.legal-draft ul{padding-left:20px}
+
+/* Phase 2: work pages, gallery intro/filter, CV, enquiry & German draft pages */
+.work-main,.simple-main{max-width:1080px;margin:0 auto;padding:40px 32px 80px}
+.work-main .back-link,.simple-main .back-link{font-size:12px;color:#6E6E6A}
+.work-heading{margin:36px 0 48px}
+.work-heading h1{font-size:clamp(30px,4vw,44px);font-weight:400;letter-spacing:-.03em;margin:10px 0 14px}
+.work-heading .eyebrow a{color:inherit}
+.work-meta{color:#514e49;line-height:1.7;margin:0 0 6px}
+.work-figure{margin:0 0 56px}
+.work-figure img{display:block;width:100%;height:auto;object-fit:contain;background:var(--surface)}
+.work-figure figcaption{padding-top:10px;font-size:11.5px;color:#96918a}
+.work-prev-next{display:flex;justify-content:space-between;gap:24px;border-top:1px solid var(--line);padding-top:24px;font-size:14px}
+.simple-main{max-width:720px}
+.simple-main h1{font-size:clamp(30px,4vw,44px);font-weight:400;letter-spacing:-.03em;margin:12px 0 24px}
+.simple-main h2{font-size:19px;font-weight:500;margin:36px 0 12px}
+.simple-main p,.simple-main li{color:#514e49;line-height:1.75}
+.simple-main ul{padding-left:20px}
+.gallery-intro{box-sizing:border-box;width:100%;max-width:1080px;margin:0 auto;padding:56px 32px 0}
+.gallery-intro h1{font-size:clamp(32px,4vw,48px);font-weight:400;letter-spacing:-.03em;margin:0 0 16px}
+.gallery-intro>p{max-width:640px;color:#514e49;line-height:1.75;margin:0 0 28px}
+.series-filter{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 8px}
+.series-filter button{background:none;border:0;border-bottom:1px solid transparent;padding:2px 0;font:inherit;font-size:13px;color:#6E6E6A;cursor:pointer}
+.series-filter button[aria-pressed="true"]{color:#111;border-bottom-color:currentColor}
+.series-links{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;color:#96918a;margin-top:14px}
+.series-links a:hover{text-decoration:underline;text-underline-offset:3px}
+.cv-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.cv-list li{color:#514e49;line-height:1.7}
+.cv-list .cv-label{display:block;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:#96918a;margin-bottom:2px}
+dialog#detail .work-page-link{display:block;margin-top:14px;font-size:13px;color:#6E6E6A}
+@media(max-width:599px){.work-main,.simple-main{padding-left:24px;padding-right:24px}.gallery-intro{padding-left:24px;padding-right:24px}}
