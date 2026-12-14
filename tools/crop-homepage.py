@@ -5,7 +5,10 @@ For each source below, writes the full-resolution crop to
 assets/crop/<source path> plus responsive variants
 assets/crop/<stem>-800.jpg / -1600.jpg (tier skipped when the crop is not
 wider). Originals are never modified; work pages and the lightbox keep
-using them. index.html and de/index.html reference the crop variants.
+using them. index.html and de/index.html reference the crop variants,
+except Field of Rest IV: its homepage card uses the full-frame
+selected-works/8_3_detail_1.jpg optimized variants instead (artist's
+choice, 2026-12-14); the crop below still serves gallery/series cards.
 
 Crop boxes (left, top, right, bottom) were detected from the wall mask
 (light, low-saturation pixels) and inset a few px to drop the canvas

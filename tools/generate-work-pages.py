@@ -222,18 +222,13 @@ def selected_cards() -> str:
                                   gallery_js, re.S).group(1))
     sizes = json.loads(re.search(r"const workSizes=(\[.*?\]);const url",
                                  gallery_js, re.S).group(1))
-    # Card covers stay as cropped; detail order in gallery.js may differ
-    # (Field of Rest IV detail leads with the cropped front view, but its
-    # card cover remains the original front photo's crop).
-    cover_overrides = {"Field of Rest IV": "selected-works/8.jpg"}
     cards = []
     for i, images in enumerate(works):
         title = titles[i]
         series = next((n for n in SERIES_NAMES if title.startswith(n)), "")
         cards.append(card_html(
             "", title, series, "2026", "Acrylic on canvas", sizes[i],
-            "selected-works/", images,
-            cover_overrides.get(title, f"selected-works/{images[0]}"),
+            "selected-works/", images, f"selected-works/{images[0]}",
             f"{title}, 2026, Acrylic on canvas — front view",
             "eager" if i < 3 else "lazy",
             caption_html(title, "2026", "Acrylic on canvas", sizes[i])))
