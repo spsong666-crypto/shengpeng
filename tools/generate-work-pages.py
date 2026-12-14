@@ -60,9 +60,9 @@ CARD_SIZES = "(max-width: 599px) calc(100vw - 48px), (max-width: 899px) 45vw, 32
 
 # Gallery (Works) card cover overrides by artwork title: the artist found
 # the background beside the head in Field of Rest IV's cropped front photo
-# unclean, so its Selected + Archive cards use the full-frame detail image
-# instead (same as the homepage card). Series-page cards keep the crop;
-# detail views/modal order are unaffected.
+# unclean, so its Selected, Archive and series-page cards use the full-frame
+# detail image instead (same as the homepage card). Detail views/modal
+# order are unaffected.
 GALLERY_CARD_COVER_OVERRIDES = {
     "Field of Rest IV": "selected-works/8_3_detail_1.jpg",
 }
@@ -281,7 +281,9 @@ def series_cards(group) -> str:
             prefix, title, group["title"], year,
             work.get("medium") or "Acrylic on canvas", work.get("size", ""),
             f"series/{work['folder']}/", work["images"],
-            f"series/{work['folder']}/{work['cover']}", title, "lazy", label))
+            GALLERY_CARD_COVER_OVERRIDES.get(
+                title, f"series/{work['folder']}/{work['cover']}"),
+            title, "lazy", label))
     return "".join(cards)
 
 
