@@ -1,0 +1,39 @@
+/* Shared geometry for text pages (About / Contact / Editions / Interiors).
+   Outer container matches the header and homepage exactly: 1080px,
+   32px inline padding, so content edges align with logo and nav.
+   Inside, a 300px + 76px + 640px column rhythm keeps reading lines
+   comfortable instead of stretching across the full container. */
+.about-reading,.contact-main,.simple-main{
+  box-sizing:border-box;width:100%;max-width:1080px;margin:0 auto;
+  padding:64px 32px 96px;
+}
+
+/* About: portrait/positioning aside left, reading column right. */
+.about-reading{display:grid;grid-template-columns:300px minmax(0,640px);column-gap:76px;align-items:start}
+.about-aside{position:sticky;top:96px}
+.about-reading .artist-portrait{margin:0 0 24px}
+.about-reading .artist-portrait img{max-width:300px}
+.about-reading .positioning-line{max-width:none;margin:0;padding:0;line-height:1.7}
+.about-body{min-width:0}
+.about-body .about-section:last-child{margin-bottom:0}
+
+/* Contact: mirror of the About rhythm — wide column left, aside right. */
+.contact-main .page-title{padding:0;max-width:640px}
+.contact-main .page-title h1{margin-bottom:20px}
+.contact-main .contact{
+  padding:56px 0 0;display:grid;
+  grid-template-columns:minmax(0,640px) 300px;column-gap:76px;align-items:start;
+}
+.contact-main .enquiry-heading{margin-top:36px}
+
+/* Editions / Interiors: same container, text kept to a reading measure. */
+.simple-main{padding-top:64px}
+.simple-main>*{max-width:680px}
+
+@media(max-width:800px){
+  .about-reading,.contact-main,.simple-main{padding:40px 24px 72px}
+  .about-reading{grid-template-columns:minmax(0,1fr);row-gap:40px}
+  .about-aside{position:static}
+  .about-reading .artist-portrait img{max-width:min(360px,100%)}
+  .contact-main .contact{grid-template-columns:minmax(0,1fr);row-gap:42px;padding-top:44px}
+}
