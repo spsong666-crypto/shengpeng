@@ -31,7 +31,7 @@ CROPS = {
     "selected-works/5_2_restored.jpg": (622, 669, 3364, 3402),  # Embrace I
     "series/Embrace_02/embrace_02_1.jpg": (310, 339, 1173, 1191),
     "series/Field of Rest_01/field_of_rest_01_1.jpg": (427, 419, 1612, 1603),
-    "series/Field of Rest_04/field_of_rest_04_1.jpg": (499, 485, 1543, 1534),
+    "series/Field of Rest_04/field_of_rest_04_1.jpg": (496, 484, 1539, 1530),
     "series/Field of Rest_03/field_of_rest_03_1.jpg": (473, 491, 1504, 1526),
     "selected-works/10_2.jpg": (262, 227, 1749, 1290),          # Among Us I
     "series/Stillness_04/stillness_04_1.jpg": (353, 470, 1140, 1565),
