@@ -1,0 +1,591 @@
+{
+ "selected-works/1.jpg": {
+  "box": [
+   393,
+   533,
+   1080,
+   1452
+  ],
+  "height": 919,
+  "variants": [],
+  "width": 687
+ },
+ "selected-works/10.jpg": {
+  "box": [
+   450,
+   363,
+   1545,
+   1147
+  ],
+  "height": 784,
+  "variants": [
+   800
+  ],
+  "width": 1095
+ },
+ "selected-works/11.jpg": {
+  "box": [
+   355,
+   468,
+   1135,
+   1564
+  ],
+  "height": 1096,
+  "variants": [],
+  "width": 780
+ },
+ "selected-works/12.jpg": {
+  "box": [
+   365,
+   473,
+   1132,
+   1540
+  ],
+  "height": 1067,
+  "variants": [],
+  "width": 767
+ },
+ "selected-works/2.jpg": {
+  "box": [
+   365,
+   299,
+   1646,
+   1214
+  ],
+  "height": 915,
+  "variants": [
+   800
+  ],
+  "width": 1281
+ },
+ "selected-works/3.jpg": {
+  "box": [
+   480,
+   487,
+   1540,
+   1539
+  ],
+  "height": 1052,
+  "variants": [
+   800
+  ],
+  "width": 1060
+ },
+ "selected-works/4.jpg": {
+  "box": [
+   322,
+   381,
+   1170,
+   1581
+  ],
+  "height": 1200,
+  "variants": [
+   800
+  ],
+  "width": 848
+ },
+ "selected-works/5.jpg": {
+  "box": [
+   880,
+   941,
+   3050,
+   3123
+  ],
+  "height": 2182,
+  "variants": [
+   800,
+   1600
+  ],
+  "width": 2170
+ },
+ "selected-works/6.jpg": {
+  "box": [
+   309,
+   338,
+   1164,
+   1192
+  ],
+  "height": 854,
+  "variants": [
+   800
+  ],
+  "width": 855
+ },
+ "selected-works/7.jpg": {
+  "box": [
+   426,
+   418,
+   1606,
+   1600
+  ],
+  "height": 1182,
+  "variants": [
+   800
+  ],
+  "width": 1180
+ },
+ "selected-works/8.jpg": {
+  "box": [
+   494,
+   483,
+   1537,
+   1530
+  ],
+  "height": 1047,
+  "variants": [
+   800
+  ],
+  "width": 1043
+ },
+ "selected-works/9.jpg": {
+  "box": [
+   472,
+   490,
+   1505,
+   1528
+  ],
+  "height": 1038,
+  "variants": [
+   800
+  ],
+  "width": 1033
+ },
+ "series/A Quiet Presence_01/a_quiet_presence_01_1.jpg": {
+  "box": [
+   323,
+   382,
+   1180,
+   1582
+  ],
+  "height": 1200,
+  "variants": [
+   800
+  ],
+  "width": 857
+ },
+ "series/A Quiet Presence_02/a_quiet_presence_02_1.jpg": {
+  "box": [
+   479,
+   486,
+   1541,
+   1540
+  ],
+  "height": 1054,
+  "variants": [
+   800
+  ],
+  "width": 1062
+ },
+ "series/A Quiet Presence_03/a_quiet_presence_03_1.jpg": {
+  "box": [
+   466,
+   482,
+   1528,
+   1546
+  ],
+  "height": 1064,
+  "variants": [
+   800
+  ],
+  "width": 1062
+ },
+ "series/A Quiet Presence_04/a_quiet_presence_04_1.jpg": {
+  "box": [
+   463,
+   486,
+   1513,
+   1536
+  ],
+  "height": 1050,
+  "variants": [
+   800
+  ],
+  "width": 1050
+ },
+ "series/Among Us_01/among_us_01_1.jpg": {
+  "box": [
+   449,
+   364,
+   1554,
+   1151
+  ],
+  "height": 787,
+  "variants": [
+   800
+  ],
+  "width": 1105
+ },
+ "series/Among Us_02/among_us_02_1_wallfix.jpg": {
+  "box": [
+   445,
+   367,
+   1546,
+   1153
+  ],
+  "height": 786,
+  "variants": [
+   800
+  ],
+  "width": 1101
+ },
+ "series/Among Us_03/among_us_03_1_wallfix.jpg": {
+  "box": [
+   343,
+   425,
+   1146,
+   1544
+  ],
+  "height": 1119,
+  "variants": [
+   800
+  ],
+  "width": 803
+ },
+ "series/Detachment_01/detachment_01_1.jpg": {
+  "box": [
+   460,
+   478,
+   1521,
+   1539
+  ],
+  "height": 1061,
+  "variants": [
+   800
+  ],
+  "width": 1061
+ },
+ "series/Detachment_02/detachment_02_1.jpg": {
+  "box": [
+   449,
+   473,
+   1521,
+   1549
+  ],
+  "height": 1076,
+  "variants": [
+   800
+  ],
+  "width": 1072
+ },
+ "series/Detachment_03/detachment_03_1.jpg": {
+  "box": [
+   451,
+   469,
+   1529,
+   1548
+  ],
+  "height": 1079,
+  "variants": [
+   800
+  ],
+  "width": 1078
+ },
+ "series/Embrace_01/embrace_01_1.jpg": {
+  "box": [
+   880,
+   941,
+   3050,
+   3123
+  ],
+  "height": 2182,
+  "variants": [
+   800,
+   1600
+  ],
+  "width": 2170
+ },
+ "series/Embrace_02/embrace_02_1.jpg": {
+  "box": [
+   310,
+   339,
+   1173,
+   1191
+  ],
+  "height": 852,
+  "variants": [
+   800
+  ],
+  "width": 863
+ },
+ "series/Embrace_03/embrace_03_1.jpg": {
+  "box": [
+   339,
+   409,
+   1185,
+   1594
+  ],
+  "height": 1185,
+  "variants": [
+   800
+  ],
+  "width": 846
+ },
+ "series/Embrace_04/embrace_04_1.jpg": {
+  "box": [
+   203,
+   272,
+   1263,
+   1757
+  ],
+  "height": 1485,
+  "variants": [
+   800
+  ],
+  "width": 1060
+ },
+ "series/Field of Rest_01/field_of_rest_01_1.jpg": {
+  "box": [
+   427,
+   419,
+   1612,
+   1603
+  ],
+  "height": 1184,
+  "variants": [
+   800
+  ],
+  "width": 1185
+ },
+ "series/Field of Rest_02/field_of_rest_02_1.jpg": {
+  "box": [
+   430,
+   437,
+   1576,
+   1588
+  ],
+  "height": 1151,
+  "variants": [
+   800
+  ],
+  "width": 1146
+ },
+ "series/Field of Rest_03/field_of_rest_03_1.jpg": {
+  "box": [
+   473,
+   491,
+   1504,
+   1526
+  ],
+  "height": 1035,
+  "variants": [
+   800
+  ],
+  "width": 1031
+ },
+ "series/Field of Rest_04/field_of_rest_04_1.jpg": {
+  "box": [
+   499,
+   485,
+   1543,
+   1534
+  ],
+  "height": 1049,
+  "variants": [
+   800
+  ],
+  "width": 1044
+ },
+ "series/Field of Rest_05/field_of_rest_05_1.jpg": {
+  "box": [
+   435,
+   360,
+   1556,
+   1161
+  ],
+  "height": 801,
+  "variants": [
+   800
+  ],
+  "width": 1121
+ },
+ "series/Looking Within_01/looking_within_01_1.jpg": {
+  "box": [
+   384,
+   532,
+   1094,
+   1460
+  ],
+  "height": 928,
+  "variants": [],
+  "width": 710
+ },
+ "series/Looking Within_02/looking_within_02_1.jpg": {
+  "box": [
+   295,
+   392,
+   1175,
+   1624
+  ],
+  "height": 1232,
+  "variants": [
+   800
+  ],
+  "width": 880
+ },
+ "series/Looking Within_03/looking_within_03_1.jpg": {
+  "box": [
+   366,
+   454,
+   1129,
+   1524
+  ],
+  "height": 1070,
+  "variants": [],
+  "width": 763
+ },
+ "series/Looking Within_04/looking_within_04_1.jpg": {
+  "box": [
+   352,
+   355,
+   1153,
+   1163
+  ],
+  "height": 808,
+  "variants": [
+   800
+  ],
+  "width": 801
+ },
+ "series/Stillness_01/stillness_01_1.jpg": {
+  "box": [
+   364,
+   466,
+   1133,
+   1542
+  ],
+  "height": 1076,
+  "variants": [],
+  "width": 769
+ },
+ "series/Stillness_02/stillness_02_1.jpg": {
+  "box": [
+   361,
+   461,
+   1135,
+   1555
+  ],
+  "height": 1094,
+  "variants": [],
+  "width": 774
+ },
+ "series/Stillness_03/stillness_03_1.jpg": {
+  "box": [
+   353,
+   462,
+   1138,
+   1554
+  ],
+  "height": 1092,
+  "variants": [],
+  "width": 785
+ },
+ "series/Stillness_04/stillness_04_1.jpg": {
+  "box": [
+   353,
+   470,
+   1140,
+   1565
+  ],
+  "height": 1095,
+  "variants": [],
+  "width": 787
+ },
+ "series/Stillness_05/stillness_05_1.jpg": {
+  "box": [
+   356,
+   464,
+   1139,
+   1556
+  ],
+  "height": 1092,
+  "variants": [],
+  "width": 783
+ },
+ "series/Stillness_06/stillness_06_1.jpg": {
+  "box": [
+   341,
+   440,
+   1152,
+   1566
+  ],
+  "height": 1126,
+  "variants": [
+   800
+  ],
+  "width": 811
+ },
+ "series/The Claude Island_01/the_claude_island_01_1.jpg": {
+  "box": [
+   372,
+   389,
+   1113,
+   1603
+  ],
+  "height": 1214,
+  "variants": [],
+  "width": 741
+ },
+ "series/The Claude Island_02/the_claude_island_02_1.jpg": {
+  "box": [
+   433,
+   480,
+   1066,
+   1518
+  ],
+  "height": 1038,
+  "variants": [],
+  "width": 633
+ },
+ "series/The Shared Void_01/the_shared_void_01_1.jpg": {
+  "box": [
+   217,
+   202,
+   1793,
+   1324
+  ],
+  "height": 1122,
+  "variants": [
+   800
+  ],
+  "width": 1576
+ },
+ "series/The Shared Void_02/the_shared_void_02_1.jpg": {
+  "box": [
+   211,
+   200,
+   1788,
+   1322
+  ],
+  "height": 1122,
+  "variants": [
+   800
+  ],
+  "width": 1577
+ },
+ "series/The Shared Void_03/the_shared_void_03_1.jpg": {
+  "box": [
+   365,
+   299,
+   1646,
+   1214
+  ],
+  "height": 915,
+  "variants": [
+   800
+  ],
+  "width": 1281
+ },
+ "series/The Shared Void_04/the_shared_void_04_1.jpg": {
+  "box": [
+   442,
+   342,
+   1612,
+   1174
+  ],
+  "height": 832,
+  "variants": [
+   800
+  ],
+  "width": 1170
+ }
+}

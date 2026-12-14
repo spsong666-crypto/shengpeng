@@ -49,8 +49,30 @@ _manifest_file = ROOT / "assets/opt-manifest.json"
 if _manifest_file.exists():
     OPT_MANIFEST = json.loads(_manifest_file.read_text(encoding="utf-8"))
 
+# Wall-free card crops (tools/crop-gallery.py); cards only, detail views
+# keep the originals.
+CROP_MANIFEST = {}
+_crop_manifest_file = ROOT / "assets/crop-manifest.json"
+if _crop_manifest_file.exists():
+    CROP_MANIFEST = json.loads(_crop_manifest_file.read_text(encoding="utf-8"))
+
 CARD_SIZES = "(max-width: 599px) calc(100vw - 48px), (max-width: 899px) 45vw, 320px"
 WORK_SIZES = "(max-width: 599px) calc(100vw - 48px), 1016px"
+
+
+def card_img_attrs(rel: str, prefix: str, sizes: str) -> str:
+    """Card cover attrs: wall-free crop variants when available."""
+    info = CROP_MANIFEST.get(rel)
+    if not info:
+        return img_attrs(rel, prefix, sizes)
+    stem = rel.rsplit(".", 1)[0]
+    candidates = [
+        f"{prefix}assets/crop/{esc(url_path(stem))}-{tier}.jpg {tier}w"
+        for tier in info.get("variants") or []]
+    candidates.append(
+        f"{prefix}assets/crop/{esc(url_path(rel))} {info['width']}w")
+    src = candidates[-1].rsplit(" ", 1)[0]
+    return f'src="{src}" srcset="{", ".join(candidates)}" sizes="{sizes}"'
 
 
 def img_attrs(rel: str, prefix: str, sizes: str) -> str:
@@ -143,7 +165,7 @@ def work_page(work, prev_work, next_work) -> str:
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{esc(og_image)}">
 <link rel="stylesheet" href="../assets/site.css?v={CSS_V}">
-<link rel="stylesheet" href="../assets/header-spacing.css?v=5">
+<link rel="stylesheet" href="../assets/header-spacing.css?v=6">
 </head>
 <body class="work-page">
 {header("../")}
@@ -187,7 +209,7 @@ def card_html(prefix, title, series, year, medium, size, base, images,
             f'data-year="{esc(year)}" data-medium="{esc(medium)}" '
             f'data-size="{esc(size)}" data-base="{esc(base)}" '
             f'data-images="{data_images}" aria-label="Open {esc(title)}">'
-            f'<span class="card-image"><img {img_attrs(cover_rel, prefix, CARD_SIZES)} '
+            f'<span class="card-image"><img {card_img_attrs(cover_rel, prefix, CARD_SIZES)} '
             f'alt="{esc(alt)}" loading="{loading}" decoding="async"></span>'
             f'{caption}</a>')
 
