@@ -57,6 +57,15 @@ if _crop_manifest_file.exists():
     CROP_MANIFEST = json.loads(_crop_manifest_file.read_text(encoding="utf-8"))
 
 CARD_SIZES = "(max-width: 599px) calc(100vw - 48px), (max-width: 899px) 45vw, 320px"
+
+# Gallery (Works) card cover overrides by artwork title: the artist found
+# the background beside the head in Field of Rest IV's cropped front photo
+# unclean, so its Selected + Archive cards use the full-frame detail image
+# instead (same as the homepage card). Series-page cards keep the crop;
+# detail views/modal order are unaffected.
+GALLERY_CARD_COVER_OVERRIDES = {
+    "Field of Rest IV": "selected-works/8_3_detail_1.jpg",
+}
 WORK_SIZES = "(max-width: 599px) calc(100vw - 48px), 1016px"
 
 
@@ -228,7 +237,8 @@ def selected_cards() -> str:
         series = next((n for n in SERIES_NAMES if title.startswith(n)), "")
         cards.append(card_html(
             "", title, series, "2026", "Acrylic on canvas", sizes[i],
-            "selected-works/", images, f"selected-works/{images[0]}",
+            "selected-works/", images,
+            GALLERY_CARD_COVER_OVERRIDES.get(title, f"selected-works/{images[0]}"),
             f"{title}, 2026, Acrylic on canvas — front view",
             "eager" if i < 3 else "lazy",
             caption_html(title, "2026", "Acrylic on canvas", sizes[i])))
@@ -251,7 +261,8 @@ def archive_cards() -> str:
             cards.append(card_html(
                 "", title, group["title"], year, medium, work.get("size", ""),
                 f"series/{work['folder']}/", work["images"],
-                f"series/{work['folder']}/{cover}",
+                GALLERY_CARD_COVER_OVERRIDES.get(
+                    title, f"series/{work['folder']}/{cover}"),
                 f"{title}, {year}, {medium} — front view", "lazy",
                 caption_html(title, year, medium, work.get("size", ""))))
     return "".join(cards)
