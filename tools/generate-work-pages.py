@@ -4,6 +4,13 @@
 Source of truth: assets/artwork-catalog.json (title, series, year, medium,
 dimensions as currently labelled, images with view types).
 Output: works/<slug>.html for every artwork, plus sitemap.xml / robots.txt.
+Also injects static artwork cards into gallery.html (Selected + Archive) and
+each gallery/series/<slug>/index.html, so listings are present without JS;
+gallery.js / series-detail.js then only handle filtering and the modal.
+Card data comes from assets/gallery.js (selected works) and
+assets/series-data.js (archive/series), the same data the modal uses.
+Responsive variants come from assets/opt-manifest.json
+(tools/optimize-images.py); originals stay for zoom.
 
 Run from the repository root:  python3 tools/generate-work-pages.py
 Re-run after editing the catalog. Slugs are derived from titles and checked
@@ -35,6 +42,32 @@ def esc(text) -> str:
 
 def url_path(rel: str) -> str:
     return "/".join(quote(part) for part in rel.split("/"))
+
+
+OPT_MANIFEST = {}
+_manifest_file = ROOT / "assets/opt-manifest.json"
+if _manifest_file.exists():
+    OPT_MANIFEST = json.loads(_manifest_file.read_text(encoding="utf-8"))
+
+CARD_SIZES = "(max-width: 599px) calc(100vw - 48px), (max-width: 899px) 45vw, 320px"
+WORK_SIZES = "(max-width: 599px) calc(100vw - 48px), 1016px"
+
+
+def img_attrs(rel: str, prefix: str, sizes: str) -> str:
+    """src/srcset/sizes for a repo-relative image, using opt variants if any."""
+    info = OPT_MANIFEST.get(rel) or {}
+    variants = info.get("variants") or []
+    if not variants:
+        width = info.get("width")
+        srcset = f' srcset="{prefix}{esc(url_path(rel))} {width}w"' if width else ""
+        return f'src="{prefix}{esc(url_path(rel))}"{srcset} sizes="{sizes}"'
+    stem = rel.rsplit(".", 1)[0]
+    candidates = ", ".join(
+        f"{prefix}assets/opt/{esc(url_path(stem))}-{tier}.jpg {tier}w"
+        for tier in variants)
+    largest = variants[-1]
+    return (f'src="{prefix}assets/opt/{esc(url_path(stem))}-{largest}.jpg" '
+            f'srcset="{candidates}" sizes="{sizes}"')
 
 
 def view_label(view: str) -> str:
@@ -76,7 +109,7 @@ def work_page(work, prev_work, next_work) -> str:
                f"{view_label(img['view'])}")
         loading = 'fetchpriority="high"' if i == 0 else 'loading="lazy"'
         figures.append(
-            f'<figure class="work-figure"><img src="../{esc(url_path(img["path"]))}" '
+            f'<figure class="work-figure"><img {img_attrs(img["path"], "../", WORK_SIZES)} '
             f'alt="{esc(alt)}" {loading} decoding="async">'
             f'<figcaption>{esc(view_label(img["view"]).capitalize())}</figcaption></figure>')
     subject = f"Enquiry: {title}, {work['year']}, {work['dimensions']}"
@@ -134,6 +167,144 @@ def work_page(work, prev_work, next_work) -> str:
 """
 
 
+SERIES_NAMES = ["A Quiet Presence", "Among Us", "Detachment", "Embrace",
+                "Field of Rest", "Looking Within", "Stillness",
+                "The Claude Island", "The Shared Void"]
+
+
+def caption_html(title, year, medium, size) -> str:
+    details = ", ".join(x for x in [medium, size] if x)
+    return (f'<span class="card-label"><span class="caption-row">'
+            f'<span class="artwork-name">{esc(title)}</span>'
+            f'<span class="caption-year">{", " + esc(year) if year else ""}</span></span>'
+            f'<span class="caption-row caption-details">{esc(details)}</span></span>')
+
+
+def card_html(prefix, title, series, year, medium, size, base, images,
+              cover_rel, alt, loading, caption) -> str:
+    data_images = esc(json.dumps(images))
+    return (f'<a class="card" href="{prefix}works/{slugify(title)}.html" '
+            f'data-series="{esc(series)}" data-title="{esc(title)}" '
+            f'data-year="{esc(year)}" data-medium="{esc(medium)}" '
+            f'data-size="{esc(size)}" data-base="{esc(base)}" '
+            f'data-images="{data_images}" aria-label="Open {esc(title)}">'
+            f'<span class="card-image"><img {img_attrs(cover_rel, prefix, CARD_SIZES)} '
+            f'alt="{esc(alt)}" loading="{loading}" decoding="async"></span>'
+            f'{caption}</a>')
+
+
+def selected_cards() -> str:
+    gallery_js = (ROOT / "assets/gallery.js").read_text(encoding="utf-8")
+    works = json.loads(re.search(r"const works=(\[.*?\]);const workTitles",
+                                 gallery_js, re.S).group(1))
+    titles = json.loads(re.search(r"const workTitles=(\[.*?\]);const workSizes",
+                                  gallery_js, re.S).group(1))
+    sizes = json.loads(re.search(r"const workSizes=(\[.*?\]);const url",
+                                 gallery_js, re.S).group(1))
+    cards = []
+    for i, images in enumerate(works):
+        title = titles[i]
+        series = next((n for n in SERIES_NAMES if title.startswith(n)), "")
+        cards.append(card_html(
+            "", title, series, "2026", "Acrylic on canvas", sizes[i],
+            "selected-works/", images, f"selected-works/{images[0]}",
+            f"{title}, 2026, Acrylic on canvas — front view",
+            "eager" if i < 3 else "lazy",
+            caption_html(title, "2026", "Acrylic on canvas", sizes[i])))
+    return "".join(cards)
+
+
+def series_data():
+    text = (ROOT / "assets/series-data.js").read_text(encoding="utf-8")
+    return json.loads(text.removeprefix("window.seriesData=").rstrip().rstrip(";"))
+
+
+def archive_cards() -> str:
+    cards = []
+    for group in series_data():
+        for work in group["works"]:
+            title = work.get("artworkTitle") or work["title"]
+            year = work.get("year") or group.get("year") or ""
+            medium = work.get("medium") or "Acrylic on canvas"
+            cover = work.get("cover") or work["images"][0]
+            cards.append(card_html(
+                "", title, group["title"], year, medium, work.get("size", ""),
+                f"series/{work['folder']}/", work["images"],
+                f"series/{work['folder']}/{cover}",
+                f"{title}, {year}, {medium} — front view", "lazy",
+                caption_html(title, year, medium, work.get("size", ""))))
+    return "".join(cards)
+
+
+def series_cards(group) -> str:
+    prefix = "../../../"
+    cards = []
+    for work in group["works"]:
+        title = work.get("artworkTitle") or work["title"]
+        year = work.get("year") or ""
+        label = (f'<span class="card-label"><span>{esc(title)}</span>'
+                 + (f'<span class="card-year">{esc(year)}</span>' if year else "")
+                 + "</span>")
+        cards.append(card_html(
+            prefix, title, group["title"], year,
+            work.get("medium") or "Acrylic on canvas", work.get("size", ""),
+            f"series/{work['folder']}/", work["images"],
+            f"series/{work['folder']}/{work['cover']}", title, "lazy", label))
+    return "".join(cards)
+
+
+def inject(html_text, pattern, replacement, label):
+    new, count = re.subn(pattern, lambda m: m.group(1) + replacement + m.group(2),
+                         html_text, count=1, flags=re.S)
+    if count != 1:
+        raise SystemExit(f"card injection failed: {label}")
+    return new
+
+
+def refresh_gallery_and_series() -> None:
+    gallery_file = ROOT / "gallery.html"
+    text = gallery_file.read_text(encoding="utf-8")
+    text = inject(text, r'(<div class="grid" id="grid">).*?(</div></section>'
+                         r'<section class="panel archive-panel")',
+                  selected_cards(), "gallery selected")
+    text = inject(text, r'(<div class="grid" id="archive-works-grid">).*?'
+                         r'(</div></div></section><dialog)',
+                  archive_cards(), "gallery archive")
+    text = text.replace(
+        "Artwork details will be added to the artwork catalog.", "Artwork details")
+    text = text.replace("assets/gallery-page.css?v=5", "assets/gallery-page.css?v=6")
+    text = text.replace("assets/gallery.js?v=23", "assets/gallery.js?v=24")
+    if "opt-manifest.js" not in text:
+        text = text.replace('<script src="assets/gallery.js?v=24" defer></script>',
+                            '<script src="assets/opt-manifest.js" defer></script>'
+                            '<script src="assets/gallery.js?v=24" defer></script>')
+    gallery_file.write_text(text, encoding="utf-8")
+
+    for group in series_data():
+        page = ROOT / "gallery/series" / group["slug"] / "index.html"
+        text = page.read_text(encoding="utf-8")
+        text = inject(text, r'(<div id="series-artworks" class="series-artworks">).*?'
+                             r'(\n</div>\n<section class="series-not-found")',
+                      series_cards(group), f"series {group['slug']}")
+        text = re.sub(r'<h1 id="series-title">.*?</h1>',
+                      f'<h1 id="series-title">{esc(group["title"])}</h1>', text, count=1)
+        year_line = " · ".join(x for x in [group.get("year", ""),
+                                            f"{len(group['works'])} works"] if x)
+        text = re.sub(r'<p id="series-year" class="series-year">.*?</p>',
+                      f'<p id="series-year" class="series-year">{esc(year_line)}</p>',
+                      text, count=1)
+        text = text.replace("<h1>Series not found</h1>", "<h2>Series not found</h2>")
+        text = text.replace("assets/series-detail.css?v=3", "assets/series-detail.css?v=4")
+        text = text.replace("assets/gallery.js?v=23", "assets/gallery.js?v=24")
+        text = text.replace("assets/series-detail.js?v=4", "assets/series-detail.js?v=5")
+        if "opt-manifest.js" not in text:
+            text = text.replace(
+                '<script src="../../../assets/gallery.js?v=24" defer></script>',
+                '<script src="../../../assets/opt-manifest.js" defer></script>'
+                '<script src="../../../assets/gallery.js?v=24" defer></script>')
+        page.write_text(text, encoding="utf-8")
+
+
 def main() -> int:
     catalog = json.loads((ROOT / "assets/artwork-catalog.json").read_text(encoding="utf-8"))
     works = catalog["artworks"]
@@ -171,7 +342,9 @@ def main() -> int:
     (ROOT / "robots.txt").write_text(
         f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n",
         encoding="utf-8")
-    print(f"Generated {len(works)} work pages, sitemap with {len(urls)} URLs, robots.txt")
+    refresh_gallery_and_series()
+    print(f"Generated {len(works)} work pages, sitemap with {len(urls)} URLs, robots.txt; "
+          "refreshed static cards in gallery.html and series pages")
     return 0
 
 

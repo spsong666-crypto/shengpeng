@@ -8,3 +8,6 @@
 .series-not-found[hidden]{display:none}
 @media(max-width:800px){.series-detail-shell,.series-not-found{padding:30px clamp(20px,6vw,90px) 65px}.series-detail-heading{padding:24px 0 12px}.series-artworks.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 13px}}
 @media(max-width:480px){.series-artworks.grid{gap:28px 10px}}
+
+.series-artworks a.card{display:flex;flex-direction:column;text-decoration:none}
+.series-not-found h2{font-size:clamp(38px,6vw,72px);font-weight:400;letter-spacing:-.05em;line-height:1.1;margin:0}

@@ -30,3 +30,6 @@
 
 .gallery #archive-2024-2026{margin-top:64px;scroll-margin-top:96px}
 .gallery #archive-2024-2026[hidden]{display:none}
+
+.gallery a.card{text-decoration:none}
+.gallery .panel[hidden]{display:none}
