@@ -575,7 +575,7 @@
       "dimensions": "50 × 50 cm",
       "images": [
         {
-          "path": "selected-works/8.jpg",
+          "path": "selected-works/8_3_detail_1.jpg",
           "view": "primary"
         },
         {
@@ -583,8 +583,8 @@
           "view": "side"
         },
         {
-          "path": "selected-works/8_3_detail_1.jpg",
-          "view": "detail"
+          "path": "selected-works/8.jpg",
+          "view": "alternate"
         },
         {
           "path": "selected-works/8_4_detail_2.jpg",
