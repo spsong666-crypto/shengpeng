@@ -51,7 +51,7 @@ def header(prefix: str) -> str:
 
 
 def footer(prefix: str) -> str:
-    return f"""<footer><span>© 2026 Shengpeng Song. All rights reserved. All artworks and content on this site may not be copied, reproduced, or used for AI training without permission.</span><nav class="footer-nav" aria-label="Footer"><a href="{prefix}gallery.html#selected-works">Works</a> · <a href="{prefix}gallery.html#archive">Archive</a> · <a href="{prefix}about.html">About</a> · <a href="{prefix}editions.html">Editions</a> · <a href="{prefix}interiors.html">Interiors</a> · <a href="{prefix}contact.html">Contact</a> · <a href="{prefix}impressum.html">Impressum</a> · <a href="{prefix}datenschutz.html">Datenschutz</a> · <a href="{prefix}de/index.html" hreflang="de" lang="de">Deutsch</a></nav></footer>"""
+    return f"""<footer><span>© 2026 Shengpeng Song. All rights reserved. All artworks and content on this site may not be copied, reproduced, or used for AI training without permission.</span><nav class="footer-nav" aria-label="Footer"><a href="{prefix}gallery.html#selected-works">Works</a> · <a href="{prefix}gallery.html#archive">Archive</a> · <a href="{prefix}about.html">About</a> · <a href="{prefix}editions.html">Editions</a> · <a href="{prefix}interiors.html">Interiors</a> · <a href="{prefix}contact.html">Contact</a> · <a href="{prefix}de/index.html" hreflang="de" lang="de">Deutsch</a></nav></footer>"""
 
 
 def work_page(work, prev_work, next_work) -> str:
