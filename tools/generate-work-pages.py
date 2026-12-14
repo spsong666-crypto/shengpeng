@@ -84,7 +84,7 @@ def header(prefix: str) -> str:
 
 
 def footer(prefix: str) -> str:
-    return f"""<footer><span>© 2026 Shengpeng Song. All rights reserved. All artworks and content on this site may not be copied, reproduced, or used for AI training without permission.</span><nav class="footer-nav" aria-label="Footer"><a href="{prefix}gallery.html#selected-works">Works</a> · <a href="{prefix}gallery.html#archive">Archive</a> · <a href="{prefix}about.html">About</a> · <a href="{prefix}editions.html">Editions</a> · <a href="{prefix}interiors.html">Interiors</a> · <a href="{prefix}contact.html">Contact</a> · <a href="{prefix}de/index.html" hreflang="de" lang="de">Deutsch</a></nav></footer>"""
+    return f"""<footer><span>© 2026 Shengpeng Song. All rights reserved. All artworks and content on this site may not be copied, reproduced, or used for AI training without permission.</span><nav class="footer-nav" aria-label="Footer"><a href="{prefix}gallery.html#selected-works">Works</a> · <a href="{prefix}gallery.html#archive">Archive</a> · <a href="{prefix}about.html">About</a> · <a href="{prefix}contact.html">Contact</a> · <a href="{prefix}editions.html">Editions</a> · <a href="{prefix}interiors.html">Interiors</a> · <a href="{prefix}de/index.html" hreflang="de" lang="de">Deutsch</a></nav></footer>"""
 
 
 def work_page(work, prev_work, next_work) -> str:
@@ -143,8 +143,7 @@ def work_page(work, prev_work, next_work) -> str:
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{esc(og_image)}">
 <link rel="stylesheet" href="../assets/site.css?v={CSS_V}">
-<link rel="stylesheet" href="../assets/header-layout.css">
-<link rel="stylesheet" href="../assets/header-spacing.css?v=4">
+<link rel="stylesheet" href="../assets/header-spacing.css?v=5">
 </head>
 <body class="work-page">
 {header("../")}
