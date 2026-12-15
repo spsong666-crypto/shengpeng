@@ -303,6 +303,38 @@ def period_cards(period: str) -> str:
     return "".join(cards)
 
 
+def present_periods() -> list[tuple[str, int]]:
+    """Archive periods that currently have works, newest first, with counts.
+    The 2024–2026 period is the series archive; later periods come from
+    the catalog. New periods appear in the switch automatically."""
+    catalog = json.loads((ROOT / "assets/artwork-catalog.json").read_text(encoding="utf-8"))
+    counts = {}
+    for period in ARCHIVE_PERIODS:
+        if period == "2024–2026":
+            counts[period] = sum(len(g["works"]) for g in series_data())
+        else:
+            counts[period] = sum(1 for w in catalog["artworks"]
+                                 if w.get("period") == period)
+    return [(p, counts[p]) for p in ARCHIVE_PERIODS if counts[p] > 0]
+
+
+def period_switch_html() -> str:
+    periods = present_periods()
+    total = sum(count for _, count in periods)
+    buttons = []
+    for i, (period, count) in enumerate(periods):
+        pressed = "true" if i == 0 else "false"
+        buttons.append(
+            f'<button type="button" data-period-filter="{esc(period)}" '
+            f'aria-pressed="{pressed}">{esc(period)}'
+            f'<span class="period-count">{count} works</span></button>')
+    buttons.append(
+        '<button type="button" data-period-filter="All" aria-pressed="false">'
+        f'All periods<span class="period-count">{total} works</span></button>')
+    return ('<nav class="period-switch" aria-label="Archive periods">'
+            + "".join(buttons) + "</nav>")
+
+
 def series_cards(group) -> str:
     prefix = "../../../"
     cards = []
@@ -342,14 +374,35 @@ def refresh_gallery_and_series() -> None:
     text = inject(text, r'(<div class="grid" id="archive-2020-2023-grid">).*?'
                          r'(</div></div></section><dialog)',
                   period_cards("2020–2023"), "gallery archive 2020-2023")
+    # Archive period switch under the Archive heading; drop the old
+    # intro-area period filter. Regenerated each run so new periods and
+    # counts appear automatically. Default pressed = latest period;
+    # static HTML keeps every period visible without JS.
+    text = re.sub(r'<div class="series-filter period-filter".*?</div>', "",
+                  text, count=1, flags=re.S)
+    switch = period_switch_html()
+    if 'class="period-switch"' in text:
+        text = re.sub(r'<nav class="period-switch".*?</nav>',
+                      lambda m: switch, text, count=1, flags=re.S)
+    else:
+        text = inject(
+            text,
+            r'(<section class="panel archive-panel" id="archive"[^>]*>'
+            r'<div class="section-title"><h2>Archive</h2><p>.*?</p></div>)'
+            r'()',
+            switch, "gallery period switch")
+    periods_label = " · ".join(p for p, _ in present_periods())
+    text = re.sub(r'(<h2>Archive</h2><p>).*?(</p>)',
+                  lambda m: m.group(1) + periods_label + m.group(2),
+                  text, count=1, flags=re.S)
     text = text.replace(
         "Artwork details will be added to the artwork catalog.", "Artwork details")
-    text = text.replace("assets/gallery-page.css?v=6", "assets/gallery-page.css?v=7")
-    text = text.replace("assets/gallery.js?v=24", "assets/gallery.js?v=25")
+    text = text.replace("assets/gallery-page.css?v=7", "assets/gallery-page.css?v=8")
+    text = text.replace("assets/gallery.js?v=25", "assets/gallery.js?v=26")
     if "opt-manifest.js" not in text:
-        text = text.replace('<script src="assets/gallery.js?v=25" defer></script>',
+        text = text.replace('<script src="assets/gallery.js?v=26" defer></script>',
                             '<script src="assets/opt-manifest.js" defer></script>'
-                            '<script src="assets/gallery.js?v=25" defer></script>')
+                            '<script src="assets/gallery.js?v=26" defer></script>')
     gallery_file.write_text(text, encoding="utf-8")
 
     for group in series_data():
@@ -367,13 +420,13 @@ def refresh_gallery_and_series() -> None:
                       text, count=1)
         text = text.replace("<h1>Series not found</h1>", "<h2>Series not found</h2>")
         text = text.replace("assets/series-detail.css?v=3", "assets/series-detail.css?v=4")
-        text = text.replace("assets/gallery.js?v=24", "assets/gallery.js?v=25")
+        text = text.replace("assets/gallery.js?v=25", "assets/gallery.js?v=26")
         text = text.replace("assets/series-detail.js?v=4", "assets/series-detail.js?v=5")
         if "opt-manifest.js" not in text:
             text = text.replace(
-                '<script src="../../../assets/gallery.js?v=25" defer></script>',
+                '<script src="../../../assets/gallery.js?v=26" defer></script>',
                 '<script src="../../../assets/opt-manifest.js" defer></script>'
-                '<script src="../../../assets/gallery.js?v=25" defer></script>')
+                '<script src="../../../assets/gallery.js?v=26" defer></script>')
         page.write_text(text, encoding="utf-8")
 
 
