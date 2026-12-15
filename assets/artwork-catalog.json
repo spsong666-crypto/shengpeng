@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "description": "Artwork catalog for images used in the website gallery. The archive directory is currently empty.",
+  "description": "Artwork catalog for shengpeng.de: 106 works, 2011 to today, grouped by series and archive period.",
   "artworks": [
     {
       "title": "A Quiet Presence I",
@@ -1353,7 +1353,7 @@
       "title": "Mother and Child",
       "series": "",
       "period": "2020–2023",
-      "year": "",
+      "year": null,
       "medium": "",
       "dimensions": "",
       "images": [
@@ -1389,7 +1389,7 @@
       "title": "Crying Out",
       "series": "",
       "period": "2020–2023",
-      "year": "",
+      "year": null,
       "medium": "",
       "dimensions": "",
       "images": [
@@ -1905,7 +1905,7 @@
       "title": "The Gathering",
       "series": "",
       "period": "2020–2023",
-      "year": "",
+      "year": null,
       "medium": "",
       "dimensions": "",
       "images": [
@@ -2097,7 +2097,7 @@
       "title": "Two Companions",
       "series": "",
       "period": "2020–2023",
-      "year": "",
+      "year": null,
       "medium": "",
       "dimensions": "",
       "images": [
@@ -2655,7 +2655,7 @@
       "title": "My Sister",
       "series": "",
       "period": "2011–2013",
-      "year": "",
+      "year": null,
       "medium": "",
       "dimensions": "",
       "images": [

@@ -28,7 +28,7 @@ from urllib.parse import quote
 ROOT = Path(__file__).resolve().parent.parent
 BASE = "https://shengpeng.de"
 EMAIL = "spsong.art@gmail.com"
-CSS_V = "23"
+CSS_V = "24"
 
 
 def slugify(title: str) -> str:
@@ -81,24 +81,46 @@ def card_img_attrs(rel: str, prefix: str, sizes: str) -> str:
     candidates.append(
         f"{prefix}assets/crop/{esc(url_path(rel))} {info['width']}w")
     src = candidates[-1].rsplit(" ", 1)[0]
-    return f'src="{src}" srcset="{", ".join(candidates)}" sizes="{sizes}"'
+    dims = (f' width="{info["width"]}" height="{info["height"]}"'
+            if info.get("height") else "")
+    return f'src="{src}" srcset="{", ".join(candidates)}" sizes="{sizes}"{dims}' 
+
+
+_SIZE_CACHE = {}
+
+
+def image_size(rel: str):
+    """(width, height) of a repo image, for width/height attrs (no CLS)."""
+    if rel not in _SIZE_CACHE:
+        try:
+            from PIL import Image
+            with Image.open(ROOT / rel) as im:
+                _SIZE_CACHE[rel] = im.size
+        except Exception:
+            _SIZE_CACHE[rel] = None
+    return _SIZE_CACHE[rel]
 
 
 def img_attrs(rel: str, prefix: str, sizes: str) -> str:
-    """src/srcset/sizes for a repo-relative image, using opt variants if any."""
+    """src/srcset/sizes for a repo-relative image, using opt variants if any.
+    The original joins the srcset when it is wider than the largest
+    variant, so full-width work pages never upscale an 800w file."""
     info = OPT_MANIFEST.get(rel) or {}
     variants = info.get("variants") or []
+    size = image_size(rel)
+    dims = f' width="{size[0]}" height="{size[1]}"' if size else ""
     if not variants:
-        width = info.get("width")
+        width = info.get("width") or (size[0] if size else None)
         srcset = f' srcset="{prefix}{esc(url_path(rel))} {width}w"' if width else ""
-        return f'src="{prefix}{esc(url_path(rel))}"{srcset} sizes="{sizes}"'
+        return f'src="{prefix}{esc(url_path(rel))}"{srcset} sizes="{sizes}"{dims}'
     stem = rel.rsplit(".", 1)[0]
-    candidates = ", ".join(
-        f"{prefix}assets/opt/{esc(url_path(stem))}-{tier}.jpg {tier}w"
-        for tier in variants)
+    cand = [f"{prefix}assets/opt/{esc(url_path(stem))}-{tier}.jpg {tier}w"
+            for tier in variants]
+    if size and size[0] > variants[-1]:
+        cand.append(f"{prefix}{esc(url_path(rel))} {size[0]}w")
     largest = variants[-1]
     return (f'src="{prefix}assets/opt/{esc(url_path(stem))}-{largest}.jpg" '
-            f'srcset="{candidates}" sizes="{sizes}"')
+            f'srcset="{", ".join(cand)}" sizes="{sizes}"{dims}')
 
 
 def view_label(view: str) -> str:
@@ -136,22 +158,27 @@ def work_page(work, prev_work, next_work) -> str:
             seen.add(img["path"])
             images.append(img)
     primary = images[0]
-    origin = (f"From the {series} series" if series
+    origin = (f"From the {series.removeprefix('The ')} series" if series
               else f"From the {period} archive")
     desc = (f"{title}" + (f" ({year})" if year else "") +
             (f", {', '.join(meta_parts[1:])}" if len(meta_parts) > 1 else "") +
-            f". {origin} by Shengpeng Song, contemporary minimalist "
-            f"portraiture, near Ingolstadt, Germany. Price on request.")
+            f". {origin} by Shengpeng Song, near Ingolstadt, Germany. "
+            f"Price on request.")
     figures = []
+    view_counts = {}
     for i, img in enumerate(images):
+        view_counts[img["view"]] = view_counts.get(img["view"], 0) + 1
+        label = view_label(img["view"])
+        if sum(1 for x in images if x["view"] == img["view"]) > 1:
+            label += f" {view_counts[img['view']]}"
         alt = (f"{title}" + (f", {year}" if year else "") +
                (f", {medium}" if medium else "") +
-               f" — {view_label(img['view'])}")
+               f" — {label}")
         loading = 'fetchpriority="high"' if i == 0 else 'loading="lazy"'
         figures.append(
             f'<figure class="work-figure"><img {img_attrs(img["path"], "../", WORK_SIZES)} '
             f'alt="{esc(alt)}" {loading} decoding="async">'
-            f'<figcaption>{esc(view_label(img["view"]).capitalize())}</figcaption></figure>')
+            f'<figcaption>{esc(label.capitalize())}</figcaption></figure>')
     subject = "Enquiry: " + ", ".join([title] + meta_parts)
     body = (f"Hello Shengpeng,\n\nI am interested in \"{title}\""
             + (f" ({', '.join(meta_parts)})" if meta_parts else "")
@@ -161,7 +188,20 @@ def work_page(work, prev_work, next_work) -> str:
                  if prev_work else "<span></span>")
     next_link = (f'<a href="{slugify(next_work["title"])}.html">{esc(next_work["title"])} →</a>'
                  if next_work else "<span></span>")
-    og_image = f"{BASE}/{url_path(primary['path'])}"
+    og_info = OPT_MANIFEST.get(primary["path"]) or {}
+    if og_info.get("variants"):
+        stem = primary["path"].rsplit(".", 1)[0]
+        og_image = f"{BASE}/assets/opt/{url_path(stem)}-{og_info['variants'][-1]}.jpg"
+    else:
+        og_image = f"{BASE}/{url_path(primary['path'])}"
+    json_ld = json.dumps({
+        "@context": "https://schema.org", "@type": "VisualArtwork",
+        "name": title, "url": canonical, "image": og_image,
+        **({"dateCreated": year} if year else {}),
+        **({"artMedium": medium} if medium else {}),
+        "creator": {"@type": "Person", "name": "Shengpeng Song",
+                    "url": BASE + "/"},
+    }, ensure_ascii=False)
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -169,7 +209,7 @@ def work_page(work, prev_work, next_work) -> str:
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}{f" ({year})" if year else ""} — Shengpeng Song</title>
 <meta name="description" content="{esc(desc)}">
-<meta name="theme-color" content="#fbfaf7">
+<meta name="theme-color" content="#F2F0EB">
 <link rel="canonical" href="{canonical}">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Shengpeng Song">
@@ -182,8 +222,12 @@ def work_page(work, prev_work, next_work) -> str:
 <meta name="twitter:title" content="{esc(title)}{f" ({year})" if year else ""} — Shengpeng Song">
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{esc(og_image)}">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/site.css?v={CSS_V}">
-<link rel="stylesheet" href="../assets/header-spacing.css?v=6">
+<link rel="stylesheet" href="../assets/header-spacing.css?v=7">
+<script type="application/ld+json">{json_ld}</script>
 </head>
 <body class="work-page">
 {header("../")}
@@ -200,7 +244,7 @@ def work_page(work, prev_work, next_work) -> str:
 <nav class="work-prev-next" aria-label="More works">{prev_link}{next_link}</nav>
 </main>
 {footer("../")}
-<script src="../assets/site.js" defer></script>
+<script src="../assets/site.js?v=1" defer></script>
 </body>
 </html>
 """
@@ -213,10 +257,12 @@ SERIES_NAMES = ["A Quiet Presence", "Among Us", "Detachment", "Embrace",
 
 def caption_html(title, year, medium, size) -> str:
     details = ", ".join(x for x in [medium, size] if x)
+    details_row = (f'<span class="caption-row caption-details">{esc(details)}</span>'
+                   if details else "")
     return (f'<span class="card-label"><span class="caption-row">'
             f'<span class="artwork-name">{esc(title)}</span>'
             f'<span class="caption-year">{", " + esc(year) if year else ""}</span></span>'
-            f'<span class="caption-row caption-details">{esc(details)}</span></span>')
+            f'{details_row}</span>')
 
 
 def card_html(prefix, title, series, year, medium, size, base, images,
@@ -230,7 +276,9 @@ def card_html(prefix, title, series, year, medium, size, base, images,
             f'data-size="{esc(size)}" data-base="{esc(base)}" '
             f'data-images="{data_images}" aria-label="Open {esc(title)}">'
             f'<span class="card-image"><img {card_img_attrs(cover_rel, prefix, sizes)} '
-            f'alt="{esc(alt)}" loading="{loading}" decoding="async"></span>'
+            f'alt="{esc(alt)}" loading="{loading}"'
+            f'{" fetchpriority=" + chr(34) + "high" + chr(34) if loading == "eager" else ""}'
+            f' decoding="async"></span>'
             f'{caption}</a>')
 
 
@@ -250,7 +298,8 @@ def selected_cards() -> str:
             "", title, series, "2026", "Acrylic on canvas", sizes[i],
             "selected-works/", images,
             GALLERY_CARD_COVER_OVERRIDES.get(title, f"selected-works/{images[0]}"),
-            f"{title}, 2026, Acrylic on canvas — front view",
+            f"{title}, 2026, Acrylic on canvas — "
+            f"{'detail view' if title in GALLERY_CARD_COVER_OVERRIDES else 'front view'}",
             "eager" if i < 3 else "lazy",
             caption_html(title, "2026", "Acrylic on canvas", sizes[i])))
     return "".join(cards)
@@ -274,7 +323,9 @@ def archive_cards() -> str:
                 f"series/{work['folder']}/", work["images"],
                 GALLERY_CARD_COVER_OVERRIDES.get(
                     title, f"series/{work['folder']}/{cover}"),
-                f"{title}, {year}, {medium} — front view", "lazy",
+                f"{title}, {year}, {medium} — "
+                f"{'detail view' if title in GALLERY_CARD_COVER_OVERRIDES else 'front view'}",
+                "eager" if len(cards) < 3 else "lazy",
                 caption_html(title, year, medium, work.get("size", ""))))
     return "".join(cards)
 
@@ -401,9 +452,9 @@ def series_index_cards() -> str:
         count = len(group["works"])
         cards.append(
             f'<a class="series-card" href="gallery/series/{group["slug"]}/" '
-            f'aria-label="Open the {esc(group["title"])} series">'
+            f'aria-label="Open the {esc(group["title"].removeprefix(chr(84)+'he '))} series">'
             f'<span class="series-card-image"><img {card_img_attrs(cover, "", CARD_SIZES)} '
-            f'alt="{esc(title)} — representative work from the {esc(group["title"])} series" '
+            f'alt="{esc(title)} — representative work from the {esc(group['title'].removeprefix('The '))} series" '
             f'loading="lazy" decoding="async"></span>'
             f'<span class="series-card-label"><span class="series-card-name">'
             f'{esc(group["title"])}</span><span class="series-card-count">'
@@ -426,7 +477,8 @@ def series_cards(group) -> str:
             f"series/{work['folder']}/", work["images"],
             GALLERY_CARD_COVER_OVERRIDES.get(
                 title, f"series/{work['folder']}/{work['cover']}"),
-            title, "lazy", label))
+            title + (" — detail view" if title in GALLERY_CARD_COVER_OVERRIDES else ""),
+            "eager" if len(cards) < 3 else "lazy", label))
     return "".join(cards)
 
 
@@ -446,8 +498,8 @@ def refresh_gallery_and_series() -> None:
                   selected_cards(), "gallery selected")
     text = inject(text, r'(<div class="series-grid">).*?(</div><p class="archive-pointer">)',
                   series_index_cards(), "gallery series index")
-    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=11", text)
-    text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=28", text)
+    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=12", text)
+    text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=29", text)
     gallery_file.write_text(text, encoding="utf-8")
 
     archive_file = ROOT / "archive.html"
@@ -474,8 +526,8 @@ def refresh_gallery_and_series() -> None:
     text = re.sub(r'(<div class="section-title"><p>).*?(</p></div>)',
                   lambda m: m.group(1) + periods_label + m.group(2),
                   text, count=1, flags=re.S)
-    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=11", text)
-    text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=28", text)
+    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=12", text)
+    text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=29", text)
     archive_file.write_text(text, encoding="utf-8")
 
     for group in series_data():
@@ -492,14 +544,14 @@ def refresh_gallery_and_series() -> None:
                       f'<p id="series-year" class="series-year">{esc(year_line)}</p>',
                       text, count=1)
         text = text.replace("<h1>Series not found</h1>", "<h2>Series not found</h2>")
-        text = text.replace("assets/series-detail.css?v=3", "assets/series-detail.css?v=4")
-        text = text.replace("assets/gallery.js?v=26", "assets/gallery.js?v=28")
-        text = text.replace("assets/series-detail.js?v=4", "assets/series-detail.js?v=5")
+        text = text.replace("assets/series-detail.css?v=4", "assets/series-detail.css?v=4")
+        text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=29", text)
+        text = re.sub(r"assets/series-detail\.js\?v=\d+", "assets/series-detail.js?v=5", text)
         if "opt-manifest.js" not in text:
             text = text.replace(
-                '<script src="../../../assets/gallery.js?v=28" defer></script>',
-                '<script src="../../../assets/opt-manifest.js" defer></script>'
-                '<script src="../../../assets/gallery.js?v=28" defer></script>')
+                '<script src="../../../assets/gallery.js?v=29" defer></script>',
+                '<script src="../../../assets/opt-manifest.js?v=1" defer></script>'
+                '<script src="../../../assets/gallery.js?v=29" defer></script>')
         page.write_text(text, encoding="utf-8")
 
 
@@ -530,6 +582,7 @@ def main() -> int:
         '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
         '<title>Three Men, Waiting — Shengpeng Song</title>\n'
         '<meta name="robots" content="noindex">\n'
+        '<link rel="icon" href="../favicon.svg" type="image/svg+xml">\n'
         f'<link rel="canonical" href="{BASE}/works/three-men-waiting.html">\n'
         '<meta http-equiv="refresh" content="0; url=three-men-waiting.html">\n'
         '</head>\n<body>\n<p>This work is now shown as '
@@ -542,6 +595,7 @@ def main() -> int:
             '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
             '<title>Archive 2013–2015 — Shengpeng Song</title>\n'
             '<meta name="robots" content="noindex">\n'
+            '<link rel="icon" href="../favicon.svg" type="image/svg+xml">\n'
             f'<link rel="canonical" href="{BASE}/archive.html#archive-2013-2015">\n'
             '<meta http-equiv="refresh" '
             'content="0; url=../archive.html#archive-2013-2015">\n'

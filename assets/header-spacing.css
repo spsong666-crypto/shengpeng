@@ -3,15 +3,15 @@
    padding, 72px height. Do not add per-page .top/.top-inner/.brand
    rules in other stylesheets. */
 html{scrollbar-gutter:stable}
-.top{box-sizing:border-box;width:100%;max-width:1080px;height:72px;margin:0 auto;padding:0 32px;border:0;background:var(--bg);display:block}
-.top-inner{width:100%;max-width:none;height:72px;margin:0;padding:0;display:flex;justify-content:space-between;align-items:center;min-width:0}
+.top{box-sizing:border-box;width:100%;max-width:none;height:72px;margin:0;padding:0;border:0;background:var(--bg);display:block}
+.top-inner{box-sizing:border-box;width:100%;max-width:1080px;height:72px;margin:0 auto;padding:0 32px;display:flex;justify-content:space-between;align-items:center;min-width:0}
 .brand{font-family:Arial,Helvetica,sans-serif;font-size:13.5px;font-weight:500;letter-spacing:.15em;text-transform:uppercase;color:#1C1C1B;white-space:nowrap}
 .top nav{display:flex;position:static;align-items:center;flex-direction:row;gap:28px;padding:0;background:transparent;border:0}
 .toggle{display:none}
 .top nav a{padding:0;border:0;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:400;letter-spacing:.04em;text-transform:none;color:#555553;white-space:nowrap;flex:0 0 auto}
 .top nav a[aria-current=page],.top nav a:hover,.top nav a:focus-visible{color:#1C1C1B}
 @media(max-width:800px){
- .top{height:72px;padding:0 24px}
+ .top{height:72px}
  .top-inner{height:72px}
  .toggle{display:block;border:0;background:transparent;padding:10px}
  .top nav{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:10px 24px 25px;background:var(--bg);border-bottom:1px solid var(--line)}
@@ -21,4 +21,4 @@ html{scrollbar-gutter:stable}
 
 /* Footer aligns with the 1080px header/content container on every page. */
 footer{box-sizing:border-box;width:100%;max-width:1080px;margin:0 auto;padding:34px 32px 48px}
-@media(max-width:800px){footer{padding-left:24px;padding-right:24px}}
+@media(max-width:599px){.top-inner{padding:0 24px}footer{padding-left:24px;padding-right:24px}}

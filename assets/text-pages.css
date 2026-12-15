@@ -31,7 +31,7 @@
 .simple-main>*{max-width:680px}
 
 @media(max-width:800px){
-  .about-reading,.contact-main,.simple-main{padding:40px 24px 72px}
+  .about-reading,.contact-main,.simple-main{padding:40px 32px 72px}
   .about-reading{grid-template-columns:minmax(0,1fr);row-gap:40px}
   .about-aside{position:static}
   .about-reading .artist-portrait img{max-width:min(360px,100%)}
@@ -41,8 +41,10 @@
    practice, offset into the gutter so the two photographs never stack. */
 .about-body .studio-wide{margin:4px 0 60px -76px;width:calc(100% + 76px)}
 .about-body .studio-wide img{display:block;width:100%;height:auto}
-.about-body .studio-wide figcaption{padding:10px 0 0 76px;color:#96918a;font-size:11.5px;line-height:1.4}
+.about-body .studio-wide figcaption{padding:10px 0 0 76px;color:#6E6E6A;font-size:11.5px;line-height:1.4}
 @media(max-width:800px){
   .about-body .studio-wide{margin:0 0 48px;width:100%}
   .about-body .studio-wide figcaption{padding-left:0}
 }
+
+@media(max-width:599px){.about-reading,.contact-main,.simple-main{padding-left:24px;padding-right:24px}}
