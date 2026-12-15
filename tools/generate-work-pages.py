@@ -533,7 +533,7 @@ def refresh_gallery_and_series() -> None:
     for group in series_data():
         page = ROOT / "gallery/series" / group["slug"] / "index.html"
         text = page.read_text(encoding="utf-8")
-        text = inject(text, r'(<div id="series-artworks" class="series-artworks">).*?'
+        text = inject(text, r'(<div id="series-artworks" class="series-artworks grid">).*?'
                              r'(\n</div>\n<section class="series-not-found")',
                       series_cards(group), f"series {group['slug']}")
         text = re.sub(r'<h1 id="series-title">.*?</h1>',
