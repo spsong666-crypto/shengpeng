@@ -1,4 +1,228 @@
 {
+ "archive/2016-2018/21-faces/01.jpg": {
+  "variants": [
+   800
+  ],
+  "width": 1587
+ },
+ "archive/2016-2018/a-strange-garden/01.jpg": {
+  "variants": [
+   800
+  ],
+  "width": 1020
+ },
+ "archive/2016-2018/a-yellow-spring/01.jpg": {
+  "variants": [
+   800
+  ],
+  "width": 1136
+ },
+ "archive/2016-2018/by-the-bare-tree/01.jpg": {
+  "variants": [
+   800
+  ],
+  "width": 1068
+ },
+ "archive/2016-2018/by-the-bare-tree/02.jpg": {
+  "variants": [
+   800,
+   1600
+  ],
+  "width": 2000
+ },
+ "archive/2016-2018/by-the-bare-tree/03.jpg": {
+  "variants": [
+   800
+  ],
+  "width": 1500
+ },
+ "archive/2016-2018/by-the-bare-tree/04.jpg": {
+  "variants": [
+   800,
+   1600
+  ],
+  "width": 2000
+ },
+ "archive/2016-2018/figures-and-a-fish/01.jpg": {
+  "variants": [
+   800,
+   1600
+  ],
+  "width": 2000
+ },
+ "archive/2016-2018/figures-and-a-fish/02.jpg": {
+  "variants": [
+   800,
+   1600
+  ],
+  "width": 2000
+ },
+ "archive/2016-2018/figures-and-a-fish/03.jpg": {
+  "variants": [
+   800,
+   1600
+  ],
+  "width": 2000
+ },
+ "archive/2016-2018/figures-and-a-fish/04.jpg": {
+  "variants": [
+   800,
+   1600
+  ],
+  "width": 2000
+ },
+ "archive/2016-2018/old-man/01.jpg": {
+  "variants": [
+   800
+  ],
+  "width": 1355
+ },
+ "archive/2016-2018/old-man/02.jpg": {
+  "variants": [
+   800
+  ],
+  "width": 1500
+ },
+ "archive/2016-2018/old-man/03.jpg": {
+  "variants": [
+   800
+  ],
+  "width": 1500
+ },
+ "archive/2016-2018/old-man/04.jpg": {
+  "variants": [
+   800
+  ],
+  "width": 1500
+ },
+ "archive/2016-2018/song-tan/01.jpg": {
+  "variants": [
+   800,
+   1600
+  ],
+  "width": 2000
+ },
+ "archive/2016-2018/song-tan/02.jpg": {
+  "variants": [
+   800
+  ],
+  "width": 1500
+ },
+ "archive/2016-2018/song-tan/03.jpg": {
+  "variants": [
+   800
+  ],
+  "width": 1500
+ },
+ "archive/2016-2018/song-tan/04.jpg": {
+  "variants": [
+   800,
+   1600
+  ],
+  "width": 2000
+ },
+ "archive/2016-2018/standing-faces/01.jpg": {
+  "variants": [
+   800,
+   1600
+  ],
+  "width": 2000
+ },
+ "archive/2016-2018/standing-faces/02.jpg": {
+  "variants": [
+   800,
+   1600
+  ],
+  "width": 2000
+ },
+ "archive/2016-2018/standing-faces/03.jpg": {
+  "variants": [
+   800,
+   1600
+  ],
+  "width": 2000
+ },
+ "archive/2016-2018/standing-faces/04.jpg": {
+  "variants": [
+   800
+  ],
+  "width": 1500
+ },
+ "archive/2016-2018/the-leaf-and-the-faces/01.jpg": {
+  "variants": [
+   800,
+   1600
+  ],
+  "width": 2000
+ },
+ "archive/2016-2018/the-leaf-and-the-faces/02.jpg": {
+  "variants": [
+   800,
+   1600
+  ],
+  "width": 2000
+ },
+ "archive/2016-2018/the-leaf-and-the-faces/03.jpg": {
+  "variants": [
+   800,
+   1600
+  ],
+  "width": 2000
+ },
+ "archive/2016-2018/the-leaf-and-the-faces/04.jpg": {
+  "variants": [
+   800
+  ],
+  "width": 1500
+ },
+ "archive/2016-2018/the-red-face/01.jpg": {
+  "variants": [
+   800
+  ],
+  "width": 1080
+ },
+ "archive/2016-2018/the-red-face/02.jpg": {
+  "variants": [
+   800
+  ],
+  "width": 1500
+ },
+ "archive/2016-2018/the-red-face/03.jpg": {
+  "variants": [
+   800
+  ],
+  "width": 1500
+ },
+ "archive/2016-2018/the-red-face/04.jpg": {
+  "variants": [
+   800
+  ],
+  "width": 1500
+ },
+ "archive/2016-2018/under-a-small-sun/01.jpg": {
+  "variants": [
+   800
+  ],
+  "width": 1054
+ },
+ "archive/2016-2018/under-a-small-sun/02.jpg": {
+  "variants": [
+   800,
+   1600
+  ],
+  "width": 2000
+ },
+ "archive/2016-2018/under-a-small-sun/03.jpg": {
+  "variants": [
+   800,
+   1600
+  ],
+  "width": 2000
+ },
+ "archive/2016-2018/under-a-small-sun/04.jpg": {
+  "variants": [],
+  "width": 600
+ },
  "archive/2020-2023/a-flower-among-strangers/01.jpg": {
   "variants": [
    800,

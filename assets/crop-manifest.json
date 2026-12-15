@@ -1,4 +1,145 @@
 {
+ "archive/2016-2018/21-faces/01.jpg": {
+  "box": [
+   0,
+   0,
+   1587,
+   2000
+  ],
+  "height": 2000,
+  "variants": [
+   800
+  ],
+  "width": 1587
+ },
+ "archive/2016-2018/a-strange-garden/01.jpg": {
+  "box": [
+   0,
+   0,
+   1020,
+   814
+  ],
+  "height": 814,
+  "variants": [
+   800
+  ],
+  "width": 1020
+ },
+ "archive/2016-2018/a-yellow-spring/01.jpg": {
+  "box": [
+   0,
+   0,
+   1136,
+   900
+  ],
+  "height": 900,
+  "variants": [
+   800
+  ],
+  "width": 1136
+ },
+ "archive/2016-2018/by-the-bare-tree/01.jpg": {
+  "box": [
+   0,
+   0,
+   1068,
+   856
+  ],
+  "height": 856,
+  "variants": [
+   800
+  ],
+  "width": 1068
+ },
+ "archive/2016-2018/figures-and-a-fish/01.jpg": {
+  "box": [
+   35,
+   90,
+   1965,
+   1425
+  ],
+  "height": 1107,
+  "variants": [
+   800
+  ],
+  "width": 1600
+ },
+ "archive/2016-2018/old-man/01.jpg": {
+  "box": [
+   252,
+   377,
+   1089,
+   1452
+  ],
+  "height": 1075,
+  "variants": [
+   800
+  ],
+  "width": 837
+ },
+ "archive/2016-2018/song-tan/01.jpg": {
+  "box": [
+   30,
+   55,
+   1925,
+   1455
+  ],
+  "height": 1182,
+  "variants": [
+   800
+  ],
+  "width": 1600
+ },
+ "archive/2016-2018/standing-faces/01.jpg": {
+  "box": [
+   40,
+   22,
+   1962,
+   1322
+  ],
+  "height": 1082,
+  "variants": [
+   800
+  ],
+  "width": 1600
+ },
+ "archive/2016-2018/the-leaf-and-the-faces/01.jpg": {
+  "box": [
+   55,
+   30,
+   1975,
+   1395
+  ],
+  "height": 1138,
+  "variants": [
+   800
+  ],
+  "width": 1600
+ },
+ "archive/2016-2018/the-red-face/01.jpg": {
+  "box": [
+   185,
+   215,
+   902,
+   1245
+  ],
+  "height": 1030,
+  "variants": [],
+  "width": 717
+ },
+ "archive/2016-2018/under-a-small-sun/01.jpg": {
+  "box": [
+   0,
+   0,
+   1054,
+   842
+  ],
+  "height": 842,
+  "variants": [
+   800
+  ],
+  "width": 1054
+ },
  "archive/2020-2023/a-flower-among-strangers/01.jpg": {
   "box": [
    100,

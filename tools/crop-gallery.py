@@ -2,7 +2,8 @@
 """Crop the white wall out of Gallery card photos; keep only the canvas.
 
 Covers every card cover used by gallery.html (Selected 12 + Archive 35
-+ Archive 2020–2023 early works 40)
++ Archive 2020–2023 early works 40
++ Archive 2016–2018 early works 11)
 and the 9 series pages: 47 unique source photos, all of them paintings
 photographed on a light wall. Writes full-resolution crops to
 assets/crop/<source path> plus 800/1600 responsive variants, and
@@ -119,6 +120,17 @@ CROPS = {
     'archive/2020-2023/lunch-time/01.jpg': (0, 0, 2000, 1501),
     'archive/2020-2023/the-gathering/01.jpg': (0, 0, 2000, 1534),
     'archive/2020-2023/mother-and-child/01.jpg': (0, 0, 1397, 2000),
+    'archive/2016-2018/song-tan/01.jpg': (30, 55, 1925, 1455),
+    'archive/2016-2018/under-a-small-sun/01.jpg': (0, 0, 1054, 842),
+    'archive/2016-2018/21-faces/01.jpg': (0, 0, 1587, 2000),
+    'archive/2016-2018/a-strange-garden/01.jpg': (0, 0, 1020, 814),
+    'archive/2016-2018/a-yellow-spring/01.jpg': (0, 0, 1136, 900),
+    'archive/2016-2018/by-the-bare-tree/01.jpg': (0, 0, 1068, 856),
+    'archive/2016-2018/old-man/01.jpg': (252, 377, 1089, 1452),
+    'archive/2016-2018/the-leaf-and-the-faces/01.jpg': (55, 30, 1975, 1395),
+    'archive/2016-2018/figures-and-a-fish/01.jpg': (35, 90, 1965, 1425),
+    'archive/2016-2018/the-red-face/01.jpg': (185, 215, 902, 1245),
+    'archive/2016-2018/standing-faces/01.jpg': (40, 22, 1962, 1322),
 }
 
 
