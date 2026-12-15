@@ -343,7 +343,7 @@ PERIOD_CARD_COVER_OVERRIDES = {
 # 2013–2015 hang (6-column grid in gallery-page.css): the long scroll
 # takes a full wall, the wide landscape spans four columns beside the
 # corridor scroll, Sun and Chinese 1 pair as equal halves, the vertical
-# installations form a trio, Blue 3 closes centred. Catalog order is the
+# installations form a trio closing the hang. Catalog order is the
 # hang order.
 SCROLL_LAYOUT = {
     "Landscape 1": (" card--scroll-full",
@@ -358,7 +358,6 @@ SCROLL_LAYOUT = {
     "Landscape – Chinese 1": (" card--half",
                               "(max-width: 599px) calc(100vw - 48px), "
                               "(max-width: 899px) 45vw, 488px"),
-    "Landscape – Blue 3": (" card--scroll-coda card--narrow", CARD_SIZES),
 }
 
 
@@ -595,9 +594,9 @@ def main() -> int:
         '</head>\n<body>\n<p>This work is now shown as '
         '<a href="three-men-waiting.html">Three Men, Waiting</a>.</p>\n'
         '</body>\n</html>\n', encoding="utf-8")
-    # Landscape – Blue 4/5 were removed by the artist 2026-12-15; keep
+    # Landscape – Blue 3/4/5 were removed by the artist 2026-12-15; keep
     # their old URLs as redirects to the 2013–2015 archive period.
-    for slug in ("landscape-blue-4", "landscape-blue-5"):
+    for slug in (("landscape-blue-3", "landscape-blue-4", "landscape-blue-5")):
         (works_dir / f"{slug}.html").write_text(
             '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
             '<title>Archive 2013–2015 — Shengpeng Song</title>\n'

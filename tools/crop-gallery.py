@@ -133,7 +133,6 @@ CROPS = {
     'archive/2016-2018/standing-faces/01.jpg': (45, 30, 1955, 1315),    'archive/2013-2015/landscape-abandon-5/01.jpg': (0, 0, 1564, 1956),
     'archive/2013-2015/landscape-blue-1/01.jpg': (30, 40, 1464, 1960),
     'archive/2013-2015/landscape-blue-2/01.jpg': (120, 40, 1374, 1960),
-    'archive/2013-2015/landscape-blue-3/01.jpg': (182, 100, 1030, 1900),
     # Blue 4/5 removed by the artist 2026-12-15; Sun/1/2 boxes corrected
     # to the full painting (Sun's circle was cut, Landscape 1's left end
     # was cropped off). Chinese 1's card uses the installation panorama
