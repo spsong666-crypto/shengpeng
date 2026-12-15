@@ -498,7 +498,7 @@ def refresh_gallery_and_series() -> None:
                   selected_cards(), "gallery selected")
     text = inject(text, r'(<div class="series-grid">).*?(</div><p class="archive-pointer">)',
                   series_index_cards(), "gallery series index")
-    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=13", text)
+    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=14", text)
     text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=29", text)
     gallery_file.write_text(text, encoding="utf-8")
 
@@ -526,7 +526,7 @@ def refresh_gallery_and_series() -> None:
     text = re.sub(r'(<div class="section-title"><p>).*?(</p></div>)',
                   lambda m: m.group(1) + periods_label + m.group(2),
                   text, count=1, flags=re.S)
-    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=13", text)
+    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=14", text)
     text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=29", text)
     archive_file.write_text(text, encoding="utf-8")
 

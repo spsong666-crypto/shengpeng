@@ -39,9 +39,8 @@
 .gallery .period-switch button[aria-pressed="true"]{color:#1C1C1B;border-bottom-color:#1C1C1B}
 .gallery .period-switch button[aria-pressed="true"] .period-count{color:#6E6E6A}
 @media(max-width:599px){
- .gallery .period-switch{flex-wrap:nowrap;overflow-x:auto;gap:26px;margin-top:26px;padding:16px 0 18px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
- .gallery .period-switch::-webkit-scrollbar{display:none}
- .gallery .period-switch button{flex:0 0 auto;font-size:16px}
+ .gallery .period-switch{flex-wrap:wrap;overflow:visible;gap:4px 24px;margin-top:26px;padding:14px 0 16px}
+ .gallery .period-switch button{flex:0 1 auto;font-size:16px;padding:10px 0;min-height:44px}
 }
 
 .gallery a.card{text-decoration:none}
