@@ -392,7 +392,7 @@ def refresh_gallery_and_series() -> None:
     text = inject(text, r'(<div class="series-grid">).*?(</div><p class="archive-pointer">)',
                   series_index_cards(), "gallery series index")
     text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=10", text)
-    text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=27", text)
+    text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=28", text)
     gallery_file.write_text(text, encoding="utf-8")
 
     archive_file = ROOT / "archive.html"
@@ -420,7 +420,7 @@ def refresh_gallery_and_series() -> None:
                   lambda m: m.group(1) + periods_label + m.group(2),
                   text, count=1, flags=re.S)
     text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=10", text)
-    text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=27", text)
+    text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=28", text)
     archive_file.write_text(text, encoding="utf-8")
 
     for group in series_data():
@@ -438,13 +438,13 @@ def refresh_gallery_and_series() -> None:
                       text, count=1)
         text = text.replace("<h1>Series not found</h1>", "<h2>Series not found</h2>")
         text = text.replace("assets/series-detail.css?v=3", "assets/series-detail.css?v=4")
-        text = text.replace("assets/gallery.js?v=26", "assets/gallery.js?v=27")
+        text = text.replace("assets/gallery.js?v=26", "assets/gallery.js?v=28")
         text = text.replace("assets/series-detail.js?v=4", "assets/series-detail.js?v=5")
         if "opt-manifest.js" not in text:
             text = text.replace(
-                '<script src="../../../assets/gallery.js?v=27" defer></script>',
+                '<script src="../../../assets/gallery.js?v=28" defer></script>',
                 '<script src="../../../assets/opt-manifest.js" defer></script>'
-                '<script src="../../../assets/gallery.js?v=27" defer></script>')
+                '<script src="../../../assets/gallery.js?v=28" defer></script>')
         page.write_text(text, encoding="utf-8")
 
 

@@ -35,3 +35,7 @@
  .home .editorial-intro{flex-direction:column;align-items:flex-start;gap:24px}
  .home .editorial-index{text-align:left}
 }
+/* Selected hang: same-size rows, captions bottom-aligned; the small
+   40x30 work is shown nearer its true scale in the final row. */
+.home .work-card--small .artwork-link{width:72%;margin:0 auto}
+.home .work-card--small figcaption.work-caption{padding-left:14%}
