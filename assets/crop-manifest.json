@@ -1,4 +1,285 @@
 {
+ "archive/2011-2013/farmer-in-shanxi-i/01.jpg": {
+  "box": [
+   0,
+   0,
+   772,
+   960
+  ],
+  "height": 960,
+  "variants": [],
+  "width": 772
+ },
+ "archive/2011-2013/farmer-in-shanxi-ii/01.jpg": {
+  "box": [
+   0,
+   0,
+   769,
+   960
+  ],
+  "height": 960,
+  "variants": [],
+  "width": 769
+ },
+ "archive/2011-2013/farmer-in-shanxi-iii/01.jpg": {
+  "box": [
+   0,
+   0,
+   804,
+   960
+  ],
+  "height": 960,
+  "variants": [
+   800
+  ],
+  "width": 804
+ },
+ "archive/2011-2013/farmer-in-shanxi-iv/01.jpg": {
+  "box": [
+   0,
+   0,
+   734,
+   960
+  ],
+  "height": 960,
+  "variants": [],
+  "width": 734
+ },
+ "archive/2011-2013/farmer-in-shanxi-v/01.jpg": {
+  "box": [
+   0,
+   0,
+   960,
+   804
+  ],
+  "height": 804,
+  "variants": [
+   800
+  ],
+  "width": 960
+ },
+ "archive/2011-2013/model-in-class-ii/01.jpg": {
+  "box": [
+   0,
+   0,
+   727,
+   960
+  ],
+  "height": 960,
+  "variants": [],
+  "width": 727
+ },
+ "archive/2011-2013/my-sister/01.jpg": {
+  "box": [
+   0,
+   0,
+   640,
+   857
+  ],
+  "height": 857,
+  "variants": [],
+  "width": 640
+ },
+ "archive/2011-2013/portrait-for-a-friend/01.jpg": {
+  "box": [
+   57,
+   38,
+   660,
+   845
+  ],
+  "height": 807,
+  "variants": [],
+  "width": 603
+ },
+ "archive/2011-2013/self-portraits/01.jpg": {
+  "box": [
+   109,
+   10,
+   531,
+   950
+  ],
+  "height": 940,
+  "variants": [],
+  "width": 422
+ },
+ "archive/2011-2013/the-child-in-my-hometown/01.jpg": {
+  "box": [
+   0,
+   0,
+   717,
+   960
+  ],
+  "height": 960,
+  "variants": [],
+  "width": 717
+ },
+ "archive/2011-2013/the-children-in-shandong/01.jpg": {
+  "box": [
+   0,
+   0,
+   766,
+   960
+  ],
+  "height": 960,
+  "variants": [],
+  "width": 766
+ },
+ "archive/2011-2013/two-generations/01.jpg": {
+  "box": [
+   0,
+   0,
+   806,
+   960
+  ],
+  "height": 960,
+  "variants": [
+   800
+  ],
+  "width": 806
+ },
+ "archive/2013-2015/landscape-1/01.jpg": {
+  "box": [
+   90,
+   370,
+   1910,
+   889
+  ],
+  "height": 456,
+  "variants": [
+   800
+  ],
+  "width": 1600
+ },
+ "archive/2013-2015/landscape-2/01.jpg": {
+  "box": [
+   260,
+   270,
+   1840,
+   795
+  ],
+  "height": 525,
+  "variants": [
+   800
+  ],
+  "width": 1580
+ },
+ "archive/2013-2015/landscape-abandon-5/01.jpg": {
+  "box": [
+   0,
+   0,
+   1564,
+   1956
+  ],
+  "height": 1956,
+  "variants": [
+   800
+  ],
+  "width": 1564
+ },
+ "archive/2013-2015/landscape-blue-1/01.jpg": {
+  "box": [
+   30,
+   40,
+   1464,
+   1960
+  ],
+  "height": 1920,
+  "variants": [
+   800
+  ],
+  "width": 1434
+ },
+ "archive/2013-2015/landscape-blue-2/01.jpg": {
+  "box": [
+   120,
+   40,
+   1374,
+   1960
+  ],
+  "height": 1920,
+  "variants": [
+   800
+  ],
+  "width": 1254
+ },
+ "archive/2013-2015/landscape-blue-3/01.jpg": {
+  "box": [
+   182,
+   100,
+   1030,
+   1900
+  ],
+  "height": 1800,
+  "variants": [
+   800
+  ],
+  "width": 848
+ },
+ "archive/2013-2015/landscape-blue-4/01.jpg": {
+  "box": [
+   120,
+   160,
+   1374,
+   1840
+  ],
+  "height": 1680,
+  "variants": [
+   800
+  ],
+  "width": 1254
+ },
+ "archive/2013-2015/landscape-blue-5/01.jpg": {
+  "box": [
+   192,
+   0,
+   1089,
+   1500
+  ],
+  "height": 1500,
+  "variants": [
+   800
+  ],
+  "width": 897
+ },
+ "archive/2013-2015/landscape-chinese-1/01.jpg": {
+  "box": [
+   0,
+   0,
+   2000,
+   626
+  ],
+  "height": 501,
+  "variants": [
+   800
+  ],
+  "width": 1600
+ },
+ "archive/2013-2015/landscape-chinese-2/01.jpg": {
+  "box": [
+   60,
+   0,
+   1440,
+   2000
+  ],
+  "height": 2000,
+  "variants": [
+   800
+  ],
+  "width": 1380
+ },
+ "archive/2013-2015/landscape-sun/01.jpg": {
+  "box": [
+   280,
+   120,
+   1680,
+   915
+  ],
+  "height": 795,
+  "variants": [
+   800
+  ],
+  "width": 1400
+ },
  "archive/2016-2018/21-faces/01.jpg": {
   "box": [
    0,

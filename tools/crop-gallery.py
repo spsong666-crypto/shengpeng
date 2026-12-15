@@ -3,7 +3,8 @@
 
 Covers every card cover used by gallery.html (Selected 12 + Archive 35
 + Archive 2020–2023 early works 40
-+ Archive 2016–2018 early works 11)
++ Archive 2016–2018 early works 11
++ Archive 2013–2015 / 2011–2013 early works 23)
 and the 9 series pages: 47 unique source photos, all of them paintings
 photographed on a light wall. Writes full-resolution crops to
 assets/crop/<source path> plus 800/1600 responsive variants, and
@@ -130,7 +131,29 @@ CROPS = {
     'archive/2016-2018/the-leaf-and-the-faces/01.jpg': (55, 30, 1975, 1395),
     'archive/2016-2018/figures-and-a-fish/01.jpg': (35, 90, 1965, 1425),
     'archive/2016-2018/the-red-face/01.jpg': (185, 215, 902, 1245),
-    'archive/2016-2018/standing-faces/01.jpg': (40, 22, 1962, 1322),
+    'archive/2016-2018/standing-faces/01.jpg': (40, 22, 1962, 1322),    'archive/2013-2015/landscape-abandon-5/01.jpg': (0, 0, 1564, 1956),
+    'archive/2013-2015/landscape-blue-1/01.jpg': (30, 40, 1464, 1960),
+    'archive/2013-2015/landscape-blue-2/01.jpg': (120, 40, 1374, 1960),
+    'archive/2013-2015/landscape-blue-3/01.jpg': (182, 100, 1030, 1900),
+    'archive/2013-2015/landscape-blue-4/01.jpg': (120, 160, 1374, 1840),
+    'archive/2013-2015/landscape-blue-5/01.jpg': (192, 0, 1089, 1500),
+    'archive/2013-2015/landscape-sun/01.jpg': (280, 120, 1680, 915),
+    'archive/2013-2015/landscape-2/01.jpg': (260, 270, 1840, 795),
+    'archive/2013-2015/landscape-1/01.jpg': (90, 370, 1910, 889),
+    'archive/2013-2015/landscape-chinese-2/01.jpg': (60, 0, 1440, 2000),
+    'archive/2013-2015/landscape-chinese-1/01.jpg': (0, 0, 2000, 626),
+    'archive/2011-2013/farmer-in-shanxi-i/01.jpg': (0, 0, 772, 960),
+    'archive/2011-2013/farmer-in-shanxi-ii/01.jpg': (0, 0, 769, 960),
+    'archive/2011-2013/farmer-in-shanxi-iii/01.jpg': (0, 0, 804, 960),
+    'archive/2011-2013/farmer-in-shanxi-iv/01.jpg': (0, 0, 734, 960),
+    'archive/2011-2013/farmer-in-shanxi-v/01.jpg': (0, 0, 960, 804),
+    'archive/2011-2013/model-in-class-ii/01.jpg': (0, 0, 727, 960),
+    'archive/2011-2013/my-sister/01.jpg': (0, 0, 640, 857),
+    'archive/2011-2013/the-child-in-my-hometown/01.jpg': (0, 0, 717, 960),
+    'archive/2011-2013/the-children-in-shandong/01.jpg': (0, 0, 766, 960),
+    'archive/2011-2013/two-generations/01.jpg': (0, 0, 806, 960),
+    'archive/2011-2013/portrait-for-a-friend/01.jpg': (57, 38, 660, 845),
+    'archive/2011-2013/self-portraits/01.jpg': (109, 10, 531, 950),
 }
 
 

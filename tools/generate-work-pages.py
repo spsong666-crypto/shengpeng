@@ -375,8 +375,14 @@ def refresh_gallery_and_series() -> None:
                          r'(</div></div><div class="archive-period" id="archive-2016-2018">)',
                   period_cards("2020–2023"), "gallery archive 2020-2023")
     text = inject(text, r'(<div class="grid" id="archive-2016-2018-grid">).*?'
-                         r'(</div></div></section><dialog)',
+                         r'(</div></div><div class="archive-period" id="archive-2013-2015">)',
                   period_cards("2016–2018"), "gallery archive 2016-2018")
+    text = inject(text, r'(<div class="grid" id="archive-2013-2015-grid">).*?'
+                         r'(</div></div><div class="archive-period" id="archive-2011-2013">)',
+                  period_cards("2013–2015"), "gallery archive 2013-2015")
+    text = inject(text, r'(<div class="grid" id="archive-2011-2013-grid">).*?'
+                         r'(</div></div></section><dialog)',
+                  period_cards("2011–2013"), "gallery archive 2011-2013")
     # Archive period switch under the Archive heading; drop the old
     # intro-area period filter. Regenerated each run so new periods and
     # counts appear automatically. Default pressed = latest period;

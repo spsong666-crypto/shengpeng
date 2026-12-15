@@ -2366,6 +2366,420 @@
           "view": "detail"
         }
       ]
+    },
+    {
+      "title": "Landscape – Abandon 5",
+      "series": "",
+      "period": "2013–2015",
+      "year": 2014,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2013-2015/landscape-abandon-5/01.jpg",
+          "view": "primary"
+        }
+      ]
+    },
+    {
+      "title": "Landscape – Blue 1",
+      "series": "",
+      "period": "2013–2015",
+      "year": 2014,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2013-2015/landscape-blue-1/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2013-2015/landscape-blue-1/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2013-2015/landscape-blue-1/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2013-2015/landscape-blue-1/04.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2013-2015/landscape-blue-1/05.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Landscape – Blue 2",
+      "series": "",
+      "period": "2013–2015",
+      "year": 2014,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2013-2015/landscape-blue-2/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2013-2015/landscape-blue-2/02.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Landscape – Blue 3",
+      "series": "",
+      "period": "2013–2015",
+      "year": 2014,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2013-2015/landscape-blue-3/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2013-2015/landscape-blue-3/02.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Landscape – Blue 4",
+      "series": "",
+      "period": "2013–2015",
+      "year": 2014,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2013-2015/landscape-blue-4/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2013-2015/landscape-blue-4/02.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Landscape – Blue 5",
+      "series": "",
+      "period": "2013–2015",
+      "year": 2014,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2013-2015/landscape-blue-5/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2013-2015/landscape-blue-5/02.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Landscape – Sun",
+      "series": "",
+      "period": "2013–2015",
+      "year": 2015,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2013-2015/landscape-sun/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2013-2015/landscape-sun/02.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Landscape 2",
+      "series": "",
+      "period": "2013–2015",
+      "year": 2015,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2013-2015/landscape-2/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2013-2015/landscape-2/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2013-2015/landscape-2/03.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Landscape 1",
+      "series": "",
+      "period": "2013–2015",
+      "year": 2015,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2013-2015/landscape-1/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2013-2015/landscape-1/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2013-2015/landscape-1/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2013-2015/landscape-1/04.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2013-2015/landscape-1/05.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Landscape – Chinese 2",
+      "series": "",
+      "period": "2013–2015",
+      "year": 2015,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2013-2015/landscape-chinese-2/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2013-2015/landscape-chinese-2/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2013-2015/landscape-chinese-2/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2013-2015/landscape-chinese-2/04.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2013-2015/landscape-chinese-2/05.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Landscape – Chinese 1",
+      "series": "",
+      "period": "2013–2015",
+      "year": 2015,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2013-2015/landscape-chinese-1/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2013-2015/landscape-chinese-1/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2013-2015/landscape-chinese-1/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2013-2015/landscape-chinese-1/04.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2013-2015/landscape-chinese-1/05.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Farmer in Shanxi I",
+      "series": "",
+      "period": "2011–2013",
+      "year": 2012,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2011-2013/farmer-in-shanxi-i/01.jpg",
+          "view": "primary"
+        }
+      ]
+    },
+    {
+      "title": "Farmer in Shanxi II",
+      "series": "",
+      "period": "2011–2013",
+      "year": 2012,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2011-2013/farmer-in-shanxi-ii/01.jpg",
+          "view": "primary"
+        }
+      ]
+    },
+    {
+      "title": "Farmer in Shanxi III",
+      "series": "",
+      "period": "2011–2013",
+      "year": 2012,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2011-2013/farmer-in-shanxi-iii/01.jpg",
+          "view": "primary"
+        }
+      ]
+    },
+    {
+      "title": "Farmer in Shanxi IV",
+      "series": "",
+      "period": "2011–2013",
+      "year": 2012,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2011-2013/farmer-in-shanxi-iv/01.jpg",
+          "view": "primary"
+        }
+      ]
+    },
+    {
+      "title": "Farmer in Shanxi V",
+      "series": "",
+      "period": "2011–2013",
+      "year": 2012,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2011-2013/farmer-in-shanxi-v/01.jpg",
+          "view": "primary"
+        }
+      ]
+    },
+    {
+      "title": "Model in Class II",
+      "series": "",
+      "period": "2011–2013",
+      "year": 2012,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2011-2013/model-in-class-ii/01.jpg",
+          "view": "primary"
+        }
+      ]
+    },
+    {
+      "title": "My Sister",
+      "series": "",
+      "period": "2011–2013",
+      "year": "",
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2011-2013/my-sister/01.jpg",
+          "view": "primary"
+        }
+      ]
+    },
+    {
+      "title": "The Child in My Hometown",
+      "series": "",
+      "period": "2011–2013",
+      "year": 2012,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2011-2013/the-child-in-my-hometown/01.jpg",
+          "view": "primary"
+        }
+      ]
+    },
+    {
+      "title": "The Children in Shandong",
+      "series": "",
+      "period": "2011–2013",
+      "year": 2012,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2011-2013/the-children-in-shandong/01.jpg",
+          "view": "primary"
+        }
+      ]
+    },
+    {
+      "title": "Two Generations",
+      "series": "",
+      "period": "2011–2013",
+      "year": 2012,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2011-2013/two-generations/01.jpg",
+          "view": "primary"
+        }
+      ]
+    },
+    {
+      "title": "Portrait for a Friend",
+      "series": "",
+      "period": "2011–2013",
+      "year": 2013,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2011-2013/portrait-for-a-friend/01.jpg",
+          "view": "primary"
+        }
+      ]
+    },
+    {
+      "title": "Self-Portraits",
+      "series": "",
+      "period": "2011–2013",
+      "year": 2013,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2011-2013/self-portraits/01.jpg",
+          "view": "primary"
+        }
+      ]
     }
   ]
 }
