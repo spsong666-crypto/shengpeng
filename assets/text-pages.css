@@ -37,3 +37,12 @@
   .about-reading .artist-portrait img{max-width:min(360px,100%)}
   .contact-main .contact{grid-template-columns:minmax(0,1fr);row-gap:42px;padding-top:44px}
 }
+/* About: studio view breaks the reading column between biography and
+   practice, offset into the gutter so the two photographs never stack. */
+.about-body .studio-wide{margin:4px 0 60px -76px;width:calc(100% + 76px)}
+.about-body .studio-wide img{display:block;width:100%;height:auto}
+.about-body .studio-wide figcaption{padding:10px 0 0 76px;color:#96918a;font-size:11.5px;line-height:1.4}
+@media(max-width:800px){
+  .about-body .studio-wide{margin:0 0 48px;width:100%}
+  .about-body .studio-wide figcaption{padding-left:0}
+}

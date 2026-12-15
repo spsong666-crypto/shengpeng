@@ -57,3 +57,15 @@
 .gallery .archive-pointer a{color:#1C1C1B}
 .gallery .archive-panel{margin-top:0;border-top:0}
 @media(max-width:599px){.gallery .series-panel{margin-top:56px;padding-top:48px}}
+/* Works page: visual series cards (representative cover + name + count). */
+.gallery .series-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:56px 48px;align-items:end}
+.gallery .series-card{min-width:0;display:flex;flex-direction:column;text-decoration:none}
+.gallery .series-card-image{display:block;width:100%;aspect-ratio:4/5;overflow:hidden;line-height:0}
+.gallery .series-card-image img{display:block;width:100%;height:100%;object-fit:contain;object-position:center bottom;transition:opacity .3s ease}
+.gallery .series-card:hover img{opacity:.92}
+.gallery .series-card-label{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:12px 0 0}
+.gallery .series-card-name{font-size:17px;color:#1C1C1B;letter-spacing:-.01em}
+.gallery .series-card:hover .series-card-name{text-decoration:underline;text-underline-offset:4px}
+.gallery .series-card-count{font-size:12px;color:#8A8A85;letter-spacing:.04em;white-space:nowrap}
+@media(min-width:600px) and (max-width:899px){.gallery .series-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 40px}}
+@media(max-width:599px){.gallery .series-grid{grid-template-columns:1fr;row-gap:44px}}

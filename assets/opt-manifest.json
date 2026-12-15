@@ -1384,26 +1384,6 @@
   ],
   "width": 2000
  },
- "archive/2020-2023/three-men-closer/01.jpg": {
-  "variants": [
-   800
-  ],
-  "width": 1500
- },
- "archive/2020-2023/three-men-closer/02.jpg": {
-  "variants": [
-   800,
-   1600
-  ],
-  "width": 2000
- },
- "archive/2020-2023/three-men-closer/03.jpg": {
-  "variants": [
-   800,
-   1600
-  ],
-  "width": 2000
- },
  "archive/2020-2023/three-men-waiting/01.jpg": {
   "variants": [
    800,
@@ -1426,6 +1406,26 @@
   "width": 2000
  },
  "archive/2020-2023/three-men-waiting/04.jpg": {
+  "variants": [
+   800,
+   1600
+  ],
+  "width": 2000
+ },
+ "archive/2020-2023/three-men-waiting/05.jpg": {
+  "variants": [
+   800
+  ],
+  "width": 1500
+ },
+ "archive/2020-2023/three-men-waiting/06.jpg": {
+  "variants": [
+   800,
+   1600
+  ],
+  "width": 2000
+ },
+ "archive/2020-2023/three-men-waiting/07.jpg": {
   "variants": [
    800,
    1600

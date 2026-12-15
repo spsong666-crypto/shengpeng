@@ -335,6 +335,27 @@ def period_switch_html() -> str:
             + "".join(buttons) + "</nav>")
 
 
+def series_index_cards() -> str:
+    """Visual Series index for Works: one representative cover per series."""
+    cards = []
+    for group in series_data():
+        work = group["works"][0]
+        title = work.get("artworkTitle") or work["title"]
+        cover = GALLERY_CARD_COVER_OVERRIDES.get(
+            title, f"series/{work['folder']}/{work.get('cover') or work['images'][0]}")
+        count = len(group["works"])
+        cards.append(
+            f'<a class="series-card" href="gallery/series/{group["slug"]}/" '
+            f'aria-label="Open the {esc(group["title"])} series">'
+            f'<span class="series-card-image"><img {card_img_attrs(cover, "", CARD_SIZES)} '
+            f'alt="{esc(title)} — representative work from the {esc(group["title"])} series" '
+            f'loading="lazy" decoding="async"></span>'
+            f'<span class="series-card-label"><span class="series-card-name">'
+            f'{esc(group["title"])}</span><span class="series-card-count">'
+            f'{count} works</span></span></a>')
+    return "".join(cards)
+
+
 def series_cards(group) -> str:
     prefix = "../../../"
     cards = []
@@ -368,8 +389,10 @@ def refresh_gallery_and_series() -> None:
     text = inject(text, r'(<div class="grid" id="grid">).*?(</div></section>'
                          r'<section class="panel series-panel")',
                   selected_cards(), "gallery selected")
-    text = text.replace("assets/gallery-page.css?v=8", "assets/gallery-page.css?v=9")
-    text = text.replace("assets/gallery.js?v=26", "assets/gallery.js?v=27")
+    text = inject(text, r'(<div class="series-grid">).*?(</div><p class="archive-pointer">)',
+                  series_index_cards(), "gallery series index")
+    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=10", text)
+    text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=27", text)
     gallery_file.write_text(text, encoding="utf-8")
 
     archive_file = ROOT / "archive.html"
@@ -396,8 +419,8 @@ def refresh_gallery_and_series() -> None:
     text = re.sub(r'(<div class="section-title"><p>).*?(</p></div>)',
                   lambda m: m.group(1) + periods_label + m.group(2),
                   text, count=1, flags=re.S)
-    text = text.replace("assets/gallery-page.css?v=8", "assets/gallery-page.css?v=9")
-    text = text.replace("assets/gallery.js?v=26", "assets/gallery.js?v=27")
+    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=10", text)
+    text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=27", text)
     archive_file.write_text(text, encoding="utf-8")
 
     for group in series_data():
@@ -446,6 +469,17 @@ def main() -> int:
         next_w = siblings[i + 1] if i + 1 < len(siblings) else None
         (works_dir / f"{slugify(w['title'])}.html").write_text(
             work_page(w, prev_w, next_w), encoding="utf-8")
+    # Three Men, Closer was merged into Three Men, Waiting (same painting,
+    # confirmed by the artist 2026-12-15); keep the old URL as a redirect.
+    (works_dir / "three-men-closer.html").write_text(
+        '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
+        '<title>Three Men, Waiting — Shengpeng Song</title>\n'
+        '<meta name="robots" content="noindex">\n'
+        f'<link rel="canonical" href="{BASE}/works/three-men-waiting.html">\n'
+        '<meta http-equiv="refresh" content="0; url=three-men-waiting.html">\n'
+        '</head>\n<body>\n<p>This work is now shown as '
+        '<a href="three-men-waiting.html">Three Men, Waiting</a>.</p>\n'
+        '</body>\n</html>\n', encoding="utf-8")
     # Sitemap: main pages, series pages, German drafts, enquiry pages, works.
     # Draft legal pages (impressum/datenschutz) are noindex and excluded.
     urls = ["/", "/gallery.html", "/archive.html", "/about.html", "/contact.html",

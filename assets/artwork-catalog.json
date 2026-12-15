@@ -1590,27 +1590,17 @@
         {
           "path": "archive/2020-2023/three-men-waiting/04.jpg",
           "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "Three Men, Closer",
-      "series": "",
-      "period": "2020–2023",
-      "year": 2021,
-      "medium": "Oil on canvas",
-      "dimensions": "50 × 50 cm",
-      "images": [
-        {
-          "path": "archive/2020-2023/three-men-closer/01.jpg",
-          "view": "primary"
         },
         {
-          "path": "archive/2020-2023/three-men-closer/02.jpg",
+          "path": "archive/2020-2023/three-men-waiting/05.jpg",
           "view": "detail"
         },
         {
-          "path": "archive/2020-2023/three-men-closer/03.jpg",
+          "path": "archive/2020-2023/three-men-waiting/06.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/three-men-waiting/07.jpg",
           "view": "detail"
         }
       ]
