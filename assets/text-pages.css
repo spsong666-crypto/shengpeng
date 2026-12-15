@@ -1,23 +1,13 @@
-/* Shared geometry for text pages (About / Contact / Editions / Interiors).
+/* Shared geometry for text pages (Contact / Editions / Interiors).
    Outer container matches the header and homepage exactly: 1080px,
    32px inline padding, so content edges align with logo and nav.
-   Inside, a 300px + 76px + 640px column rhythm keeps reading lines
-   comfortable instead of stretching across the full container. */
-.about-reading,.contact-main,.simple-main{
+   About has its own stylesheet (about-page.css). */
+.contact-main,.simple-main{
   box-sizing:border-box;width:100%;max-width:1080px;margin:0 auto;
   padding:64px 32px 96px;
 }
 
-/* About: portrait/positioning aside left, reading column right. */
-.about-reading{display:grid;grid-template-columns:300px minmax(0,640px);column-gap:76px;align-items:start}
-.about-aside{position:sticky;top:96px}
-.about-reading .artist-portrait{margin:0 0 24px}
-.about-reading .artist-portrait img{max-width:300px}
-.about-reading .positioning-line{max-width:none;margin:0;padding:0;line-height:1.7}
-.about-body{min-width:0}
-.about-body .about-section:last-child{margin-bottom:0}
-
-/* Contact: mirror of the About rhythm — wide column left, aside right. */
+/* Contact: wide column left, aside right (640px + 76px + 300px). */
 .contact-main .page-title{padding:0;max-width:640px}
 .contact-main .page-title h1{margin-bottom:20px}
 .contact-main .contact{
@@ -31,20 +21,7 @@
 .simple-main>*{max-width:680px}
 
 @media(max-width:800px){
-  .about-reading,.contact-main,.simple-main{padding:40px 32px 72px}
-  .about-reading{grid-template-columns:minmax(0,1fr);row-gap:40px}
-  .about-aside{position:static}
-  .about-reading .artist-portrait img{max-width:min(360px,100%)}
+  .contact-main,.simple-main{padding:40px 32px 72px}
   .contact-main .contact{grid-template-columns:minmax(0,1fr);row-gap:42px;padding-top:44px}
 }
-/* About: studio view breaks the reading column between biography and
-   practice, offset into the gutter so the two photographs never stack. */
-.about-body .studio-wide{margin:4px 0 60px -76px;width:calc(100% + 76px)}
-.about-body .studio-wide img{display:block;width:100%;height:auto}
-.about-body .studio-wide figcaption{padding:10px 0 0 76px;color:#6E6E6A;font-size:11.5px;line-height:1.4}
-@media(max-width:800px){
-  .about-body .studio-wide{margin:0 0 48px;width:100%}
-  .about-body .studio-wide figcaption{padding-left:0}
-}
-
-@media(max-width:599px){.about-reading,.contact-main,.simple-main{padding-left:24px;padding-right:24px}}
+@media(max-width:599px){.contact-main,.simple-main{padding-left:24px;padding-right:24px}}
