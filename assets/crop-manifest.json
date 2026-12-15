@@ -139,12 +139,12 @@
  },
  "archive/2013-2015/landscape-1/01.jpg": {
   "box": [
-   285,
-   245,
-   1960,
-   825
+   66,
+   333,
+   1936,
+   827
   ],
-  "height": 554,
+  "height": 423,
   "variants": [
    800
   ],
@@ -152,16 +152,16 @@
  },
  "archive/2013-2015/landscape-2/01.jpg": {
   "box": [
-   395,
-   290,
-   1840,
-   840
+   284,
+   435,
+   1740,
+   1065
   ],
-  "height": 550,
+  "height": 630,
   "variants": [
    800
   ],
-  "width": 1445
+  "width": 1456
  },
  "archive/2013-2015/landscape-abandon-5/01.jpg": {
   "box": [
@@ -215,45 +215,6 @@
   ],
   "width": 848
  },
- "archive/2013-2015/landscape-blue-4/01.jpg": {
-  "box": [
-   120,
-   160,
-   1374,
-   1840
-  ],
-  "height": 1680,
-  "variants": [
-   800
-  ],
-  "width": 1254
- },
- "archive/2013-2015/landscape-blue-5/01.jpg": {
-  "box": [
-   192,
-   0,
-   1089,
-   1500
-  ],
-  "height": 1500,
-  "variants": [
-   800
-  ],
-  "width": 897
- },
- "archive/2013-2015/landscape-chinese-1/01.jpg": {
-  "box": [
-   65,
-   65,
-   1960,
-   510
-  ],
-  "height": 376,
-  "variants": [
-   800
-  ],
-  "width": 1600
- },
  "archive/2013-2015/landscape-chinese-2/01.jpg": {
   "box": [
    60,
@@ -269,16 +230,16 @@
  },
  "archive/2013-2015/landscape-sun/01.jpg": {
   "box": [
-   255,
-   215,
-   1615,
-   825
+   304,
+   225,
+   1640,
+   1238
   ],
-  "height": 610,
+  "height": 1013,
   "variants": [
    800
   ],
-  "width": 1360
+  "width": 1336
  },
  "archive/2016-2018/21-faces/01.jpg": {
   "box": [

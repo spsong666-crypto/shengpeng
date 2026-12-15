@@ -220,15 +220,16 @@ def caption_html(title, year, medium, size) -> str:
 
 
 def card_html(prefix, title, series, year, medium, size, base, images,
-              cover_rel, alt, loading, caption, period="2024–2026") -> str:
+              cover_rel, alt, loading, caption, period="2024–2026",
+              extra_class="", sizes=CARD_SIZES) -> str:
     data_images = esc(json.dumps(images))
-    return (f'<a class="card" href="{prefix}works/{slugify(title)}.html" '
+    return (f'<a class="card{extra_class}" href="{prefix}works/{slugify(title)}.html" '
             f'data-series="{esc(series)}" data-period="{esc(period)}" '
             f'data-title="{esc(title)}" '
             f'data-year="{esc(year)}" data-medium="{esc(medium)}" '
             f'data-size="{esc(size)}" data-base="{esc(base)}" '
             f'data-images="{data_images}" aria-label="Open {esc(title)}">'
-            f'<span class="card-image"><img {card_img_attrs(cover_rel, prefix, CARD_SIZES)} '
+            f'<span class="card-image"><img {card_img_attrs(cover_rel, prefix, sizes)} '
             f'alt="{esc(alt)}" loading="{loading}" decoding="async"></span>'
             f'{caption}</a>')
 
@@ -282,6 +283,34 @@ ARCHIVE_PERIODS = ["2024–2026", "2020–2023", "2016–2018",
                    "2013–2015", "2011–2013"]
 
 
+# Period card cover overrides: Chinese 1's primary photo is a tapered
+# perspective strip; its installation panorama reads far better as a card.
+PERIOD_CARD_COVER_OVERRIDES = {
+    "Landscape – Chinese 1": "archive/2013-2015/landscape-chinese-1/02.jpg",
+}
+
+# 2013–2015 hang (6-column grid in gallery-page.css): the long scroll
+# takes a full wall, the wide landscape spans four columns beside the
+# corridor scroll, Sun and Chinese 1 pair as equal halves, the vertical
+# installations form a trio, Blue 3 closes centred. Catalog order is the
+# hang order.
+SCROLL_LAYOUT = {
+    "Landscape 1": (" card--scroll-full",
+                    "(max-width: 599px) calc(100vw - 48px), 1016px"),
+    "Landscape 2": (" card--scroll-wide",
+                    "(max-width: 599px) calc(100vw - 48px), "
+                    "(max-width: 899px) 92vw, 664px"),
+    "Landscape – Chinese 2": (" card--scroll-side", CARD_SIZES),
+    "Landscape – Sun": (" card--half",
+                        "(max-width: 599px) calc(100vw - 48px), "
+                        "(max-width: 899px) 45vw, 488px"),
+    "Landscape – Chinese 1": (" card--half",
+                              "(max-width: 599px) calc(100vw - 48px), "
+                              "(max-width: 899px) 45vw, 488px"),
+    "Landscape – Blue 3": (" card--scroll-coda card--narrow", CARD_SIZES),
+}
+
+
 def period_cards(period: str) -> str:
     catalog = json.loads((ROOT / "assets/artwork-catalog.json").read_text(encoding="utf-8"))
     cards = []
@@ -296,10 +325,22 @@ def period_cards(period: str) -> str:
         base = paths[0].rsplit("/", 1)[0] + "/"
         names = [p.rsplit("/", 1)[1] for p in paths]
         alt = title + (f", {year}" if year else "") + (f", {medium}" if medium else "") + " — front view"
+        cover = PERIOD_CARD_COVER_OVERRIDES.get(title, paths[0])
+        extra_class, sizes = SCROLL_LAYOUT.get(title, ("", CARD_SIZES))
+        if not extra_class:
+            # Extreme ratios in the other periods get a taller/shorter
+            # image box so they fill their column instead of floating.
+            info = CROP_MANIFEST.get(cover) or {}
+            if info.get("height"):
+                ratio = info["width"] / info["height"]
+                if ratio < 0.55:
+                    extra_class = " card--narrow"
+                elif ratio >= 1.5:
+                    extra_class = " card--wide"
         cards.append(card_html(
-            "", title, "", year, medium, size, base, names, paths[0],
+            "", title, "", year, medium, size, base, names, cover,
             alt, "lazy", caption_html(title, year, medium, size),
-            period=period))
+            period=period, extra_class=extra_class, sizes=sizes))
     return "".join(cards)
 
 
@@ -405,7 +446,7 @@ def refresh_gallery_and_series() -> None:
                   selected_cards(), "gallery selected")
     text = inject(text, r'(<div class="series-grid">).*?(</div><p class="archive-pointer">)',
                   series_index_cards(), "gallery series index")
-    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=10", text)
+    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=11", text)
     text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=28", text)
     gallery_file.write_text(text, encoding="utf-8")
 
@@ -433,7 +474,7 @@ def refresh_gallery_and_series() -> None:
     text = re.sub(r'(<div class="section-title"><p>).*?(</p></div>)',
                   lambda m: m.group(1) + periods_label + m.group(2),
                   text, count=1, flags=re.S)
-    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=10", text)
+    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=11", text)
     text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=28", text)
     archive_file.write_text(text, encoding="utf-8")
 
@@ -494,6 +535,19 @@ def main() -> int:
         '</head>\n<body>\n<p>This work is now shown as '
         '<a href="three-men-waiting.html">Three Men, Waiting</a>.</p>\n'
         '</body>\n</html>\n', encoding="utf-8")
+    # Landscape – Blue 4/5 were removed by the artist 2026-12-15; keep
+    # their old URLs as redirects to the 2013–2015 archive period.
+    for slug in ("landscape-blue-4", "landscape-blue-5"):
+        (works_dir / f"{slug}.html").write_text(
+            '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
+            '<title>Archive 2013–2015 — Shengpeng Song</title>\n'
+            '<meta name="robots" content="noindex">\n'
+            f'<link rel="canonical" href="{BASE}/archive.html#archive-2013-2015">\n'
+            '<meta http-equiv="refresh" '
+            'content="0; url=../archive.html#archive-2013-2015">\n'
+            '</head>\n<body>\n<p>This work has been removed. See the '
+            '<a href="../archive.html#archive-2013-2015">2013–2015 archive</a>.</p>\n'
+            '</body>\n</html>\n', encoding="utf-8")
     # Sitemap: main pages, series pages, German drafts, enquiry pages, works.
     # Draft legal pages (impressum/datenschutz) are noindex and excluded.
     urls = ["/", "/gallery.html", "/archive.html", "/about.html", "/contact.html",

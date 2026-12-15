@@ -2358,24 +2358,6 @@
       ]
     },
     {
-      "title": "Landscape – Sun",
-      "series": "",
-      "period": "2013–2015",
-      "year": 2015,
-      "medium": "",
-      "dimensions": "",
-      "images": [
-        {
-          "path": "archive/2013-2015/landscape-sun/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2013-2015/landscape-sun/02.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
       "title": "Landscape 1",
       "series": "",
       "period": "2013–2015",
@@ -2428,36 +2410,6 @@
       ]
     },
     {
-      "title": "Landscape – Chinese 1",
-      "series": "",
-      "period": "2013–2015",
-      "year": 2015,
-      "medium": "",
-      "dimensions": "",
-      "images": [
-        {
-          "path": "archive/2013-2015/landscape-chinese-1/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2013-2015/landscape-chinese-1/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2013-2015/landscape-chinese-1/03.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2013-2015/landscape-chinese-1/04.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2013-2015/landscape-chinese-1/05.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
       "title": "Landscape – Chinese 2",
       "series": "",
       "period": "2013–2015",
@@ -2483,6 +2435,54 @@
         },
         {
           "path": "archive/2013-2015/landscape-chinese-2/05.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Landscape – Sun",
+      "series": "",
+      "period": "2013–2015",
+      "year": 2015,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2013-2015/landscape-sun/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2013-2015/landscape-sun/02.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Landscape – Chinese 1",
+      "series": "",
+      "period": "2013–2015",
+      "year": 2015,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2013-2015/landscape-chinese-1/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2013-2015/landscape-chinese-1/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2013-2015/landscape-chinese-1/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2013-2015/landscape-chinese-1/04.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2013-2015/landscape-chinese-1/05.jpg",
           "view": "detail"
         }
       ]
@@ -2563,42 +2563,6 @@
         },
         {
           "path": "archive/2013-2015/landscape-blue-3/02.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "Landscape – Blue 4",
-      "series": "",
-      "period": "2013–2015",
-      "year": 2014,
-      "medium": "",
-      "dimensions": "",
-      "images": [
-        {
-          "path": "archive/2013-2015/landscape-blue-4/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2013-2015/landscape-blue-4/02.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "Landscape – Blue 5",
-      "series": "",
-      "period": "2013–2015",
-      "year": 2014,
-      "medium": "",
-      "dimensions": "",
-      "images": [
-        {
-          "path": "archive/2013-2015/landscape-blue-5/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2013-2015/landscape-blue-5/02.jpg",
           "view": "detail"
         }
       ]

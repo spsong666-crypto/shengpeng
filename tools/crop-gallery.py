@@ -134,13 +134,14 @@ CROPS = {
     'archive/2013-2015/landscape-blue-1/01.jpg': (30, 40, 1464, 1960),
     'archive/2013-2015/landscape-blue-2/01.jpg': (120, 40, 1374, 1960),
     'archive/2013-2015/landscape-blue-3/01.jpg': (182, 100, 1030, 1900),
-    'archive/2013-2015/landscape-blue-4/01.jpg': (120, 160, 1374, 1840),
-    'archive/2013-2015/landscape-blue-5/01.jpg': (192, 0, 1089, 1500),
-    'archive/2013-2015/landscape-sun/01.jpg': (255, 215, 1615, 825),
-    'archive/2013-2015/landscape-2/01.jpg': (395, 290, 1840, 840),
-    'archive/2013-2015/landscape-1/01.jpg': (285, 245, 1960, 825),
+    # Blue 4/5 removed by the artist 2026-12-15; Sun/1/2 boxes corrected
+    # to the full painting (Sun's circle was cut, Landscape 1's left end
+    # was cropped off). Chinese 1's card uses the installation panorama
+    # (02.jpg, uncropped) instead of the tapered perspective strip.
+    'archive/2013-2015/landscape-sun/01.jpg': (304, 225, 1640, 1238),
+    'archive/2013-2015/landscape-2/01.jpg': (284, 435, 1740, 1065),
+    'archive/2013-2015/landscape-1/01.jpg': (66, 333, 1936, 827),
     'archive/2013-2015/landscape-chinese-2/01.jpg': (60, 0, 1440, 2000),
-    'archive/2013-2015/landscape-chinese-1/01.jpg': (65, 65, 1960, 510),
     'archive/2011-2013/farmer-in-shanxi-i/01.jpg': (0, 0, 772, 960),
     'archive/2011-2013/farmer-in-shanxi-ii/01.jpg': (0, 0, 769, 960),
     'archive/2011-2013/farmer-in-shanxi-iii/01.jpg': (0, 0, 804, 960),
