@@ -71,47 +71,47 @@
  },
  "archive/2011-2013/my-sister/01.jpg": {
   "box": [
+   35,
    10,
-   10,
-   635,
-   845
+   610,
+   820
   ],
-  "height": 835,
+  "height": 810,
   "variants": [],
-  "width": 625
+  "width": 575
  },
  "archive/2011-2013/portrait-for-a-friend/01.jpg": {
   "box": [
    62,
-   45,
+   105,
    655,
-   840
+   820
   ],
-  "height": 795,
+  "height": 715,
   "variants": [],
   "width": 593
  },
  "archive/2011-2013/self-portraits/01.jpg": {
   "box": [
-   109,
-   10,
-   531,
-   950
+   0,
+   0,
+   640,
+   960
   ],
-  "height": 940,
+  "height": 960,
   "variants": [],
-  "width": 422
+  "width": 640
  },
  "archive/2011-2013/the-child-in-my-hometown/01.jpg": {
   "box": [
+   25,
    5,
-   5,
-   712,
-   945
+   690,
+   930
   ],
-  "height": 940,
+  "height": 925,
   "variants": [],
-  "width": 707
+  "width": 665
  },
  "archive/2011-2013/the-children-in-shandong/01.jpg": {
   "box": [

@@ -147,12 +147,12 @@ CROPS = {
     'archive/2011-2013/farmer-in-shanxi-iv/01.jpg': (0, 0, 734, 960),
     'archive/2011-2013/farmer-in-shanxi-v/01.jpg': (0, 0, 960, 804),
     'archive/2011-2013/model-in-class-ii/01.jpg': (0, 0, 727, 960),
-    'archive/2011-2013/my-sister/01.jpg': (10, 10, 635, 845),
-    'archive/2011-2013/the-child-in-my-hometown/01.jpg': (5, 5, 712, 945),
+    'archive/2011-2013/my-sister/01.jpg': (35, 10, 610, 820),
+    'archive/2011-2013/the-child-in-my-hometown/01.jpg': (25, 5, 690, 930),
     'archive/2011-2013/the-children-in-shandong/01.jpg': (0, 0, 766, 960),
     'archive/2011-2013/two-generations/01.jpg': (0, 0, 806, 960),
-    'archive/2011-2013/portrait-for-a-friend/01.jpg': (62, 45, 655, 840),
-    'archive/2011-2013/self-portraits/01.jpg': (109, 10, 531, 950),
+    'archive/2011-2013/portrait-for-a-friend/01.jpg': (62, 105, 655, 820),
+    'archive/2011-2013/self-portraits/01.jpg': (0, 0, 640, 960),
 }
 
 
