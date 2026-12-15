@@ -8,7 +8,19 @@ if(archiveSection){syncArchiveSection();window.addEventListener("hashchange",syn
 /* Static cards (injected by tools/generate-work-pages.py) open the modal;
    without JS they link straight to the work page. */
 function bindStaticCards(scope){document.querySelectorAll(scope+" .card[data-images]").forEach(card=>{card.addEventListener("click",event=>{event.preventDefault();let images=[];try{images=JSON.parse(card.dataset.images)}catch(e){}if(!images.length)return;const base=card.dataset.base||"";const prefix=location.pathname.includes("/gallery/series/")?"../../../":"";const resolver=file=>prefix+base.split("/").filter(Boolean).map(encodeURIComponent).join("/")+"/"+encodeURIComponent(file);openDetail(images,resolver,card.dataset.title,{year:card.dataset.year,medium:card.dataset.medium,size:card.dataset.size})})})}
-window.bindStaticCards=bindStaticCards;bindStaticCards("#grid");bindStaticCards("#archive-works-grid");
-/* Series filter: hide a whole section when it has no visible works. */
-function applySeriesFilter(f){document.querySelectorAll("#grid .card,#archive-works-grid .card").forEach(card=>{card.hidden=f!=="All"&&card.dataset.series!==f});[["#selected-works","#grid"],["#archive","#archive-works-grid"]].forEach(([panel,gridSel])=>{const section=document.querySelector(panel);if(!section)return;const anyVisible=[...document.querySelectorAll(gridSel+" .card")].some(card=>!card.hidden);section.hidden=!anyVisible})}
-document.querySelectorAll("[data-series-filter]").forEach(btn=>{btn.addEventListener("click",()=>{const f=btn.dataset.seriesFilter;document.querySelectorAll("[data-series-filter]").forEach(b=>b.setAttribute("aria-pressed",String(b===btn)));applySeriesFilter(f)})});
+window.bindStaticCards=bindStaticCards;bindStaticCards("#grid");bindStaticCards("#archive-works-grid");bindStaticCards("#archive-2020-2023-grid");
+/* Series + period filters: hide a section/period with no visible works.
+   Period filter applies to Archive cards only; series filter hides
+   archive-period works (no series) when a series is chosen. */
+let activeSeries="All",activePeriod="All";
+function applyFilters(){
+ document.querySelectorAll("#grid .card").forEach(card=>{card.hidden=activeSeries!=="All"&&card.dataset.series!==activeSeries});
+ document.querySelectorAll("#archive .card").forEach(card=>{card.hidden=(activeSeries!=="All"&&card.dataset.series!==activeSeries)||(activePeriod!=="All"&&card.dataset.period!==activePeriod)});
+ const sel=document.querySelector("#selected-works");
+ if(sel)sel.hidden=![...document.querySelectorAll("#grid .card")].some(c=>!c.hidden);
+ document.querySelectorAll(".archive-period").forEach(period=>{period.hidden=![...period.querySelectorAll(".card")].some(c=>!c.hidden)});
+ const arch=document.querySelector("#archive");
+ if(arch)arch.hidden=![...document.querySelectorAll("#archive .card")].some(c=>!c.hidden);
+}
+document.querySelectorAll("[data-series-filter]").forEach(btn=>{btn.addEventListener("click",()=>{activeSeries=btn.dataset.seriesFilter;document.querySelectorAll("[data-series-filter]").forEach(b=>b.setAttribute("aria-pressed",String(b===btn)));applyFilters()})});
+document.querySelectorAll("[data-period-filter]").forEach(btn=>{btn.addEventListener("click",()=>{activePeriod=btn.dataset.periodFilter;document.querySelectorAll("[data-period-filter]").forEach(b=>b.setAttribute("aria-pressed",String(b===btn)));applyFilters()})});

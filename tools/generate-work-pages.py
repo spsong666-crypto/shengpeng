@@ -120,8 +120,13 @@ def footer(prefix: str) -> str:
 
 def work_page(work, prev_work, next_work) -> str:
     title = work["title"]
-    series = work["series"]
+    series = work.get("series") or ""
+    period = work.get("period") or ""
     series_slug = slugify(series)
+    year = str(work.get("year") or "")
+    medium = work.get("medium") or ""
+    dimensions = work.get("dimensions") or ""
+    meta_parts = [x for x in [year, medium, dimensions] if x]
     slug = slugify(title)
     canonical = f"{BASE}/works/{slug}.html"
     # Unique images, catalog order preserved.
@@ -131,22 +136,26 @@ def work_page(work, prev_work, next_work) -> str:
             seen.add(img["path"])
             images.append(img)
     primary = images[0]
-    desc = (f"{title} ({work['year']}), {work['medium']}, {work['dimensions']}. "
-            f"From the {series} series by Shengpeng Song, contemporary minimalist "
+    origin = (f"From the {series} series" if series
+              else f"From the {period} archive")
+    desc = (f"{title}" + (f" ({year})" if year else "") +
+            (f", {', '.join(meta_parts[1:])}" if len(meta_parts) > 1 else "") +
+            f". {origin} by Shengpeng Song, contemporary minimalist "
             f"portraiture, near Ingolstadt, Germany. Price on request.")
     figures = []
     for i, img in enumerate(images):
-        alt = (f"{title}, {work['year']}, {work['medium']} — "
-               f"{view_label(img['view'])}")
+        alt = (f"{title}" + (f", {year}" if year else "") +
+               (f", {medium}" if medium else "") +
+               f" — {view_label(img['view'])}")
         loading = 'fetchpriority="high"' if i == 0 else 'loading="lazy"'
         figures.append(
             f'<figure class="work-figure"><img {img_attrs(img["path"], "../", WORK_SIZES)} '
             f'alt="{esc(alt)}" {loading} decoding="async">'
             f'<figcaption>{esc(view_label(img["view"]).capitalize())}</figcaption></figure>')
-    subject = f"Enquiry: {title}, {work['year']}, {work['dimensions']}"
-    body = (f"Hello Shengpeng,\n\nI am interested in \"{title}\" "
-            f"({work['year']}, {work['medium']}, {work['dimensions']}). "
-            f"Could you please share its availability and price?\n\nThank you.")
+    subject = "Enquiry: " + ", ".join([title] + meta_parts)
+    body = (f"Hello Shengpeng,\n\nI am interested in \"{title}\""
+            + (f" ({', '.join(meta_parts)})" if meta_parts else "")
+            + ". Could you please share its availability and price?\n\nThank you.")
     mailto = (f"mailto:{EMAIL}?subject={quote(subject)}&body={quote(body)}")
     prev_link = (f'<a href="{slugify(prev_work["title"])}.html">← {esc(prev_work["title"])}</a>'
                  if prev_work else "<span></span>")
@@ -158,19 +167,19 @@ def work_page(work, prev_work, next_work) -> str:
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(title)} ({work['year']}) — Shengpeng Song</title>
+<title>{esc(title)}{f" ({year})" if year else ""} — Shengpeng Song</title>
 <meta name="description" content="{esc(desc)}">
 <meta name="theme-color" content="#fbfaf7">
 <link rel="canonical" href="{canonical}">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Shengpeng Song">
-<meta property="og:title" content="{esc(title)} ({work['year']}) — Shengpeng Song">
+<meta property="og:title" content="{esc(title)}{f" ({year})" if year else ""} — Shengpeng Song">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{canonical}">
 <meta property="og:image" content="{esc(og_image)}">
-<meta property="og:image:alt" content="{esc(title)}, {work['year']}, {esc(work['medium'])} — front view">
+<meta property="og:image:alt" content="{esc(title)} — front view">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{esc(title)} ({work['year']}) — Shengpeng Song">
+<meta name="twitter:title" content="{esc(title)}{f" ({year})" if year else ""} — Shengpeng Song">
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{esc(og_image)}">
 <link rel="stylesheet" href="../assets/site.css?v={CSS_V}">
@@ -181,14 +190,14 @@ def work_page(work, prev_work, next_work) -> str:
 <main class="work-main">
 <a class="back-link" href="../gallery.html#archive">← Back to Archive</a>
 <header class="work-heading">
-<p class="eyebrow"><a href="../gallery/series/{series_slug}/">{esc(series)}</a></p>
+<p class="eyebrow">{f'<a href="../gallery/series/{series_slug}/">{esc(series)}</a>' if series else f'<a href="../gallery.html#archive-{period.replace(chr(8211), "-")}">{esc(period)}</a>'}</p>
 <h1>{esc(title)}</h1>
-<p class="work-meta">{work['year']} · {esc(work['medium'])} · {esc(work['dimensions'])}</p>
+{f'<p class="work-meta">{" · ".join(esc(x) for x in meta_parts)}</p>' if meta_parts else ''}
 <p class="work-meta">Price on request</p>
 <p><a class="link" href="{esc(mailto)}">Enquire about this work ↗</a></p>
 </header>
 {''.join(figures)}
-<nav class="work-prev-next" aria-label="More works in {esc(series)}">{prev_link}{next_link}</nav>
+<nav class="work-prev-next" aria-label="More works">{prev_link}{next_link}</nav>
 </main>
 {footer("../")}
 <script src="../assets/site.js" defer></script>
@@ -211,10 +220,11 @@ def caption_html(title, year, medium, size) -> str:
 
 
 def card_html(prefix, title, series, year, medium, size, base, images,
-              cover_rel, alt, loading, caption) -> str:
+              cover_rel, alt, loading, caption, period="2024–2026") -> str:
     data_images = esc(json.dumps(images))
     return (f'<a class="card" href="{prefix}works/{slugify(title)}.html" '
-            f'data-series="{esc(series)}" data-title="{esc(title)}" '
+            f'data-series="{esc(series)}" data-period="{esc(period)}" '
+            f'data-title="{esc(title)}" '
             f'data-year="{esc(year)}" data-medium="{esc(medium)}" '
             f'data-size="{esc(size)}" data-base="{esc(base)}" '
             f'data-images="{data_images}" aria-label="Open {esc(title)}">'
@@ -268,6 +278,31 @@ def archive_cards() -> str:
     return "".join(cards)
 
 
+ARCHIVE_PERIODS = ["2024–2026", "2020–2023", "2016–2018",
+                   "2013–2015", "2011–2013"]
+
+
+def period_cards(period: str) -> str:
+    catalog = json.loads((ROOT / "assets/artwork-catalog.json").read_text(encoding="utf-8"))
+    cards = []
+    for work in catalog["artworks"]:
+        if work.get("period") != period:
+            continue
+        title = work["title"]
+        year = str(work.get("year") or "")
+        medium = work.get("medium") or ""
+        size = work.get("dimensions") or ""
+        paths = [img["path"] for img in work["images"]]
+        base = paths[0].rsplit("/", 1)[0] + "/"
+        names = [p.rsplit("/", 1)[1] for p in paths]
+        alt = title + (f", {year}" if year else "") + (f", {medium}" if medium else "") + " — front view"
+        cards.append(card_html(
+            "", title, "", year, medium, size, base, names, paths[0],
+            alt, "lazy", caption_html(title, year, medium, size),
+            period=period))
+    return "".join(cards)
+
+
 def series_cards(group) -> str:
     prefix = "../../../"
     cards = []
@@ -302,16 +337,19 @@ def refresh_gallery_and_series() -> None:
                          r'<section class="panel archive-panel")',
                   selected_cards(), "gallery selected")
     text = inject(text, r'(<div class="grid" id="archive-works-grid">).*?'
-                         r'(</div></div></section><dialog)',
+                         r'(</div></div><div class="archive-period" id="archive-2020-2023">)',
                   archive_cards(), "gallery archive")
+    text = inject(text, r'(<div class="grid" id="archive-2020-2023-grid">).*?'
+                         r'(</div></div></section><dialog)',
+                  period_cards("2020–2023"), "gallery archive 2020-2023")
     text = text.replace(
         "Artwork details will be added to the artwork catalog.", "Artwork details")
-    text = text.replace("assets/gallery-page.css?v=5", "assets/gallery-page.css?v=6")
-    text = text.replace("assets/gallery.js?v=23", "assets/gallery.js?v=24")
+    text = text.replace("assets/gallery-page.css?v=6", "assets/gallery-page.css?v=7")
+    text = text.replace("assets/gallery.js?v=24", "assets/gallery.js?v=25")
     if "opt-manifest.js" not in text:
-        text = text.replace('<script src="assets/gallery.js?v=24" defer></script>',
+        text = text.replace('<script src="assets/gallery.js?v=25" defer></script>',
                             '<script src="assets/opt-manifest.js" defer></script>'
-                            '<script src="assets/gallery.js?v=24" defer></script>')
+                            '<script src="assets/gallery.js?v=25" defer></script>')
     gallery_file.write_text(text, encoding="utf-8")
 
     for group in series_data():
@@ -329,13 +367,13 @@ def refresh_gallery_and_series() -> None:
                       text, count=1)
         text = text.replace("<h1>Series not found</h1>", "<h2>Series not found</h2>")
         text = text.replace("assets/series-detail.css?v=3", "assets/series-detail.css?v=4")
-        text = text.replace("assets/gallery.js?v=23", "assets/gallery.js?v=24")
+        text = text.replace("assets/gallery.js?v=24", "assets/gallery.js?v=25")
         text = text.replace("assets/series-detail.js?v=4", "assets/series-detail.js?v=5")
         if "opt-manifest.js" not in text:
             text = text.replace(
-                '<script src="../../../assets/gallery.js?v=24" defer></script>',
+                '<script src="../../../assets/gallery.js?v=25" defer></script>',
                 '<script src="../../../assets/opt-manifest.js" defer></script>'
-                '<script src="../../../assets/gallery.js?v=24" defer></script>')
+                '<script src="../../../assets/gallery.js?v=25" defer></script>')
         page.write_text(text, encoding="utf-8")
 
 
@@ -352,9 +390,9 @@ def main() -> int:
     # Prev/next within each series, catalog order.
     by_series = {}
     for w in works:
-        by_series.setdefault(w["series"], []).append(w)
+        by_series.setdefault(w.get("series") or w.get("period") or "", []).append(w)
     for w in works:
-        siblings = by_series[w["series"]]
+        siblings = by_series[w.get("series") or w.get("period") or ""]
         i = siblings.index(w)
         prev_w = siblings[i - 1] if i > 0 else None
         next_w = siblings[i + 1] if i + 1 < len(siblings) else None
@@ -365,7 +403,8 @@ def main() -> int:
     urls = ["/", "/gallery.html", "/about.html", "/contact.html",
             "/editions.html", "/interiors.html",
             "/de/index.html", "/de/about.html", "/de/contact.html"]
-    urls += [f"/gallery/series/{slugify(s)}/" for s in by_series]
+    urls += [f"/gallery/series/{slugify(s)}/" for s in by_series
+             if s in SERIES_NAMES]
     urls += [f"/works/{s}.html" for s in slugs]
     entries = "\n".join(
         f"  <url><loc>{BASE}{u}</loc></url>" for u in urls)

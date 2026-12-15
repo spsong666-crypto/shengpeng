@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Crop the white wall out of Gallery card photos; keep only the canvas.
 
-Covers every card cover used by gallery.html (Selected 12 + Archive 35)
+Covers every card cover used by gallery.html (Selected 12 + Archive 35
++ Archive 2020–2023 early works 40)
 and the 9 series pages: 47 unique source photos, all of them paintings
 photographed on a light wall. Writes full-resolution crops to
 assets/crop/<source path> plus 800/1600 responsive variants, and
@@ -78,6 +79,46 @@ CROPS = {
     'series/The Shared Void_02/the_shared_void_02_1.jpg': (211, 200, 1788, 1322),
     'series/The Shared Void_03/the_shared_void_03_1.jpg': (365, 299, 1646, 1214),
     'series/The Shared Void_04/the_shared_void_04_1.jpg': (442, 342, 1612, 1174),
+    'archive/2020-2023/the-elder/01.jpg': (35, 35, 1955, 1935),
+    'archive/2020-2023/dreaming/01.jpg': (0, 0, 1848, 1780),
+    'archive/2020-2023/standing-in-the-field/01.jpg': (0, 0, 2000, 2000),
+    'archive/2020-2023/a-flower-among-strangers/01.jpg': (100, 64, 1964, 1920),
+    'archive/2020-2023/faces-passing/01.jpg': (0, 0, 2000, 1890),
+    'archive/2020-2023/a-turning/01.jpg': (60, 30, 1940, 1970),
+    'archive/2020-2023/half-in-shadow/01.jpg': (88, 96, 1968, 1992),
+    'archive/2020-2023/the-small-dog/01.jpg': (30, 20, 1970, 1960),
+    'archive/2020-2023/resting/01.jpg': (70, 0, 1760, 1400),
+    'archive/2020-2023/blue-hands/01.jpg': (90, 110, 1400, 1820),
+    'archive/2020-2023/the-hooded-girl/01.jpg': (0, 0, 2000, 1500),
+    'archive/2020-2023/folded-hands/01.jpg': (51, 162, 1422, 1859),
+    'archive/2020-2023/by-candlelight/01.jpg': (20, 60, 1970, 1320),
+    'archive/2020-2023/three-figures/01.jpg': (0, 0, 2000, 1500),
+    'archive/2020-2023/two-empty-chairs/01.jpg': (10, 110, 1990, 1400),
+    'archive/2020-2023/figures-in-the-dark/01.jpg': (30, 130, 1940, 1430),
+    'archive/2020-2023/the-rabbit-and-the-bird/01.jpg': (40, 40, 1960, 1450),
+    'archive/2020-2023/the-waiting-crowd/01.jpg': (44, 84, 1976, 1444),
+    'archive/2020-2023/the-orange-coat/01.jpg': (45, 27, 1491, 1904),
+    'archive/2020-2023/four-together/01.jpg': (0, 0, 1500, 2000),
+    'archive/2020-2023/many-faces/01.jpg': (60, 20, 1450, 1970),
+    'archive/2020-2023/at-the-desk/01.jpg': (0, 0, 2000, 1500),
+    'archive/2020-2023/father-and-son/01.jpg': (110, 240, 1940, 1610),
+    'archive/2020-2023/wild-flowers/01.jpg': (0, 0, 2000, 1412),
+    'archive/2020-2023/three-men-waiting/01.jpg': (0, 0, 2000, 2000),
+    'archive/2020-2023/three-men-closer/01.jpg': (0, 0, 1500, 2000),
+    'archive/2020-2023/the-whole-family/01.jpg': (0, 0, 2000, 1500),
+    'archive/2020-2023/the-sleeping-child/01.jpg': (330, 170, 1610, 1400),
+    'archive/2020-2023/crying-out/01.jpg': (108, 84, 1892, 1856),
+    'archive/2020-2023/the-pig-and-the-candle/01.jpg': (92, 120, 1884, 1930),
+    'archive/2020-2023/the-pig-resting/01.jpg': (292, 260, 1712, 1680),
+    'archive/2020-2023/standing-in-shadow/01.jpg': (148, 136, 1888, 1856),
+    'archive/2020-2023/alone-in-the-vastness/01.jpg': (8, 12, 1980, 1972),
+    'archive/2020-2023/the-smiling-pig/01.jpg': (170, 300, 1120, 1660),
+    'archive/2020-2023/two-companions/01.jpg': (436, 160, 1584, 1225),
+    'archive/2020-2023/hello-world/01.jpg': (0, 0, 2000, 1551),
+    'archive/2020-2023/there-are-something/01.jpg': (0, 0, 1514, 2000),
+    'archive/2020-2023/lunch-time/01.jpg': (0, 0, 2000, 1501),
+    'archive/2020-2023/the-gathering/01.jpg': (0, 0, 2000, 1534),
+    'archive/2020-2023/mother-and-child/01.jpg': (0, 0, 1397, 2000),
 }
 
 
@@ -89,7 +130,12 @@ def main() -> int:
         out.parent.mkdir(parents=True, exist_ok=True)
         with Image.open(source) as image:
             crop = ImageOps.exif_transpose(image).crop(box).convert("RGB")
-        crop.save(out, "JPEG", quality=92, optimize=True, progressive=True)
+        # Early-work fronts are 2000px; cap card crops at 1600px wide
+        # (cards display ~320px) to keep the repo/Pages size in check.
+        if rel.startswith("archive/") and crop.width > 1600:
+            crop = crop.resize((1600, round(crop.height * 1600 / crop.width)),
+                               Image.LANCZOS)
+        crop.save(out, "JPEG", quality=86 if rel.startswith("archive/") else 92, optimize=True, progressive=True)
         width, height = crop.size
         variants = []
         for tier in TIERS:

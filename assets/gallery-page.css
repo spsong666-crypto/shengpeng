@@ -28,8 +28,10 @@
  .gallery .grid{grid-template-columns:1fr;row-gap:52px}
 }
 
-.gallery #archive-2024-2026{margin-top:64px;scroll-margin-top:96px}
-.gallery #archive-2024-2026[hidden]{display:none}
+.gallery .archive-period{margin-top:64px;scroll-margin-top:96px}
+.gallery .archive-period[hidden]{display:none}
+.gallery .archive-period-title{font-size:15px;font-weight:400;letter-spacing:.08em;color:#6E6E6A;margin:0 0 28px}
+.gallery .period-filter{margin-top:2px}
 
 .gallery a.card{text-decoration:none}
 .gallery .panel[hidden]{display:none}

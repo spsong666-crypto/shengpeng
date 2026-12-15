@@ -24,7 +24,7 @@ QUALITY = 82
 
 
 def referenced_images() -> set:
-    refs = {"assets/hero.jpg"}
+    refs = {"assets/hero.jpg", "assets/studio-wide.jpg"}
     catalog = json.loads((ROOT / "assets/artwork-catalog.json").read_text(encoding="utf-8"))
     refs |= {img["path"] for work in catalog["artworks"] for img in work["images"]}
     series_js = (ROOT / "assets/series-data.js").read_text(encoding="utf-8")
