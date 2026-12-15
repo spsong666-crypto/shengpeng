@@ -335,10 +335,24 @@ def period_switch_html() -> str:
             + "".join(buttons) + "</nav>")
 
 
+# Curated hang for the Works Series index (3-column grid), not alphabetical:
+# row 1 core single heads (warm pale -> yellow/pink -> grey white),
+# row 2 relation widening (one figure -> two faces -> group),
+# row 3 deepening colour (teal -> night blue) with the landscape coda last.
+SERIES_INDEX_ORDER = [
+    "Field of Rest", "Stillness", "Looking Within",
+    "Embrace", "The Shared Void", "Among Us",
+    "A Quiet Presence", "Detachment", "The Claude Island",
+]
+
+
 def series_index_cards() -> str:
     """Visual Series index for Works: one representative cover per series."""
+    groups = {group["title"]: group for group in series_data()}
+    assert set(groups) == set(SERIES_INDEX_ORDER), (
+        f"series index order out of sync: {sorted(groups)}")
     cards = []
-    for group in series_data():
+    for group in (groups[title] for title in SERIES_INDEX_ORDER):
         work = group["works"][0]
         title = work.get("artworkTitle") or work["title"]
         cover = GALLERY_CARD_COVER_OVERRIDES.get(
