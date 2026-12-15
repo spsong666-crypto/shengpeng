@@ -232,7 +232,7 @@ def work_page(work, prev_work, next_work) -> str:
 <body class="work-page">
 {header("../")}
 <main class="work-main">
-<a class="back-link" href="../archive.html">← Back to Archive</a>
+{f'<a class="back-link" href="../gallery/series/{series_slug}/">← Back to {esc(series)} series</a>' if series else f'<a class="back-link" href="../archive.html#archive-{period.replace(chr(8211), "-")}">← Back to Archive {esc(period)}</a>'}
 <header class="work-heading">
 <p class="eyebrow">{f'<a href="../gallery/series/{series_slug}/">{esc(series)}</a>' if series else f'<a href="../archive.html#archive-{period.replace(chr(8211), "-")}">{esc(period)}</a>'}</p>
 <h1>{esc(title)}</h1>
@@ -544,6 +544,13 @@ def refresh_gallery_and_series() -> None:
                       f'<p id="series-year" class="series-year">{esc(year_line)}</p>',
                       text, count=1)
         text = text.replace("<h1>Series not found</h1>", "<h2>Series not found</h2>")
+        # Series pages are reached from Works, so back links go to Works.
+        text = text.replace(
+            '<a class="back-link" id="back-to-series" href="../../../archive.html">← Back to Archive</a>',
+            '<a class="back-link" id="back-to-series" href="../../../gallery.html#series">← Back to Works</a>')
+        text = text.replace(
+            '<a class="back-link" href="../../../archive.html">← Back to Archive</a>',
+            '<a class="back-link" href="../../../gallery.html#series">← Back to Works</a>')
         text = text.replace("assets/series-detail.css?v=6", "assets/series-detail.css?v=6")
         text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=29", text)
         text = re.sub(r"assets/series-detail\.js\?v=\d+", "assets/series-detail.js?v=5", text)
