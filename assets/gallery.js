@@ -7,16 +7,14 @@ const seriesData=window.seriesData||[];
    without JS they link straight to the work page. */
 function bindStaticCards(scope){document.querySelectorAll(scope+" .card[data-images]").forEach(card=>{card.addEventListener("click",event=>{event.preventDefault();let images=[];try{images=JSON.parse(card.dataset.images)}catch(e){}if(!images.length)return;const base=card.dataset.base||"";const prefix=location.pathname.includes("/gallery/series/")?"../../../":"";const resolver=file=>prefix+base.split("/").filter(Boolean).map(encodeURIComponent).join("/")+"/"+encodeURIComponent(file);openDetail(images,resolver,card.dataset.title,{year:card.dataset.year,medium:card.dataset.medium,size:card.dataset.size})})})}
 window.bindStaticCards=bindStaticCards;bindStaticCards("#grid");bindStaticCards("#archive");
-/* Archive period switch + series filter. Default: latest period only
+/* Archive period switch (archive.html). Default: latest period only
    (all periods stay in the static HTML, so no-JS visitors see everything;
    JS collapses to one period on init). Deep links: #archive-2020-2023
-   opens that period, #archive-all opens all, #archive the latest.
-   Series and period filters overlay; if a combination would empty the
-   Archive, the other filter resets to All instead of showing a blank. */
+   opens that period, #archive-all opens all, #archive the latest. */
 const periodButtons=[...document.querySelectorAll("[data-period-filter]")];
 const periodValues=periodButtons.map(b=>b.dataset.periodFilter).filter(v=>v!=="All");
 const latestPeriod=periodValues[0]||"All";
-let activeSeries="All",activePeriod=latestPeriod;
+let activePeriod=latestPeriod;
 function periodFromHash(){
  const m=location.hash.match(/^#archive-(\d{4})-(\d{4})$/);
  if(m){const value=m[1]+"–"+m[2];if(periodValues.includes(value))return value}
@@ -26,40 +24,15 @@ function periodFromHash(){
 function hashForPeriod(value){
  return value==="All"?"#archive-all":"#archive-"+value.replace("–","-");
 }
-function archiveHasMatch(){
- return [...document.querySelectorAll("#archive .card")].some(card=>
-  (activeSeries==="All"||card.dataset.series===activeSeries)&&
-  (activePeriod==="All"||card.dataset.period===activePeriod));
-}
-function syncPressed(){
- document.querySelectorAll("[data-series-filter]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.seriesFilter===activeSeries)));
+function applyPeriod(){
+ document.querySelectorAll("#archive .card").forEach(card=>{card.hidden=activePeriod!=="All"&&card.dataset.period!==activePeriod});
+ document.querySelectorAll(".archive-period").forEach(period=>{period.hidden=![...period.querySelectorAll(".card")].some(c=>!c.hidden)});
  periodButtons.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.periodFilter===activePeriod)));
 }
-function applyFilters(){
- document.querySelectorAll("#grid .card").forEach(card=>{card.hidden=activeSeries!=="All"&&card.dataset.series!==activeSeries});
- document.querySelectorAll("#archive .card").forEach(card=>{card.hidden=(activeSeries!=="All"&&card.dataset.series!==activeSeries)||(activePeriod!=="All"&&card.dataset.period!==activePeriod)});
- const sel=document.querySelector("#selected-works");
- if(sel)sel.hidden=![...document.querySelectorAll("#grid .card")].some(c=>!c.hidden);
- document.querySelectorAll(".archive-period").forEach(period=>{period.hidden=![...period.querySelectorAll(".card")].some(c=>!c.hidden)});
- const arch=document.querySelector("#archive");
- if(arch)arch.hidden=![...document.querySelectorAll("#archive .card")].some(c=>!c.hidden);
- syncPressed();
-}
-function scrollToArchive(){
- const arch=document.querySelector("#archive");
- if(arch)requestAnimationFrame(()=>arch.scrollIntoView({block:"start"}));
-}
 function setPeriod(value,scroll){
- activePeriod=value;
- if(!archiveHasMatch())activeSeries="All";
- applyFilters();
- if(scroll)scrollToArchive();
+ activePeriod=value;applyPeriod();
+ if(scroll){const sw=document.querySelector(".period-switch");if(sw)requestAnimationFrame(()=>sw.scrollIntoView({block:"start"}))}
 }
-document.querySelectorAll("[data-series-filter]").forEach(btn=>{btn.addEventListener("click",()=>{
- activeSeries=btn.dataset.seriesFilter;
- if(!archiveHasMatch())activePeriod="All";
- applyFilters();
-})});
 periodButtons.forEach(btn=>{btn.addEventListener("click",()=>{
  setPeriod(btn.dataset.periodFilter,true);
  history.replaceState(null,"",hashForPeriod(activePeriod));
@@ -67,11 +40,10 @@ periodButtons.forEach(btn=>{btn.addEventListener("click",()=>{
 if(periodButtons.length){
  const fromHash=periodFromHash();
  if(fromHash!==null)activePeriod=fromHash;
- applyFilters();
- if(fromHash!==null||location.hash==="#archive")scrollToArchive();
+ applyPeriod();
  window.addEventListener("hashchange",()=>{
   const value=periodFromHash();
-  if(value!==null){setPeriod(value,true)}
-  else if(location.hash==="#archive"){setPeriod(latestPeriod,true)}
+  if(value!==null)setPeriod(value,true);
+  else if(location.hash==="#archive")setPeriod(latestPeriod,true);
  });
 }

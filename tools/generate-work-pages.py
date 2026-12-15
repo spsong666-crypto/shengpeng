@@ -4,7 +4,7 @@
 Source of truth: assets/artwork-catalog.json (title, series, year, medium,
 dimensions as currently labelled, images with view types).
 Output: works/<slug>.html for every artwork, plus sitemap.xml / robots.txt.
-Also injects static artwork cards into gallery.html (Selected + Archive) and
+Also injects static artwork cards into gallery.html (Selected) and archive.html and
 each gallery/series/<slug>/index.html, so listings are present without JS;
 gallery.js / series-detail.js then only handle filtering and the modal.
 Card data comes from assets/gallery.js (selected works) and
@@ -111,11 +111,11 @@ def view_label(view: str) -> str:
 
 
 def header(prefix: str) -> str:
-    return f"""<header class="top"><div class="top-inner"><a class="brand" href="{prefix}index.html">Shengpeng Song</a><button class="toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg class="toggle-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6.5h18M3 12h12M3 17.5h18"/></svg></button><nav id="nav"><a href="{prefix}gallery.html#selected-works">Works</a><a href="{prefix}gallery.html#archive">Archive</a><a href="{prefix}about.html">About</a><a href="{prefix}contact.html">Contact</a><a href="{prefix}de/index.html" hreflang="de" lang="de">DE</a></nav></div></header>"""
+    return f"""<header class="top"><div class="top-inner"><a class="brand" href="{prefix}index.html">Shengpeng Song</a><button class="toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg class="toggle-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6.5h18M3 12h12M3 17.5h18"/></svg></button><nav id="nav"><a href="{prefix}gallery.html">Works</a><a href="{prefix}archive.html">Archive</a><a href="{prefix}about.html">About</a><a href="{prefix}contact.html">Contact</a><a href="{prefix}de/index.html" hreflang="de" lang="de">DE</a></nav></div></header>"""
 
 
 def footer(prefix: str) -> str:
-    return f"""<footer><span>© 2026 Shengpeng Song. All rights reserved. All artworks and content on this site may not be copied, reproduced, or used for AI training without permission.</span><nav class="footer-nav" aria-label="Footer"><a href="{prefix}gallery.html#selected-works">Works</a> · <a href="{prefix}gallery.html#archive">Archive</a> · <a href="{prefix}about.html">About</a> · <a href="{prefix}contact.html">Contact</a> · <a href="{prefix}editions.html">Editions</a> · <a href="{prefix}interiors.html">Interiors</a> · <a href="{prefix}de/index.html" hreflang="de" lang="de">Deutsch</a></nav></footer>"""
+    return f"""<footer><span>© 2026 Shengpeng Song. All rights reserved. All artworks and content on this site may not be copied, reproduced, or used for AI training without permission.</span><nav class="footer-nav" aria-label="Footer"><a href="{prefix}gallery.html">Works</a> · <a href="{prefix}archive.html">Archive</a> · <a href="{prefix}about.html">About</a> · <a href="{prefix}contact.html">Contact</a> · <a href="{prefix}editions.html">Editions</a> · <a href="{prefix}interiors.html">Interiors</a> · <a href="{prefix}de/index.html" hreflang="de" lang="de">Deutsch</a></nav></footer>"""
 
 
 def work_page(work, prev_work, next_work) -> str:
@@ -188,9 +188,9 @@ def work_page(work, prev_work, next_work) -> str:
 <body class="work-page">
 {header("../")}
 <main class="work-main">
-<a class="back-link" href="../gallery.html#archive">← Back to Archive</a>
+<a class="back-link" href="../archive.html">← Back to Archive</a>
 <header class="work-heading">
-<p class="eyebrow">{f'<a href="../gallery/series/{series_slug}/">{esc(series)}</a>' if series else f'<a href="../gallery.html#archive-{period.replace(chr(8211), "-")}">{esc(period)}</a>'}</p>
+<p class="eyebrow">{f'<a href="../gallery/series/{series_slug}/">{esc(series)}</a>' if series else f'<a href="../archive.html#archive-{period.replace(chr(8211), "-")}">{esc(period)}</a>'}</p>
 <h1>{esc(title)}</h1>
 {f'<p class="work-meta">{" · ".join(esc(x) for x in meta_parts)}</p>' if meta_parts else ''}
 <p class="work-meta">Price on request</p>
@@ -366,53 +366,39 @@ def refresh_gallery_and_series() -> None:
     gallery_file = ROOT / "gallery.html"
     text = gallery_file.read_text(encoding="utf-8")
     text = inject(text, r'(<div class="grid" id="grid">).*?(</div></section>'
-                         r'<section class="panel archive-panel")',
+                         r'<section class="panel series-panel")',
                   selected_cards(), "gallery selected")
+    text = text.replace("assets/gallery-page.css?v=8", "assets/gallery-page.css?v=9")
+    text = text.replace("assets/gallery.js?v=26", "assets/gallery.js?v=27")
+    gallery_file.write_text(text, encoding="utf-8")
+
+    archive_file = ROOT / "archive.html"
+    text = archive_file.read_text(encoding="utf-8")
     text = inject(text, r'(<div class="grid" id="archive-works-grid">).*?'
                          r'(</div></div><div class="archive-period" id="archive-2020-2023">)',
-                  archive_cards(), "gallery archive")
+                  archive_cards(), "archive 2024-2026")
     text = inject(text, r'(<div class="grid" id="archive-2020-2023-grid">).*?'
                          r'(</div></div><div class="archive-period" id="archive-2016-2018">)',
-                  period_cards("2020–2023"), "gallery archive 2020-2023")
+                  period_cards("2020–2023"), "archive 2020-2023")
     text = inject(text, r'(<div class="grid" id="archive-2016-2018-grid">).*?'
                          r'(</div></div><div class="archive-period" id="archive-2013-2015">)',
-                  period_cards("2016–2018"), "gallery archive 2016-2018")
+                  period_cards("2016–2018"), "archive 2016-2018")
     text = inject(text, r'(<div class="grid" id="archive-2013-2015-grid">).*?'
                          r'(</div></div><div class="archive-period" id="archive-2011-2013">)',
-                  period_cards("2013–2015"), "gallery archive 2013-2015")
+                  period_cards("2013–2015"), "archive 2013-2015")
     text = inject(text, r'(<div class="grid" id="archive-2011-2013-grid">).*?'
                          r'(</div></div></section><dialog)',
-                  period_cards("2011–2013"), "gallery archive 2011-2013")
-    # Archive period switch under the Archive heading; drop the old
-    # intro-area period filter. Regenerated each run so new periods and
-    # counts appear automatically. Default pressed = latest period;
-    # static HTML keeps every period visible without JS.
-    text = re.sub(r'<div class="series-filter period-filter".*?</div>', "",
-                  text, count=1, flags=re.S)
+                  period_cards("2011–2013"), "archive 2011-2013")
     switch = period_switch_html()
-    if 'class="period-switch"' in text:
-        text = re.sub(r'<nav class="period-switch".*?</nav>',
-                      lambda m: switch, text, count=1, flags=re.S)
-    else:
-        text = inject(
-            text,
-            r'(<section class="panel archive-panel" id="archive"[^>]*>'
-            r'<div class="section-title"><h2>Archive</h2><p>.*?</p></div>)'
-            r'()',
-            switch, "gallery period switch")
+    text = re.sub(r'<nav class="period-switch".*?</nav>',
+                  lambda m: switch, text, count=1, flags=re.S)
     periods_label = " · ".join(p for p, _ in present_periods())
-    text = re.sub(r'(<h2>Archive</h2><p>).*?(</p>)',
+    text = re.sub(r'(<div class="section-title"><p>).*?(</p></div>)',
                   lambda m: m.group(1) + periods_label + m.group(2),
                   text, count=1, flags=re.S)
-    text = text.replace(
-        "Artwork details will be added to the artwork catalog.", "Artwork details")
-    text = text.replace("assets/gallery-page.css?v=7", "assets/gallery-page.css?v=8")
-    text = text.replace("assets/gallery.js?v=25", "assets/gallery.js?v=26")
-    if "opt-manifest.js" not in text:
-        text = text.replace('<script src="assets/gallery.js?v=26" defer></script>',
-                            '<script src="assets/opt-manifest.js" defer></script>'
-                            '<script src="assets/gallery.js?v=26" defer></script>')
-    gallery_file.write_text(text, encoding="utf-8")
+    text = text.replace("assets/gallery-page.css?v=8", "assets/gallery-page.css?v=9")
+    text = text.replace("assets/gallery.js?v=26", "assets/gallery.js?v=27")
+    archive_file.write_text(text, encoding="utf-8")
 
     for group in series_data():
         page = ROOT / "gallery/series" / group["slug"] / "index.html"
@@ -429,13 +415,13 @@ def refresh_gallery_and_series() -> None:
                       text, count=1)
         text = text.replace("<h1>Series not found</h1>", "<h2>Series not found</h2>")
         text = text.replace("assets/series-detail.css?v=3", "assets/series-detail.css?v=4")
-        text = text.replace("assets/gallery.js?v=25", "assets/gallery.js?v=26")
+        text = text.replace("assets/gallery.js?v=26", "assets/gallery.js?v=27")
         text = text.replace("assets/series-detail.js?v=4", "assets/series-detail.js?v=5")
         if "opt-manifest.js" not in text:
             text = text.replace(
-                '<script src="../../../assets/gallery.js?v=26" defer></script>',
+                '<script src="../../../assets/gallery.js?v=27" defer></script>',
                 '<script src="../../../assets/opt-manifest.js" defer></script>'
-                '<script src="../../../assets/gallery.js?v=26" defer></script>')
+                '<script src="../../../assets/gallery.js?v=27" defer></script>')
         page.write_text(text, encoding="utf-8")
 
 
@@ -462,7 +448,7 @@ def main() -> int:
             work_page(w, prev_w, next_w), encoding="utf-8")
     # Sitemap: main pages, series pages, German drafts, enquiry pages, works.
     # Draft legal pages (impressum/datenschutz) are noindex and excluded.
-    urls = ["/", "/gallery.html", "/about.html", "/contact.html",
+    urls = ["/", "/gallery.html", "/archive.html", "/about.html", "/contact.html",
             "/editions.html", "/interiors.html",
             "/de/index.html", "/de/about.html", "/de/contact.html"]
     urls += [f"/gallery/series/{slugify(s)}/" for s in by_series
@@ -479,7 +465,7 @@ def main() -> int:
         encoding="utf-8")
     refresh_gallery_and_series()
     print(f"Generated {len(works)} work pages, sitemap with {len(urls)} URLs, robots.txt; "
-          "refreshed static cards in gallery.html and series pages")
+          "refreshed static cards in gallery.html, archive.html and series pages")
     return 0
 
 

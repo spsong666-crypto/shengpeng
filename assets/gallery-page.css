@@ -46,3 +46,14 @@
 
 .gallery a.card{text-decoration:none}
 .gallery .panel[hidden]{display:none}
+/* Works page: series index + archive pointer (Archive is its own page). */
+.gallery .series-panel{margin-top:80px;padding-top:64px;padding-bottom:72px;border-top:1px solid rgba(28,28,27,.08)}
+.gallery .series-index{list-style:none;margin:0;padding:0}
+.gallery .series-index li{display:flex;justify-content:space-between;align-items:baseline;padding:14px 0;border-bottom:1px solid rgba(28,28,27,.08)}
+.gallery .series-index a{font-size:19px;color:#1C1C1B;text-decoration:none}
+.gallery .series-index a:hover{text-decoration:underline;text-underline-offset:4px}
+.gallery .series-index span{font-size:12px;color:#8A8A85;letter-spacing:.04em}
+.gallery .archive-pointer{margin:36px 0 0;color:#514e49;line-height:1.75}
+.gallery .archive-pointer a{color:#1C1C1B}
+.gallery .archive-panel{margin-top:0;border-top:0}
+@media(max-width:599px){.gallery .series-panel{margin-top:56px;padding-top:48px}}

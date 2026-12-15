@@ -1142,32 +1142,6 @@
       ]
     },
     {
-      "title": "The Elder",
-      "series": "",
-      "period": "2020–2023",
-      "year": 2021,
-      "medium": "Oil on canvas",
-      "dimensions": "50 × 50 cm",
-      "images": [
-        {
-          "path": "archive/2020-2023/the-elder/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/the-elder/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/the-elder/03.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/the-elder/04.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
       "title": "Dreaming",
       "series": "",
       "period": "2020–2023",
@@ -1194,7 +1168,7 @@
       ]
     },
     {
-      "title": "Standing in the Field",
+      "title": "The Elder",
       "series": "",
       "period": "2020–2023",
       "year": 2021,
@@ -1202,97 +1176,45 @@
       "dimensions": "50 × 50 cm",
       "images": [
         {
-          "path": "archive/2020-2023/standing-in-the-field/01.jpg",
+          "path": "archive/2020-2023/the-elder/01.jpg",
           "view": "primary"
         },
         {
-          "path": "archive/2020-2023/standing-in-the-field/02.jpg",
+          "path": "archive/2020-2023/the-elder/02.jpg",
           "view": "detail"
         },
         {
-          "path": "archive/2020-2023/standing-in-the-field/03.jpg",
+          "path": "archive/2020-2023/the-elder/03.jpg",
           "view": "detail"
         },
         {
-          "path": "archive/2020-2023/standing-in-the-field/04.jpg",
+          "path": "archive/2020-2023/the-elder/04.jpg",
           "view": "detail"
         }
       ]
     },
     {
-      "title": "A Flower Among Strangers",
+      "title": "Folded Hands",
       "series": "",
       "period": "2020–2023",
       "year": 2021,
-      "medium": "Oil on canvas",
-      "dimensions": "50 × 50 cm",
+      "medium": "",
+      "dimensions": "",
       "images": [
         {
-          "path": "archive/2020-2023/a-flower-among-strangers/01.jpg",
+          "path": "archive/2020-2023/folded-hands/01.jpg",
           "view": "primary"
         },
         {
-          "path": "archive/2020-2023/a-flower-among-strangers/02.jpg",
+          "path": "archive/2020-2023/folded-hands/02.jpg",
           "view": "detail"
         },
         {
-          "path": "archive/2020-2023/a-flower-among-strangers/03.jpg",
+          "path": "archive/2020-2023/folded-hands/03.jpg",
           "view": "detail"
         },
         {
-          "path": "archive/2020-2023/a-flower-among-strangers/04.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "Faces, Passing",
-      "series": "",
-      "period": "2020–2023",
-      "year": 2021,
-      "medium": "Oil on canvas",
-      "dimensions": "50 × 50 cm",
-      "images": [
-        {
-          "path": "archive/2020-2023/faces-passing/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/faces-passing/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/faces-passing/03.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/faces-passing/04.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "A Turning",
-      "series": "",
-      "period": "2020–2023",
-      "year": 2021,
-      "medium": "Oil on canvas",
-      "dimensions": "50 × 50 cm",
-      "images": [
-        {
-          "path": "archive/2020-2023/a-turning/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/a-turning/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/a-turning/03.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/a-turning/04.jpg",
+          "path": "archive/2020-2023/folded-hands/04.jpg",
           "view": "detail"
         }
       ]
@@ -1319,58 +1241,6 @@
         },
         {
           "path": "archive/2020-2023/half-in-shadow/04.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "The Small Dog",
-      "series": "",
-      "period": "2020–2023",
-      "year": 2021,
-      "medium": "Oil on canvas",
-      "dimensions": "50 × 50 cm",
-      "images": [
-        {
-          "path": "archive/2020-2023/the-small-dog/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/the-small-dog/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/the-small-dog/03.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/the-small-dog/04.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "Resting",
-      "series": "",
-      "period": "2020–2023",
-      "year": 2021,
-      "medium": "",
-      "dimensions": "",
-      "images": [
-        {
-          "path": "archive/2020-2023/resting/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/resting/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/resting/03.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/resting/04.jpg",
           "view": "detail"
         }
       ]
@@ -1428,7 +1298,33 @@
       ]
     },
     {
-      "title": "Folded Hands",
+      "title": "A Turning",
+      "series": "",
+      "period": "2020–2023",
+      "year": 2021,
+      "medium": "Oil on canvas",
+      "dimensions": "50 × 50 cm",
+      "images": [
+        {
+          "path": "archive/2020-2023/a-turning/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/a-turning/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/a-turning/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/a-turning/04.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Resting",
       "series": "",
       "period": "2020–2023",
       "year": 2021,
@@ -1436,19 +1332,81 @@
       "dimensions": "",
       "images": [
         {
-          "path": "archive/2020-2023/folded-hands/01.jpg",
+          "path": "archive/2020-2023/resting/01.jpg",
           "view": "primary"
         },
         {
-          "path": "archive/2020-2023/folded-hands/02.jpg",
+          "path": "archive/2020-2023/resting/02.jpg",
           "view": "detail"
         },
         {
-          "path": "archive/2020-2023/folded-hands/03.jpg",
+          "path": "archive/2020-2023/resting/03.jpg",
           "view": "detail"
         },
         {
-          "path": "archive/2020-2023/folded-hands/04.jpg",
+          "path": "archive/2020-2023/resting/04.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Mother and Child",
+      "series": "",
+      "period": "2020–2023",
+      "year": "",
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2020-2023/mother-and-child/01.jpg",
+          "view": "primary"
+        }
+      ]
+    },
+    {
+      "title": "The Sleeping Child",
+      "series": "",
+      "period": "2020–2023",
+      "year": 2022,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2020-2023/the-sleeping-child/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/the-sleeping-child/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/the-sleeping-child/03.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Crying Out",
+      "series": "",
+      "period": "2020–2023",
+      "year": "",
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2020-2023/crying-out/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/crying-out/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/crying-out/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/crying-out/04.jpg",
           "view": "detail"
         }
       ]
@@ -1480,59 +1438,59 @@
       ]
     },
     {
-      "title": "Three Figures",
+      "title": "A Flower Among Strangers",
       "series": "",
       "period": "2020–2023",
       "year": 2021,
-      "medium": "",
-      "dimensions": "",
+      "medium": "Oil on canvas",
+      "dimensions": "50 × 50 cm",
       "images": [
         {
-          "path": "archive/2020-2023/three-figures/01.jpg",
+          "path": "archive/2020-2023/a-flower-among-strangers/01.jpg",
           "view": "primary"
         },
         {
-          "path": "archive/2020-2023/three-figures/02.jpg",
+          "path": "archive/2020-2023/a-flower-among-strangers/02.jpg",
           "view": "detail"
         },
         {
-          "path": "archive/2020-2023/three-figures/03.jpg",
+          "path": "archive/2020-2023/a-flower-among-strangers/03.jpg",
           "view": "detail"
         },
         {
-          "path": "archive/2020-2023/three-figures/04.jpg",
+          "path": "archive/2020-2023/a-flower-among-strangers/04.jpg",
           "view": "detail"
         }
       ]
     },
     {
-      "title": "Two Empty Chairs",
+      "title": "Faces, Passing",
       "series": "",
       "period": "2020–2023",
       "year": 2021,
-      "medium": "",
-      "dimensions": "",
+      "medium": "Oil on canvas",
+      "dimensions": "50 × 50 cm",
       "images": [
         {
-          "path": "archive/2020-2023/two-empty-chairs/01.jpg",
+          "path": "archive/2020-2023/faces-passing/01.jpg",
           "view": "primary"
         },
         {
-          "path": "archive/2020-2023/two-empty-chairs/02.jpg",
+          "path": "archive/2020-2023/faces-passing/02.jpg",
           "view": "detail"
         },
         {
-          "path": "archive/2020-2023/two-empty-chairs/03.jpg",
+          "path": "archive/2020-2023/faces-passing/03.jpg",
           "view": "detail"
         },
         {
-          "path": "archive/2020-2023/two-empty-chairs/04.jpg",
+          "path": "archive/2020-2023/faces-passing/04.jpg",
           "view": "detail"
         }
       ]
     },
     {
-      "title": "Figures in the Dark",
+      "title": "Many Faces",
       "series": "",
       "period": "2020–2023",
       "year": 2021,
@@ -1540,75 +1498,19 @@
       "dimensions": "",
       "images": [
         {
-          "path": "archive/2020-2023/figures-in-the-dark/01.jpg",
+          "path": "archive/2020-2023/many-faces/01.jpg",
           "view": "primary"
         },
         {
-          "path": "archive/2020-2023/figures-in-the-dark/02.jpg",
+          "path": "archive/2020-2023/many-faces/02.jpg",
           "view": "detail"
         },
         {
-          "path": "archive/2020-2023/figures-in-the-dark/03.jpg",
+          "path": "archive/2020-2023/many-faces/03.jpg",
           "view": "detail"
         },
         {
-          "path": "archive/2020-2023/figures-in-the-dark/04.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "The Rabbit and the Bird",
-      "series": "",
-      "period": "2020–2023",
-      "year": 2021,
-      "medium": "",
-      "dimensions": "",
-      "images": [
-        {
-          "path": "archive/2020-2023/the-rabbit-and-the-bird/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/the-rabbit-and-the-bird/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/the-rabbit-and-the-bird/03.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/the-rabbit-and-the-bird/04.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/the-rabbit-and-the-bird/05.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "The Waiting Crowd",
-      "series": "",
-      "period": "2020–2023",
-      "year": 2021,
-      "medium": "",
-      "dimensions": "",
-      "images": [
-        {
-          "path": "archive/2020-2023/the-waiting-crowd/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/the-waiting-crowd/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/the-waiting-crowd/03.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/the-waiting-crowd/04.jpg",
+          "path": "archive/2020-2023/many-faces/04.jpg",
           "view": "detail"
         }
       ]
@@ -1666,7 +1568,77 @@
       ]
     },
     {
-      "title": "Many Faces",
+      "title": "Three Men, Waiting",
+      "series": "",
+      "period": "2020–2023",
+      "year": 2021,
+      "medium": "Oil on canvas",
+      "dimensions": "50 × 50 cm",
+      "images": [
+        {
+          "path": "archive/2020-2023/three-men-waiting/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/three-men-waiting/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/three-men-waiting/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/three-men-waiting/04.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Three Men, Closer",
+      "series": "",
+      "period": "2020–2023",
+      "year": 2021,
+      "medium": "Oil on canvas",
+      "dimensions": "50 × 50 cm",
+      "images": [
+        {
+          "path": "archive/2020-2023/three-men-closer/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/three-men-closer/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/three-men-closer/03.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Standing in Shadow",
+      "series": "",
+      "period": "2020–2023",
+      "year": 2022,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2020-2023/standing-in-shadow/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/standing-in-shadow/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/standing-in-shadow/03.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Figures in the Dark",
       "series": "",
       "period": "2020–2023",
       "year": 2021,
@@ -1674,19 +1646,171 @@
       "dimensions": "",
       "images": [
         {
-          "path": "archive/2020-2023/many-faces/01.jpg",
+          "path": "archive/2020-2023/figures-in-the-dark/01.jpg",
           "view": "primary"
         },
         {
-          "path": "archive/2020-2023/many-faces/02.jpg",
+          "path": "archive/2020-2023/figures-in-the-dark/02.jpg",
           "view": "detail"
         },
         {
-          "path": "archive/2020-2023/many-faces/03.jpg",
+          "path": "archive/2020-2023/figures-in-the-dark/03.jpg",
           "view": "detail"
         },
         {
-          "path": "archive/2020-2023/many-faces/04.jpg",
+          "path": "archive/2020-2023/figures-in-the-dark/04.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Three Figures",
+      "series": "",
+      "period": "2020–2023",
+      "year": 2021,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2020-2023/three-figures/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/three-figures/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/three-figures/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/three-figures/04.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Two Empty Chairs",
+      "series": "",
+      "period": "2020–2023",
+      "year": 2021,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2020-2023/two-empty-chairs/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/two-empty-chairs/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/two-empty-chairs/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/two-empty-chairs/04.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Standing in the Field",
+      "series": "",
+      "period": "2020–2023",
+      "year": 2021,
+      "medium": "Oil on canvas",
+      "dimensions": "50 × 50 cm",
+      "images": [
+        {
+          "path": "archive/2020-2023/standing-in-the-field/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/standing-in-the-field/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/standing-in-the-field/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/standing-in-the-field/04.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Alone in the Vastness",
+      "series": "",
+      "period": "2020–2023",
+      "year": 2022,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2020-2023/alone-in-the-vastness/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/alone-in-the-vastness/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/alone-in-the-vastness/03.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "The Waiting Crowd",
+      "series": "",
+      "period": "2020–2023",
+      "year": 2021,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2020-2023/the-waiting-crowd/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/the-waiting-crowd/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/the-waiting-crowd/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/the-waiting-crowd/04.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "The Whole Family",
+      "series": "",
+      "period": "2020–2023",
+      "year": 2021,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2020-2023/the-whole-family/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/the-whole-family/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/the-whole-family/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/the-whole-family/04.jpg",
           "view": "detail"
         }
       ]
@@ -1717,6 +1841,94 @@
         },
         {
           "path": "archive/2020-2023/at-the-desk/05.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Lunch Time",
+      "series": "",
+      "period": "2020–2023",
+      "year": 2019,
+      "medium": "Mixed media on canvas",
+      "dimensions": "165 × 200 cm",
+      "images": [
+        {
+          "path": "archive/2020-2023/lunch-time/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/lunch-time/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/lunch-time/03.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Hello World",
+      "series": "",
+      "period": "2020–2023",
+      "year": 2019,
+      "medium": "Mixed media on canvas",
+      "dimensions": "165 × 200 cm",
+      "images": [
+        {
+          "path": "archive/2020-2023/hello-world/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/hello-world/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/hello-world/03.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "There Are Something",
+      "series": "",
+      "period": "2020–2023",
+      "year": 2019,
+      "medium": "Mixed media on canvas",
+      "dimensions": "200 × 165 cm",
+      "images": [
+        {
+          "path": "archive/2020-2023/there-are-something/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/there-are-something/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/there-are-something/03.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "The Gathering",
+      "series": "",
+      "period": "2020–2023",
+      "year": "",
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2020-2023/the-gathering/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/the-gathering/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/the-gathering/03.jpg",
           "view": "detail"
         }
       ]
@@ -1774,7 +1986,37 @@
       ]
     },
     {
-      "title": "Three Men, Waiting",
+      "title": "The Rabbit and the Bird",
+      "series": "",
+      "period": "2020–2023",
+      "year": 2021,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2020-2023/the-rabbit-and-the-bird/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/the-rabbit-and-the-bird/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/the-rabbit-and-the-bird/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/the-rabbit-and-the-bird/04.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/the-rabbit-and-the-bird/05.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "The Small Dog",
       "series": "",
       "period": "2020–2023",
       "year": 2021,
@@ -1782,115 +2024,19 @@
       "dimensions": "50 × 50 cm",
       "images": [
         {
-          "path": "archive/2020-2023/three-men-waiting/01.jpg",
+          "path": "archive/2020-2023/the-small-dog/01.jpg",
           "view": "primary"
         },
         {
-          "path": "archive/2020-2023/three-men-waiting/02.jpg",
+          "path": "archive/2020-2023/the-small-dog/02.jpg",
           "view": "detail"
         },
         {
-          "path": "archive/2020-2023/three-men-waiting/03.jpg",
+          "path": "archive/2020-2023/the-small-dog/03.jpg",
           "view": "detail"
         },
         {
-          "path": "archive/2020-2023/three-men-waiting/04.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "Three Men, Closer",
-      "series": "",
-      "period": "2020–2023",
-      "year": 2021,
-      "medium": "Oil on canvas",
-      "dimensions": "50 × 50 cm",
-      "images": [
-        {
-          "path": "archive/2020-2023/three-men-closer/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/three-men-closer/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/three-men-closer/03.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "The Whole Family",
-      "series": "",
-      "period": "2020–2023",
-      "year": 2021,
-      "medium": "",
-      "dimensions": "",
-      "images": [
-        {
-          "path": "archive/2020-2023/the-whole-family/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/the-whole-family/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/the-whole-family/03.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/the-whole-family/04.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "The Sleeping Child",
-      "series": "",
-      "period": "2020–2023",
-      "year": 2022,
-      "medium": "",
-      "dimensions": "",
-      "images": [
-        {
-          "path": "archive/2020-2023/the-sleeping-child/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/the-sleeping-child/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/the-sleeping-child/03.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "Crying Out",
-      "series": "",
-      "period": "2020–2023",
-      "year": "",
-      "medium": "",
-      "dimensions": "",
-      "images": [
-        {
-          "path": "archive/2020-2023/crying-out/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/crying-out/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/crying-out/03.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/crying-out/04.jpg",
+          "path": "archive/2020-2023/the-small-dog/04.jpg",
           "view": "detail"
         }
       ]
@@ -1940,50 +2086,6 @@
       ]
     },
     {
-      "title": "Standing in Shadow",
-      "series": "",
-      "period": "2020–2023",
-      "year": 2022,
-      "medium": "",
-      "dimensions": "",
-      "images": [
-        {
-          "path": "archive/2020-2023/standing-in-shadow/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/standing-in-shadow/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/standing-in-shadow/03.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "Alone in the Vastness",
-      "series": "",
-      "period": "2020–2023",
-      "year": 2022,
-      "medium": "",
-      "dimensions": "",
-      "images": [
-        {
-          "path": "archive/2020-2023/alone-in-the-vastness/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/alone-in-the-vastness/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/alone-in-the-vastness/03.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
       "title": "The Smiling Pig",
       "series": "",
       "period": "2020–2023",
@@ -2016,129 +2118,27 @@
       ]
     },
     {
-      "title": "Hello World",
-      "series": "",
-      "period": "2020–2023",
-      "year": 2019,
-      "medium": "Mixed media on canvas",
-      "dimensions": "165 × 200 cm",
-      "images": [
-        {
-          "path": "archive/2020-2023/hello-world/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/hello-world/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/hello-world/03.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "There Are Something",
-      "series": "",
-      "period": "2020–2023",
-      "year": 2019,
-      "medium": "Mixed media on canvas",
-      "dimensions": "200 × 165 cm",
-      "images": [
-        {
-          "path": "archive/2020-2023/there-are-something/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/there-are-something/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/there-are-something/03.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "Lunch Time",
-      "series": "",
-      "period": "2020–2023",
-      "year": 2019,
-      "medium": "Mixed media on canvas",
-      "dimensions": "165 × 200 cm",
-      "images": [
-        {
-          "path": "archive/2020-2023/lunch-time/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/lunch-time/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/lunch-time/03.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "The Gathering",
-      "series": "",
-      "period": "2020–2023",
-      "year": "",
-      "medium": "",
-      "dimensions": "",
-      "images": [
-        {
-          "path": "archive/2020-2023/the-gathering/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/the-gathering/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/the-gathering/03.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "Mother and Child",
-      "series": "",
-      "period": "2020–2023",
-      "year": "",
-      "medium": "",
-      "dimensions": "",
-      "images": [
-        {
-          "path": "archive/2020-2023/mother-and-child/01.jpg",
-          "view": "primary"
-        }
-      ]
-    },
-    {
-      "title": "Song Tan",
+      "title": "By the Bare Tree",
       "series": "",
       "period": "2016–2018",
-      "year": 2016,
-      "medium": "Acrylic",
+      "year": 2017,
+      "medium": "",
       "dimensions": "",
       "images": [
         {
-          "path": "archive/2016-2018/song-tan/01.jpg",
+          "path": "archive/2016-2018/by-the-bare-tree/01.jpg",
           "view": "primary"
         },
         {
-          "path": "archive/2016-2018/song-tan/02.jpg",
+          "path": "archive/2016-2018/by-the-bare-tree/02.jpg",
           "view": "detail"
         },
         {
-          "path": "archive/2016-2018/song-tan/03.jpg",
+          "path": "archive/2016-2018/by-the-bare-tree/03.jpg",
           "view": "detail"
         },
         {
-          "path": "archive/2016-2018/song-tan/04.jpg",
+          "path": "archive/2016-2018/by-the-bare-tree/04.jpg",
           "view": "detail"
         }
       ]
@@ -2170,95 +2170,27 @@
       ]
     },
     {
-      "title": "21 Faces",
+      "title": "Song Tan",
       "series": "",
       "period": "2016–2018",
-      "year": 2017,
-      "medium": "",
+      "year": 2016,
+      "medium": "Acrylic",
       "dimensions": "",
       "images": [
         {
-          "path": "archive/2016-2018/21-faces/01.jpg",
-          "view": "primary"
-        }
-      ]
-    },
-    {
-      "title": "A Strange Garden",
-      "series": "",
-      "period": "2016–2018",
-      "year": 2017,
-      "medium": "",
-      "dimensions": "",
-      "images": [
-        {
-          "path": "archive/2016-2018/a-strange-garden/01.jpg",
-          "view": "primary"
-        }
-      ]
-    },
-    {
-      "title": "A Yellow Spring",
-      "series": "",
-      "period": "2016–2018",
-      "year": 2017,
-      "medium": "",
-      "dimensions": "",
-      "images": [
-        {
-          "path": "archive/2016-2018/a-yellow-spring/01.jpg",
-          "view": "primary"
-        }
-      ]
-    },
-    {
-      "title": "By the Bare Tree",
-      "series": "",
-      "period": "2016–2018",
-      "year": 2017,
-      "medium": "",
-      "dimensions": "",
-      "images": [
-        {
-          "path": "archive/2016-2018/by-the-bare-tree/01.jpg",
+          "path": "archive/2016-2018/song-tan/01.jpg",
           "view": "primary"
         },
         {
-          "path": "archive/2016-2018/by-the-bare-tree/02.jpg",
+          "path": "archive/2016-2018/song-tan/02.jpg",
           "view": "detail"
         },
         {
-          "path": "archive/2016-2018/by-the-bare-tree/03.jpg",
+          "path": "archive/2016-2018/song-tan/03.jpg",
           "view": "detail"
         },
         {
-          "path": "archive/2016-2018/by-the-bare-tree/04.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "Old Man",
-      "series": "",
-      "period": "2016–2018",
-      "year": 2018,
-      "medium": "Oil on canvas",
-      "dimensions": "",
-      "images": [
-        {
-          "path": "archive/2016-2018/old-man/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2016-2018/old-man/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2016-2018/old-man/03.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2016-2018/old-man/04.jpg",
+          "path": "archive/2016-2018/song-tan/04.jpg",
           "view": "detail"
         }
       ]
@@ -2316,6 +2248,100 @@
       ]
     },
     {
+      "title": "Standing Faces",
+      "series": "",
+      "period": "2016–2018",
+      "year": 2018,
+      "medium": "Mixed media and ink on rice paper",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2016-2018/standing-faces/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2016-2018/standing-faces/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2016-2018/standing-faces/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2016-2018/standing-faces/04.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "21 Faces",
+      "series": "",
+      "period": "2016–2018",
+      "year": 2017,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2016-2018/21-faces/01.jpg",
+          "view": "primary"
+        }
+      ]
+    },
+    {
+      "title": "A Strange Garden",
+      "series": "",
+      "period": "2016–2018",
+      "year": 2017,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2016-2018/a-strange-garden/01.jpg",
+          "view": "primary"
+        }
+      ]
+    },
+    {
+      "title": "A Yellow Spring",
+      "series": "",
+      "period": "2016–2018",
+      "year": 2017,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2016-2018/a-yellow-spring/01.jpg",
+          "view": "primary"
+        }
+      ]
+    },
+    {
+      "title": "Old Man",
+      "series": "",
+      "period": "2016–2018",
+      "year": 2018,
+      "medium": "Oil on canvas",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2016-2018/old-man/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2016-2018/old-man/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2016-2018/old-man/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2016-2018/old-man/04.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
       "title": "The Red Face",
       "series": "",
       "period": "2016–2018",
@@ -2342,27 +2368,131 @@
       ]
     },
     {
-      "title": "Standing Faces",
+      "title": "Landscape – Sun",
       "series": "",
-      "period": "2016–2018",
-      "year": 2018,
-      "medium": "Mixed media and ink on rice paper",
+      "period": "2013–2015",
+      "year": 2015,
+      "medium": "",
       "dimensions": "",
       "images": [
         {
-          "path": "archive/2016-2018/standing-faces/01.jpg",
+          "path": "archive/2013-2015/landscape-sun/01.jpg",
           "view": "primary"
         },
         {
-          "path": "archive/2016-2018/standing-faces/02.jpg",
+          "path": "archive/2013-2015/landscape-sun/02.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Landscape 1",
+      "series": "",
+      "period": "2013–2015",
+      "year": 2015,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2013-2015/landscape-1/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2013-2015/landscape-1/02.jpg",
           "view": "detail"
         },
         {
-          "path": "archive/2016-2018/standing-faces/03.jpg",
+          "path": "archive/2013-2015/landscape-1/03.jpg",
           "view": "detail"
         },
         {
-          "path": "archive/2016-2018/standing-faces/04.jpg",
+          "path": "archive/2013-2015/landscape-1/04.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2013-2015/landscape-1/05.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Landscape 2",
+      "series": "",
+      "period": "2013–2015",
+      "year": 2015,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2013-2015/landscape-2/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2013-2015/landscape-2/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2013-2015/landscape-2/03.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Landscape – Chinese 1",
+      "series": "",
+      "period": "2013–2015",
+      "year": 2015,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2013-2015/landscape-chinese-1/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2013-2015/landscape-chinese-1/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2013-2015/landscape-chinese-1/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2013-2015/landscape-chinese-1/04.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2013-2015/landscape-chinese-1/05.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Landscape – Chinese 2",
+      "series": "",
+      "period": "2013–2015",
+      "year": 2015,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2013-2015/landscape-chinese-2/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2013-2015/landscape-chinese-2/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2013-2015/landscape-chinese-2/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2013-2015/landscape-chinese-2/04.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2013-2015/landscape-chinese-2/05.jpg",
           "view": "detail"
         }
       ]
@@ -2484,136 +2614,6 @@
       ]
     },
     {
-      "title": "Landscape – Sun",
-      "series": "",
-      "period": "2013–2015",
-      "year": 2015,
-      "medium": "",
-      "dimensions": "",
-      "images": [
-        {
-          "path": "archive/2013-2015/landscape-sun/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2013-2015/landscape-sun/02.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "Landscape 2",
-      "series": "",
-      "period": "2013–2015",
-      "year": 2015,
-      "medium": "",
-      "dimensions": "",
-      "images": [
-        {
-          "path": "archive/2013-2015/landscape-2/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2013-2015/landscape-2/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2013-2015/landscape-2/03.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "Landscape 1",
-      "series": "",
-      "period": "2013–2015",
-      "year": 2015,
-      "medium": "",
-      "dimensions": "",
-      "images": [
-        {
-          "path": "archive/2013-2015/landscape-1/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2013-2015/landscape-1/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2013-2015/landscape-1/03.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2013-2015/landscape-1/04.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2013-2015/landscape-1/05.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "Landscape – Chinese 2",
-      "series": "",
-      "period": "2013–2015",
-      "year": 2015,
-      "medium": "",
-      "dimensions": "",
-      "images": [
-        {
-          "path": "archive/2013-2015/landscape-chinese-2/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2013-2015/landscape-chinese-2/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2013-2015/landscape-chinese-2/03.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2013-2015/landscape-chinese-2/04.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2013-2015/landscape-chinese-2/05.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "Landscape – Chinese 1",
-      "series": "",
-      "period": "2013–2015",
-      "year": 2015,
-      "medium": "",
-      "dimensions": "",
-      "images": [
-        {
-          "path": "archive/2013-2015/landscape-chinese-1/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2013-2015/landscape-chinese-1/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2013-2015/landscape-chinese-1/03.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2013-2015/landscape-chinese-1/04.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2013-2015/landscape-chinese-1/05.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
       "title": "Farmer in Shanxi I",
       "series": "",
       "period": "2011–2013",
@@ -2684,7 +2684,7 @@
       ]
     },
     {
-      "title": "Model in Class II",
+      "title": "Two Generations",
       "series": "",
       "period": "2011–2013",
       "year": 2012,
@@ -2692,7 +2692,7 @@
       "dimensions": "",
       "images": [
         {
-          "path": "archive/2011-2013/model-in-class-ii/01.jpg",
+          "path": "archive/2011-2013/two-generations/01.jpg",
           "view": "primary"
         }
       ]
@@ -2707,6 +2707,20 @@
       "images": [
         {
           "path": "archive/2011-2013/my-sister/01.jpg",
+          "view": "primary"
+        }
+      ]
+    },
+    {
+      "title": "Model in Class II",
+      "series": "",
+      "period": "2011–2013",
+      "year": 2012,
+      "medium": "",
+      "dimensions": "",
+      "images": [
+        {
+          "path": "archive/2011-2013/model-in-class-ii/01.jpg",
           "view": "primary"
         }
       ]
@@ -2735,20 +2749,6 @@
       "images": [
         {
           "path": "archive/2011-2013/the-children-in-shandong/01.jpg",
-          "view": "primary"
-        }
-      ]
-    },
-    {
-      "title": "Two Generations",
-      "series": "",
-      "period": "2011–2013",
-      "year": 2012,
-      "medium": "",
-      "dimensions": "",
-      "images": [
-        {
-          "path": "archive/2011-2013/two-generations/01.jpg",
           "view": "primary"
         }
       ]
