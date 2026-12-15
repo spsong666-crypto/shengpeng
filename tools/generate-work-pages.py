@@ -310,11 +310,48 @@ def series_data():
     return json.loads(text.removeprefix("window.seriesData=").rstrip().rstrip(";"))
 
 
+# Curated hang for the Archive 2024–2026 period (3-column grid, series
+# kept adjacent, row boundaries aligned to format, colour rhythm
+# warm pale -> pastel -> dark -> white/grey -> green -> pale faces ->
+# grey group -> night/red, Claude Island pair centred as coda):
+#   Field of Rest I/IV/III | II/V + Embrace I | Embrace II/III/IV
+#   Stillness VI/IV/V | I/III/II (all 70x50 portraits)
+#   Looking Within IV/II/III | I + A Quiet Presence II/III
+#   A Quiet Presence IV/I + Shared Void I | Shared Void II/III/IV
+#   Among Us I/II/III | Detachment I/II/III | Claude Island I/II
+ARCHIVE_2024_2026_ORDER = [
+    "Field of Rest I", "Field of Rest IV", "Field of Rest III",
+    "Field of Rest II", "Field of Rest V", "Embrace I",
+    "Embrace II", "Embrace III", "Embrace IV",
+    "Stillness VI", "Stillness IV", "Stillness V",
+    "Stillness I", "Stillness III", "Stillness II",
+    "Looking Within IV", "Looking Within II", "Looking Within III",
+    "Looking Within I", "A Quiet Presence II", "A Quiet Presence III",
+    "A Quiet Presence IV", "A Quiet Presence I", "The Shared Void I",
+    "The Shared Void II", "The Shared Void III", "The Shared Void IV",
+    "Among Us I", "Among Us II", "Among Us III",
+    "Detachment I", "Detachment II", "Detachment III",
+    "The Claude Island I", "The Claude Island II",
+]
+
+ARCHIVE_2024_2026_CODA = {
+    "The Claude Island I": " card--coda-first",
+    "The Claude Island II": " card--coda-second",
+}
+
+
 def archive_cards() -> str:
-    cards = []
+    entries = {}
     for group in series_data():
         for work in group["works"]:
-            title = work.get("artworkTitle") or work["title"]
+            entries[work.get("artworkTitle") or work["title"]] = (group, work)
+    assert set(entries) == set(ARCHIVE_2024_2026_ORDER), (
+        f"archive 2024-2026 order out of sync: "
+        f"{sorted(set(entries) ^ set(ARCHIVE_2024_2026_ORDER))}")
+    cards = []
+    for title in ARCHIVE_2024_2026_ORDER:
+        group, work = entries[title]
+        if True:
             year = work.get("year") or group.get("year") or ""
             medium = work.get("medium") or "Acrylic on canvas"
             cover = work.get("cover") or work["images"][0]
@@ -326,7 +363,8 @@ def archive_cards() -> str:
                 f"{title}, {year}, {medium} — "
                 f"{'detail view' if title in GALLERY_CARD_COVER_OVERRIDES else 'front view'}",
                 "eager" if len(cards) < 3 else "lazy",
-                caption_html(title, year, medium, work.get("size", ""))))
+                caption_html(title, year, medium, work.get("size", "")),
+                extra_class=ARCHIVE_2024_2026_CODA.get(title, "")))
     return "".join(cards)
 
 
@@ -497,7 +535,7 @@ def refresh_gallery_and_series() -> None:
                   selected_cards(), "gallery selected")
     text = inject(text, r'(<div class="series-grid">).*?(</div><p class="archive-pointer">)',
                   series_index_cards(), "gallery series index")
-    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=15", text)
+    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=16", text)
     text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=29", text)
     gallery_file.write_text(text, encoding="utf-8")
 
@@ -525,7 +563,7 @@ def refresh_gallery_and_series() -> None:
     # buttons themselves carry years + counts (removed 2026-12-15).
     text = re.sub(r'<div class="section-title"><p>[^<]*</p></div>', "",
                   text, count=1)
-    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=15", text)
+    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=16", text)
     text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=29", text)
     archive_file.write_text(text, encoding="utf-8")
 
