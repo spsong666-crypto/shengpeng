@@ -397,12 +397,12 @@
  },
  "archive/2020-2023/a-turning/01.jpg": {
   "box": [
-   95,
-   45,
-   1975,
-   1925
+   135,
+   105,
+   1945,
+   1905
   ],
-  "height": 1600,
+  "height": 1591,
   "variants": [
    800
   ],
@@ -436,25 +436,25 @@
  },
  "archive/2020-2023/blue-hands/01.jpg": {
   "box": [
-   85,
-   95,
-   1425,
-   1790
+   105,
+   160,
+   1420,
+   1775
   ],
-  "height": 1695,
+  "height": 1615,
   "variants": [
    800
   ],
-  "width": 1340
+  "width": 1315
  },
  "archive/2020-2023/by-candlelight/01.jpg": {
   "box": [
-   30,
-   85,
+   55,
+   110,
    1960,
    1235
   ],
-  "height": 953,
+  "height": 945,
   "variants": [
    800
   ],
@@ -514,12 +514,12 @@
  },
  "archive/2020-2023/figures-in-the-dark/01.jpg": {
   "box": [
-   80,
-   110,
-   1940,
-   1285
+   85,
+   135,
+   1915,
+   1260
   ],
-  "height": 1011,
+  "height": 984,
   "variants": [
    800
   ],
@@ -527,16 +527,16 @@
  },
  "archive/2020-2023/folded-hands/01.jpg": {
   "box": [
-   45,
-   155,
-   1430,
-   1870
+   80,
+   195,
+   1405,
+   1850
   ],
-  "height": 1715,
+  "height": 1655,
   "variants": [
    800
   ],
-  "width": 1385
+  "width": 1325
  },
  "archive/2020-2023/four-together/01.jpg": {
   "box": [
@@ -553,12 +553,12 @@
  },
  "archive/2020-2023/half-in-shadow/01.jpg": {
   "box": [
-   80,
-   90,
-   1970,
-   1995
+   85,
+   95,
+   1945,
+   1955
   ],
-  "height": 1613,
+  "height": 1600,
   "variants": [
    800
   ],
@@ -592,16 +592,16 @@
  },
  "archive/2020-2023/many-faces/01.jpg": {
   "box": [
-   65,
-   20,
+   90,
+   45,
    1445,
    1965
   ],
-  "height": 1945,
+  "height": 1920,
   "variants": [
    800
   ],
-  "width": 1380
+  "width": 1355
  },
  "archive/2020-2023/mother-and-child/01.jpg": {
   "box": [
@@ -620,14 +620,14 @@
   "box": [
    300,
    55,
-   1950,
+   1830,
    1365
   ],
-  "height": 1270,
+  "height": 1310,
   "variants": [
    800
   ],
-  "width": 1600
+  "width": 1530
  },
  "archive/2020-2023/standing-in-shadow/01.jpg": {
   "box": [
@@ -657,10 +657,10 @@
  },
  "archive/2020-2023/the-elder/01.jpg": {
   "box": [
-   150,
-   130,
-   1830,
-   1810
+   160,
+   165,
+   1810,
+   1815
   ],
   "height": 1600,
   "variants": [
@@ -709,12 +709,12 @@
  },
  "archive/2020-2023/the-pig-and-the-candle/01.jpg": {
   "box": [
-   100,
-   125,
-   1880,
-   1920
+   115,
+   165,
+   1865,
+   1885
   ],
-  "height": 1613,
+  "height": 1573,
   "variants": [
    800
   ],
@@ -736,11 +736,11 @@
  "archive/2020-2023/the-rabbit-and-the-bird/01.jpg": {
   "box": [
    45,
-   45,
+   85,
    1955,
-   1440
+   1400
   ],
-  "height": 1169,
+  "height": 1102,
   "variants": [
    800
   ],
@@ -761,12 +761,12 @@
  },
  "archive/2020-2023/the-small-dog/01.jpg": {
   "box": [
-   55,
+   80,
    60,
-   1950,
-   1935
+   1925,
+   1910
   ],
-  "height": 1583,
+  "height": 1604,
   "variants": [
    800
   ],
@@ -853,11 +853,11 @@
  "archive/2020-2023/two-companions/01.jpg": {
   "box": [
    600,
-   145,
+   165,
    1530,
    1090
   ],
-  "height": 945,
+  "height": 925,
   "variants": [
    800
   ],
@@ -865,12 +865,12 @@
  },
  "archive/2020-2023/two-empty-chairs/01.jpg": {
   "box": [
-   15,
-   140,
+   35,
+   175,
    1975,
    1385
   ],
-  "height": 1016,
+  "height": 998,
   "variants": [
    800
   ],
