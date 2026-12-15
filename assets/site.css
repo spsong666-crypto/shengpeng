@@ -177,5 +177,4 @@ dialog#detail .work-page-link{display:block;margin-top:14px;font-size:13px;color
 .work-heading h1,.simple-main h1,.gallery-intro h1,.detail-copy h2{line-height:1.12}
 .gallery .section-title h2{line-height:1.15}
 a:focus-visible,button:focus-visible{outline:2px solid #1C1C1B;outline-offset:3px}
-.work-figure img{outline:1px solid rgba(28,28,27,.06);outline-offset:-1px}
 .contact-main .page-title h1{font-size:clamp(40px,6vw,56px);line-height:1.08}

@@ -10,7 +10,7 @@
 .series-not-found[hidden]{display:none}
 .series-artworks a.card{display:flex;flex-direction:column;text-decoration:none;min-width:0}
 .series-artworks .card-image{display:block;width:100%;aspect-ratio:4/5;overflow:hidden;line-height:0}
-.series-artworks .card-image img{display:block;width:100%;height:100%;object-fit:contain;object-position:center bottom;transition:opacity .3s ease;outline:1px solid rgba(28,28,27,.06);outline-offset:-1px}
+.series-artworks .card-image img{display:block;width:100%;height:100%;object-fit:contain;object-position:center bottom;transition:opacity .3s ease}
 .series-artworks a.card:hover img{transform:none;opacity:.92}
 .series-artworks .card-label{display:flex;justify-content:space-between;align-items:baseline;gap:16px;width:100%;padding:12px 0 0;color:#6E6E6A;font-size:11.5px;line-height:1.5;text-align:left}
 .series-artworks .card-label>span:first-child{font-style:italic;color:#1C1C1B}

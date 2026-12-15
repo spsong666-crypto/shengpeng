@@ -28,7 +28,7 @@ from urllib.parse import quote
 ROOT = Path(__file__).resolve().parent.parent
 BASE = "https://shengpeng.de"
 EMAIL = "spsong.art@gmail.com"
-CSS_V = "24"
+CSS_V = "25"
 
 
 def slugify(title: str) -> str:
@@ -498,7 +498,7 @@ def refresh_gallery_and_series() -> None:
                   selected_cards(), "gallery selected")
     text = inject(text, r'(<div class="series-grid">).*?(</div><p class="archive-pointer">)',
                   series_index_cards(), "gallery series index")
-    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=12", text)
+    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=13", text)
     text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=29", text)
     gallery_file.write_text(text, encoding="utf-8")
 
@@ -526,7 +526,7 @@ def refresh_gallery_and_series() -> None:
     text = re.sub(r'(<div class="section-title"><p>).*?(</p></div>)',
                   lambda m: m.group(1) + periods_label + m.group(2),
                   text, count=1, flags=re.S)
-    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=12", text)
+    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=13", text)
     text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=29", text)
     archive_file.write_text(text, encoding="utf-8")
 
@@ -544,7 +544,7 @@ def refresh_gallery_and_series() -> None:
                       f'<p id="series-year" class="series-year">{esc(year_line)}</p>',
                       text, count=1)
         text = text.replace("<h1>Series not found</h1>", "<h2>Series not found</h2>")
-        text = text.replace("assets/series-detail.css?v=4", "assets/series-detail.css?v=4")
+        text = text.replace("assets/series-detail.css?v=6", "assets/series-detail.css?v=6")
         text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=29", text)
         text = re.sub(r"assets/series-detail\.js\?v=\d+", "assets/series-detail.js?v=5", text)
         if "opt-manifest.js" not in text:
