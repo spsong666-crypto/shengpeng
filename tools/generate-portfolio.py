@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Generate assets/shengpeng-song-portfolio.pdf from existing site content.
 
-Cover + short statement/CV (confirmed facts only) + the 12 Selected Works
-with title/year/medium/dimensions as currently labelled and
-"Price on request". No exhibitions, prices or availability are invented.
+Cover + biography + CV (artist-confirmed, mirrors about.html) + the 12
+Selected Works with title/year/medium/dimensions as currently labelled
+and "Price on request". No prices or availability are invented.
 Run from the repository root:  python3 tools/generate-portfolio.py
 Requires Pillow.
 """
@@ -55,6 +55,26 @@ def text_page(title, paragraphs):
     return page
 
 
+def cv_page(groups):
+    page = Image.new("RGB", (W, H), BG)
+    d = ImageDraw.Draw(page)
+    y = 140
+    d.text((120, y), "CV", font=font(SERIF, 64), fill=INK)
+    y += 118
+    for heading, entries in groups:
+        d.text((120, y), heading.upper(), font=font(SANS, 25), fill=MUTED)
+        y += 46
+        for year, entry in entries:
+            d.text((120, y), year, font=font(SANS, 27), fill=MUTED)
+            lines = wrap(d, entry, font(SANS, 27), W - 120 - 300)
+            for line in lines:
+                d.text((300, y), line, font=font(SANS, 27), fill=(81, 78, 73))
+                y += 38
+            y += 10
+        y += 24
+    return page
+
+
 def work_page(work):
     page = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(page)
@@ -91,12 +111,41 @@ def main():
         ]),
         text_page("About", [
             "Painting as a space between the visible and the inner world.",
-            "Education: bachelor's degree in oil painting, Chinese art academy "
-            "(classical oil painting and Impressionist technique); master's degree "
-            "in art, United Kingdom (abstract and contemporary art).",
-            "More than 20 years of painting. Subtractive contemporary painting "
-            "and subtractive painting in oil, acrylic and mixed media.",
-            "Based in Germany.",
+            "Shengpeng Song is a Chinese artist based in Germany, working "
+            "primarily in painting. He studied Media and Animation at the "
+            "China Academy of Art in Hangzhou, followed by an MA in Oil "
+            "Painting at the China Academy of Oil Painting in Beijing and "
+            "postgraduate studies in Creative Arts at the University for "
+            "the Creative Arts in the United Kingdom.",
+            "His work has been shown in China, the United Kingdom and "
+            "Germany, including a solo exhibition in Margate and residencies "
+            "at the University for the Creative Arts and Alte Schule "
+            "Hohenstein.",
+        ]),
+        cv_page([
+            ("Education", [
+                ("2014–2015", "MA in Creative Arts, University for the Creative Arts (UCA), Canterbury, United Kingdom"),
+                ("2013–2014", "Diploma in Art & Design, University for the Creative Arts (UCA), Farnham, United Kingdom"),
+                ("2011–2012", "MA in Oil Painting, China Academy of Oil Painting, Beijing, China"),
+                ("2007–2011", "BA in Media & Animation (Major in Online Game Art & Design), China Academy of Art, Hangzhou, China"),
+            ]),
+            ("Solo Exhibitions", [
+                ("2015", "Power of Opportunity — solo exhibition (first solo exhibition), Margate, United Kingdom"),
+            ]),
+            ("Group Exhibitions", [
+                ("2022", "Rafi Meunz & Shengpeng Song — two-person exhibition, Kulturbahnhof Hersbruck, Bavaria, Germany"),
+                ("2017", "International Young Artists Exhibition, Kunstmuseum Hersbruck, Bavaria, Germany"),
+                ("2015", "Spaces in Between, University for the Creative Arts, Folkestone, United Kingdom"),
+                ("2013", "Seminar Presentation Exhibition, China Academy of Oil Painting, Beijing, China"),
+                ("2009", "Stars of the Century, China Academy of Art, Hangzhou, China"),
+            ]),
+            ("Residencies", [
+                ("2016", "Artist residency, Alte Schule Hohenstein, Hohenstein, Kirchensittenbach, Germany"),
+                ("2015", "Artist residency, University for the Creative Arts, Canterbury, United Kingdom"),
+            ]),
+            ("Awards", [
+                ("2012", "Aowen Award, China Academy of Oil Painting, Beijing, China"),
+            ]),
         ]),
     ]
     pages += [work_page(by_title[t]) for t in selected]
