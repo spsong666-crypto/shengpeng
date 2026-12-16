@@ -133,7 +133,7 @@ def view_label(view: str) -> str:
 
 
 def header(prefix: str) -> str:
-    return f"""<header class="top"><div class="top-inner"><a class="brand" href="{prefix}index.html">Shengpeng Song</a><button class="toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg class="toggle-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6.5h18M3 12h12M3 17.5h18"/></svg></button><nav id="nav"><a href="{prefix}gallery.html">Works</a><a href="{prefix}archive.html">Archive</a><a href="{prefix}about.html">About</a><a href="{prefix}contact.html">Contact</a><span class="lang-switch"><a href="{prefix}de/index.html" hreflang="de" lang="de">DE</a><a href="{prefix}zh/index.html" hreflang="zh-CN" lang="zh-CN">中</a></span></nav></div></header>"""
+    return f"""<header class="top"><div class="top-inner"><a class="brand" href="{prefix}index.html">Shengpeng Song</a><button class="toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg class="toggle-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6.5h18M3 12h12M3 17.5h18"/></svg></button><nav id="nav"><a href="{prefix}gallery.html">Works</a><a href="{prefix}archive.html">Archive</a><a href="{prefix}about.html">About</a><a href="{prefix}contact.html">Contact</a><span class="lang-switch"><a href="{prefix}de/index.html" hreflang="de" lang="de">DE</a><a href="{prefix}zh/index.html" hreflang="zh-CN" lang="zh-CN" class="lang-zh">中文</a></span></nav></div></header>"""
 
 
 def footer(prefix: str) -> str:
@@ -226,7 +226,7 @@ def work_page(work, prev_work, next_work) -> str:
 <link rel="icon" href="../favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/site.css?v={CSS_V}">
-<link rel="stylesheet" href="../assets/header-spacing.css?v=9">
+<link rel="stylesheet" href="../assets/header-spacing.css?v=10">
 <script type="application/ld+json">{json_ld}</script>
 </head>
 <body class="work-page">

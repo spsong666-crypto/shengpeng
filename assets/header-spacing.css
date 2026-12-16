@@ -10,8 +10,14 @@ html{scrollbar-gutter:stable}
 .toggle{display:none}
 .top nav a{padding:0;border:0;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:400;letter-spacing:.04em;text-transform:none;color:#555553;white-space:nowrap;flex:0 0 auto}
 .top nav a[aria-current=page],.top nav a:hover,.top nav a:focus-visible{color:#1C1C1B}
-/* Language switch (EN/DE/中): the two other languages, tighter than nav. */
-.lang-switch{display:inline-flex;align-items:center;gap:16px}
+/* Language switch (EN · DE · 中文): the two other languages.
+   Latin codes 12px, Chinese 11px so its denser strokes carry the
+   same visual weight; baseline-aligned with a quiet separator. */
+.lang-switch{display:inline-flex;align-items:baseline;gap:18px}
+.top nav .lang-switch a{font-size:12px;letter-spacing:.08em;line-height:1}
+.top nav .lang-switch a.lang-zh{font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-size:11px;letter-spacing:.05em}
+.lang-switch a+a{position:relative}
+.lang-switch a+a::before{content:"·";position:absolute;left:-11px;color:#B9B9B4;pointer-events:none}
 html[lang="zh-CN"] body{font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif}
 html[lang="zh-CN"] .editorial-thesis{font-family:Georgia,"Songti SC","STSong","SimSun",serif}
 @media(max-width:800px){
@@ -21,7 +27,8 @@ html[lang="zh-CN"] .editorial-thesis{font-family:Georgia,"Songti SC","STSong","S
  .top nav{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:10px 24px 25px;background:var(--bg);border-bottom:1px solid var(--line)}
  .top nav.open{display:flex}
  .top nav a{padding:14px 0;border-bottom:1px solid var(--line)}
- .lang-switch{gap:28px;border-bottom:1px solid var(--line)}
+ .lang-switch{gap:22px;border-bottom:1px solid var(--line)}
+ .lang-switch a+a::before{left:-13px}
  .lang-switch a{border-bottom:0}
 }
 
