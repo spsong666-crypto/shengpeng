@@ -1606,23 +1606,27 @@
       ]
     },
     {
-      "title": "Standing in Shadow",
+      "title": "Two Empty Chairs",
       "series": "",
       "period": "2019–2022",
-      "year": 2022,
+      "year": 2021,
       "medium": "Acrylic on canvas",
-      "dimensions": "50 × 50 cm",
+      "dimensions": "50 × 35 cm",
       "images": [
         {
-          "path": "archive/2020-2023/standing-in-shadow/01.jpg",
+          "path": "archive/2020-2023/two-empty-chairs/01.jpg",
           "view": "primary"
         },
         {
-          "path": "archive/2020-2023/standing-in-shadow/02.jpg",
+          "path": "archive/2020-2023/two-empty-chairs/02.jpg",
           "view": "detail"
         },
         {
-          "path": "archive/2020-2023/standing-in-shadow/03.jpg",
+          "path": "archive/2020-2023/two-empty-chairs/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/two-empty-chairs/04.jpg",
           "view": "detail"
         }
       ]
@@ -1680,27 +1684,23 @@
       ]
     },
     {
-      "title": "Two Empty Chairs",
+      "title": "Standing in Shadow",
       "series": "",
       "period": "2019–2022",
-      "year": 2021,
+      "year": 2022,
       "medium": "Acrylic on canvas",
-      "dimensions": "50 × 35 cm",
+      "dimensions": "50 × 50 cm",
       "images": [
         {
-          "path": "archive/2020-2023/two-empty-chairs/01.jpg",
+          "path": "archive/2020-2023/standing-in-shadow/01.jpg",
           "view": "primary"
         },
         {
-          "path": "archive/2020-2023/two-empty-chairs/02.jpg",
+          "path": "archive/2020-2023/standing-in-shadow/02.jpg",
           "view": "detail"
         },
         {
-          "path": "archive/2020-2023/two-empty-chairs/03.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/two-empty-chairs/04.jpg",
+          "path": "archive/2020-2023/standing-in-shadow/03.jpg",
           "view": "detail"
         }
       ]
