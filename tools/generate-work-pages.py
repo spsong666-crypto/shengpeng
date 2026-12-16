@@ -265,11 +265,21 @@ def caption_html(title, year, medium, size) -> str:
             f'{details_row}</span>')
 
 
+def cover_ratio(rel: str) -> float:
+    """Displayed cover width/height, for caption-to-image alignment."""
+    info = CROP_MANIFEST.get(rel) or {}
+    if info.get("width") and info.get("height"):
+        return info["width"] / info["height"]
+    size = image_size(rel)
+    return size[0] / size[1] if size else 1.0
+
+
 def card_html(prefix, title, series, year, medium, size, base, images,
               cover_rel, alt, loading, caption, period="2026",
               extra_class="", sizes=CARD_SIZES) -> str:
     data_images = esc(json.dumps(images))
-    return (f'<a class="card{extra_class}" href="{prefix}works/{slugify(title)}.html" '
+    return (f'<a class="card{extra_class}" style="--r:{cover_ratio(cover_rel):.4f}" '
+            f'href="{prefix}works/{slugify(title)}.html" '
             f'data-series="{esc(series)}" data-period="{esc(period)}" '
             f'data-title="{esc(title)}" '
             f'data-year="{esc(year)}" data-medium="{esc(medium)}" '
@@ -488,7 +498,8 @@ def series_index_cards() -> str:
             title, f"series/{work['folder']}/{work.get('cover') or work['images'][0]}")
         count = len(group["works"])
         cards.append(
-            f'<a class="series-card" href="gallery/series/{group["slug"]}/" '
+            f'<a class="series-card" style="--r:{cover_ratio(cover):.4f}" '
+            f'href="gallery/series/{group["slug"]}/" '
             f'aria-label="Open the {esc(group["title"].removeprefix(chr(84)+'he '))} series">'
             f'<span class="series-card-image"><img {card_img_attrs(cover, "", CARD_SIZES)} '
             f'alt="{esc(title)} — representative work from the {esc(group['title'].removeprefix('The '))} series" '
@@ -535,7 +546,7 @@ def refresh_gallery_and_series() -> None:
                   selected_cards(), "gallery selected")
     text = inject(text, r'(<div class="series-grid">).*?(</div><p class="archive-pointer">)',
                   series_index_cards(), "gallery series index")
-    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=16", text)
+    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=17", text)
     text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=30", text)
     gallery_file.write_text(text, encoding="utf-8")
 
@@ -563,7 +574,7 @@ def refresh_gallery_and_series() -> None:
     # buttons themselves carry years + counts (removed 2026-12-15).
     text = re.sub(r'<div class="section-title"><p>[^<]*</p></div>', "",
                   text, count=1)
-    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=16", text)
+    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=17", text)
     text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=30", text)
     archive_file.write_text(text, encoding="utf-8")
 
@@ -588,7 +599,7 @@ def refresh_gallery_and_series() -> None:
         text = text.replace(
             '<a class="back-link" href="../../../archive.html">← Back to Archive</a>',
             '<a class="back-link" href="../../../gallery.html#series">← Back to Works</a>')
-        text = text.replace("assets/series-detail.css?v=6", "assets/series-detail.css?v=6")
+        text = re.sub(r"assets/series-detail\.css\?v=\d+", "assets/series-detail.css?v=7", text)
         text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=30", text)
         text = re.sub(r"assets/series-detail\.js\?v=\d+", "assets/series-detail.js?v=5", text)
         if "opt-manifest.js" not in text:

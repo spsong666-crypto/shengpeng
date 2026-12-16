@@ -39,4 +39,4 @@
 /* Selected hang: same-size rows, captions bottom-aligned; the small
    40x30 work is shown nearer its true scale in the final row. */
 .home .work-card--small .artwork-link{width:72%;margin:0 auto}
-.home .work-card--small figcaption.work-caption{padding-left:14%}
+.home .work-card--small figcaption.work-caption{width:72%;margin-left:14%}
