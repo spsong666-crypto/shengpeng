@@ -52,7 +52,9 @@
 .studio-wide{margin:8px 0 88px}
 .studio-wide img{display:block;width:100%;height:auto}
 
-/* CV: grouped standard list, year column + entry in the reading column. */
+/* CV: grouped standard list, year column + entry in the reading column.
+   The kicker is the section heading itself (no second CV title). */
+.about-section h2.about-kicker{font-size:11.5px;line-height:1.5;font-weight:400}
 .about-section .cv-group-title{
   margin:36px 0 6px;color:#373430;font-size:13px;font-weight:400;
   letter-spacing:.12em;text-transform:uppercase;
