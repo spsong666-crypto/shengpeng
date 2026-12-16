@@ -162,7 +162,7 @@ def work_page(work, prev_work, next_work) -> str:
               else f"From the {period} archive")
     desc = (f"{title}" + (f" ({year})" if year else "") +
             (f", {', '.join(meta_parts[1:])}" if len(meta_parts) > 1 else "") +
-            f". {origin} by Shengpeng Song, near Ingolstadt, Germany. "
+            f". {origin} by Shengpeng Song, based in Germany. "
             f"Price on request.")
     figures = []
     view_counts = {}

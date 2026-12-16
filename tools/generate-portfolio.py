@@ -83,7 +83,7 @@ def main():
                 "The Shared Void III", "Among Us I", "Looking Within I"]
     pages = [
         text_page("Shengpeng Song", [
-            "Contemporary minimalist portraiture · near Ingolstadt, Germany",
+            "Contemporary painting · Germany",
             "Exploring stillness, visual subtraction and the quiet tension of "
             "inner presence — where silence on the canvas becomes the primary medium.",
             "Selected Works",
@@ -94,9 +94,9 @@ def main():
             "Education: bachelor's degree in oil painting, Chinese art academy "
             "(classical oil painting and Impressionist technique); master's degree "
             "in art, United Kingdom (abstract and contemporary art).",
-            "More than 20 years of painting. Contemporary minimalist portraiture "
+            "More than 20 years of painting. Subtractive contemporary painting "
             "and subtractive painting in oil, acrylic and mixed media.",
-            "Based near Ingolstadt, Germany.",
+            "Based in Germany.",
         ]),
     ]
     pages += [work_page(by_title[t]) for t in selected]
