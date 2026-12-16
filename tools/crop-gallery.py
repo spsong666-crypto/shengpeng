@@ -106,7 +106,7 @@ CROPS = {
     'archive/2020-2023/father-and-son/01.jpg': (230, 410, 1830, 1650),
     'archive/2020-2023/wild-flowers/01.jpg': (0, 0, 2000, 1412),
     'archive/2020-2023/three-men-waiting/01.jpg': (30, 0, 1970, 1940),
-    'archive/2020-2023/the-whole-family/01.jpg': (0, 0, 2000, 1500),
+    'archive/2020-2023/the-whole-family/01.jpg': (56, 62, 1986, 1440),
     'archive/2020-2023/the-sleeping-child/01.jpg': (340, 180, 1600, 1390),
     'archive/2020-2023/crying-out/01.jpg': (108, 84, 1892, 1856),
     'archive/2020-2023/the-pig-and-the-candle/01.jpg': (115, 165, 1865, 1885),
