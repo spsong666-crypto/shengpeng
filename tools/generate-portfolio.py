@@ -77,14 +77,14 @@ def work_page(work):
 def main():
     catalog = json.loads((ROOT / "assets/artwork-catalog.json").read_text(encoding="utf-8"))
     by_title = {w["title"]: w for w in catalog["artworks"]}
-    selected = ["Looking Within I", "The Shared Void III", "A Quiet Presence II",
-                "A Quiet Presence I", "Embrace I", "Embrace II", "Field of Rest I",
-                "Field of Rest IV", "Field of Rest III", "Among Us I",
-                "Stillness IV", "Stillness I"]
+    selected = ["Field of Rest I", "Field of Rest IV", "Field of Rest III",
+                "A Quiet Presence II", "Embrace I", "Embrace II",
+                "A Quiet Presence I", "Stillness IV", "Stillness I",
+                "The Shared Void III", "Among Us I", "Looking Within I"]
     pages = [
         text_page("Shengpeng Song", [
             "Contemporary minimalist portraiture · near Ingolstadt, Germany",
-            "Exploring stillness, visual subtraction, and the quiet tension of "
+            "Exploring stillness, visual subtraction and the quiet tension of "
             "inner presence — where silence on the canvas becomes the primary medium.",
             "Selected Works",
             "shengpeng.de · spsong.art@gmail.com",
