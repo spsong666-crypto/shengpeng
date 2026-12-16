@@ -9,14 +9,15 @@ function bindStaticCards(scope){document.querySelectorAll(scope+" .card[data-ima
 window.bindStaticCards=bindStaticCards;bindStaticCards("#grid");bindStaticCards("#archive");
 /* Archive period switch (archive.html). Default: latest period only
    (all periods stay in the static HTML, so no-JS visitors see everything;
-   JS collapses to one period on init). Deep links: #archive-2020-2023
+   JS collapses to one period on init). Deep links: #archive-2019-2022
    opens that period, #archive-all opens all, #archive the latest. */
 const periodButtons=[...document.querySelectorAll("[data-period-filter]")];
 const periodValues=periodButtons.map(b=>b.dataset.periodFilter).filter(v=>v!=="All");
 const latestPeriod=periodValues[0]||"All";
 let activePeriod=latestPeriod;
 function periodFromHash(){
- if(location.hash==="#archive-2024-2026")return "2026";
+ const legacy={"#archive-2024-2026":"2026","#archive-2020-2023":"2019–2022","#archive-2013-2015":"2014–2015","#archive-2011-2013":"2012–2013"};
+ if(legacy[location.hash])return legacy[location.hash];
  const single=location.hash.match(/^#archive-(\d{4})$/);
  if(single&&periodValues.includes(single[1]))return single[1];
  const m=location.hash.match(/^#archive-(\d{4})-(\d{4})$/);

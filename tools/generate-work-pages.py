@@ -378,8 +378,8 @@ def archive_cards() -> str:
     return "".join(cards)
 
 
-ARCHIVE_PERIODS = ["2026", "2020–2023", "2016–2018",
-                   "2013–2015", "2011–2013"]
+ARCHIVE_PERIODS = ["2026", "2019–2022", "2016–2018",
+                   "2014–2015", "2012–2013"]
 
 
 # Period card cover overrides: Chinese 1's primary photo is a tapered
@@ -388,7 +388,7 @@ PERIOD_CARD_COVER_OVERRIDES = {
     "Landscape – Chinese 1": "archive/2013-2015/landscape-chinese-1/02.jpg",
 }
 
-# 2013–2015 hang (6-column grid in gallery-page.css): the long scroll
+# 2014–2015 hang (6-column grid in gallery-page.css): the long scroll
 # takes a full wall, the wide landscape spans four columns beside the
 # corridor scroll, Sun and Chinese 1 pair as equal halves, the vertical
 # installations form a trio closing the hang. Catalog order is the
@@ -546,27 +546,27 @@ def refresh_gallery_and_series() -> None:
                   selected_cards(), "gallery selected")
     text = inject(text, r'(<div class="series-grid">).*?(</div><p class="archive-pointer">)',
                   series_index_cards(), "gallery series index")
-    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=17", text)
-    text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=30", text)
+    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=18", text)
+    text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=31", text)
     gallery_file.write_text(text, encoding="utf-8")
 
     archive_file = ROOT / "archive.html"
     text = archive_file.read_text(encoding="utf-8")
     text = inject(text, r'(<div class="grid" id="archive-works-grid">).*?'
-                         r'(</div></div><div class="archive-period" id="archive-2020-2023">)',
+                         r'(</div></div><div class="archive-period" id="archive-2019-2022">)',
                   archive_cards(), "archive 2026")
-    text = inject(text, r'(<div class="grid" id="archive-2020-2023-grid">).*?'
+    text = inject(text, r'(<div class="grid" id="archive-2019-2022-grid">).*?'
                          r'(</div></div><div class="archive-period" id="archive-2016-2018">)',
-                  period_cards("2020–2023"), "archive 2020-2023")
+                  period_cards("2019–2022"), "archive 2019-2022")
     text = inject(text, r'(<div class="grid" id="archive-2016-2018-grid">).*?'
-                         r'(</div></div><div class="archive-period" id="archive-2013-2015">)',
+                         r'(</div></div><div class="archive-period" id="archive-2014-2015">)',
                   period_cards("2016–2018"), "archive 2016-2018")
-    text = inject(text, r'(<div class="grid" id="archive-2013-2015-grid">).*?'
-                         r'(</div></div><div class="archive-period" id="archive-2011-2013">)',
-                  period_cards("2013–2015"), "archive 2013-2015")
-    text = inject(text, r'(<div class="grid" id="archive-2011-2013-grid">).*?'
+    text = inject(text, r'(<div class="grid" id="archive-2014-2015-grid">).*?'
+                         r'(</div></div><div class="archive-period" id="archive-2012-2013">)',
+                  period_cards("2014–2015"), "archive 2014-2015")
+    text = inject(text, r'(<div class="grid" id="archive-2012-2013-grid">).*?'
                          r'(</div></div></section><dialog)',
-                  period_cards("2011–2013"), "archive 2011-2013")
+                  period_cards("2012–2013"), "archive 2012-2013")
     switch = period_switch_html()
     text = re.sub(r'<nav class="period-switch".*?</nav>',
                   lambda m: switch, text, count=1, flags=re.S)
@@ -574,8 +574,8 @@ def refresh_gallery_and_series() -> None:
     # buttons themselves carry years + counts (removed 2026-12-15).
     text = re.sub(r'<div class="section-title"><p>[^<]*</p></div>', "",
                   text, count=1)
-    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=17", text)
-    text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=30", text)
+    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=18", text)
+    text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=31", text)
     archive_file.write_text(text, encoding="utf-8")
 
     for group in series_data():
@@ -600,13 +600,13 @@ def refresh_gallery_and_series() -> None:
             '<a class="back-link" href="../../../archive.html">← Back to Archive</a>',
             '<a class="back-link" href="../../../gallery.html#series">← Back to Works</a>')
         text = re.sub(r"assets/series-detail\.css\?v=\d+", "assets/series-detail.css?v=7", text)
-        text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=30", text)
+        text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=31", text)
         text = re.sub(r"assets/series-detail\.js\?v=\d+", "assets/series-detail.js?v=5", text)
         if "opt-manifest.js" not in text:
             text = text.replace(
-                '<script src="../../../assets/gallery.js?v=30" defer></script>',
+                '<script src="../../../assets/gallery.js?v=31" defer></script>',
                 '<script src="../../../assets/opt-manifest.js?v=1" defer></script>'
-                '<script src="../../../assets/gallery.js?v=30" defer></script>')
+                '<script src="../../../assets/gallery.js?v=31" defer></script>')
         page.write_text(text, encoding="utf-8")
 
 
@@ -644,18 +644,18 @@ def main() -> int:
         '<a href="three-men-waiting.html">Three Men, Waiting</a>.</p>\n'
         '</body>\n</html>\n', encoding="utf-8")
     # Landscape – Blue 3/4/5 were removed by the artist 2026-12-15; keep
-    # their old URLs as redirects to the 2013–2015 archive period.
+    # their old URLs as redirects to the 2014–2015 archive period.
     for slug in (("landscape-blue-3", "landscape-blue-4", "landscape-blue-5")):
         (works_dir / f"{slug}.html").write_text(
             '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
-            '<title>Archive 2013–2015 — Shengpeng Song</title>\n'
+            '<title>Archive 2014–2015 — Shengpeng Song</title>\n'
             '<meta name="robots" content="noindex">\n'
             '<link rel="icon" href="../favicon.svg" type="image/svg+xml">\n'
-            f'<link rel="canonical" href="{BASE}/archive.html#archive-2013-2015">\n'
+            f'<link rel="canonical" href="{BASE}/archive.html#archive-2014-2015">\n'
             '<meta http-equiv="refresh" '
-            'content="0; url=../archive.html#archive-2013-2015">\n'
+            'content="0; url=../archive.html#archive-2014-2015">\n'
             '</head>\n<body>\n<p>This work has been removed. See the '
-            '<a href="../archive.html#archive-2013-2015">2013–2015 archive</a>.</p>\n'
+            '<a href="../archive.html#archive-2014-2015">2014–2015 archive</a>.</p>\n'
             '</body>\n</html>\n', encoding="utf-8")
     # Sitemap: main pages, series pages, German drafts, enquiry pages, works.
     # Draft legal pages (impressum/datenschutz) are noindex and excluded.

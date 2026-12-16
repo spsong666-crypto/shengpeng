@@ -2,9 +2,9 @@
 """Crop the white wall out of Gallery card photos; keep only the canvas.
 
 Covers every card cover used by gallery.html (Selected 12 + Archive 35
-+ Archive 2020–2023 early works 39
++ Archive 2019–2022 early works 39
 + Archive 2016–2018 early works 11
-+ Archive 2013–2015 / 2011–2013 early works 23)
++ Archive 2014–2015 / 2012–2013 early works 23)
 and the 9 series pages: 47 unique source photos, all of them paintings
 photographed on a light wall. Writes full-resolution crops to
 assets/crop/<source path> plus 800/1600 responsive variants, and
