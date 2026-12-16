@@ -16,6 +16,9 @@ const periodValues=periodButtons.map(b=>b.dataset.periodFilter).filter(v=>v!=="A
 const latestPeriod=periodValues[0]||"All";
 let activePeriod=latestPeriod;
 function periodFromHash(){
+ if(location.hash==="#archive-2024-2026")return "2026";
+ const single=location.hash.match(/^#archive-(\d{4})$/);
+ if(single&&periodValues.includes(single[1]))return single[1];
  const m=location.hash.match(/^#archive-(\d{4})-(\d{4})$/);
  if(m){const value=m[1]+"–"+m[2];if(periodValues.includes(value))return value}
  if(location.hash==="#archive-all")return "All";

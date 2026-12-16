@@ -266,7 +266,7 @@ def caption_html(title, year, medium, size) -> str:
 
 
 def card_html(prefix, title, series, year, medium, size, base, images,
-              cover_rel, alt, loading, caption, period="2024–2026",
+              cover_rel, alt, loading, caption, period="2026",
               extra_class="", sizes=CARD_SIZES) -> str:
     data_images = esc(json.dumps(images))
     return (f'<a class="card{extra_class}" href="{prefix}works/{slugify(title)}.html" '
@@ -310,7 +310,7 @@ def series_data():
     return json.loads(text.removeprefix("window.seriesData=").rstrip().rstrip(";"))
 
 
-# Curated hang for the Archive 2024–2026 period (3-column grid, series
+# Curated hang for the Archive 2026 period (3-column grid, series
 # kept adjacent, row boundaries aligned to format, colour rhythm
 # warm pale -> pastel -> dark -> white/grey -> green -> pale faces ->
 # grey group -> night/red, Claude Island pair centred as coda):
@@ -346,7 +346,7 @@ def archive_cards() -> str:
         for work in group["works"]:
             entries[work.get("artworkTitle") or work["title"]] = (group, work)
     assert set(entries) == set(ARCHIVE_2024_2026_ORDER), (
-        f"archive 2024-2026 order out of sync: "
+        f"archive 2026 order out of sync: "
         f"{sorted(set(entries) ^ set(ARCHIVE_2024_2026_ORDER))}")
     cards = []
     for title in ARCHIVE_2024_2026_ORDER:
@@ -368,7 +368,7 @@ def archive_cards() -> str:
     return "".join(cards)
 
 
-ARCHIVE_PERIODS = ["2024–2026", "2020–2023", "2016–2018",
+ARCHIVE_PERIODS = ["2026", "2020–2023", "2016–2018",
                    "2013–2015", "2011–2013"]
 
 
@@ -434,12 +434,12 @@ def period_cards(period: str) -> str:
 
 def present_periods() -> list[tuple[str, int]]:
     """Archive periods that currently have works, newest first, with counts.
-    The 2024–2026 period is the series archive; later periods come from
+    The 2026 period is the series archive; later periods come from
     the catalog. New periods appear in the switch automatically."""
     catalog = json.loads((ROOT / "assets/artwork-catalog.json").read_text(encoding="utf-8"))
     counts = {}
     for period in ARCHIVE_PERIODS:
-        if period == "2024–2026":
+        if period == "2026":
             counts[period] = sum(len(g["works"]) for g in series_data())
         else:
             counts[period] = sum(1 for w in catalog["artworks"]
@@ -536,14 +536,14 @@ def refresh_gallery_and_series() -> None:
     text = inject(text, r'(<div class="series-grid">).*?(</div><p class="archive-pointer">)',
                   series_index_cards(), "gallery series index")
     text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=16", text)
-    text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=29", text)
+    text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=30", text)
     gallery_file.write_text(text, encoding="utf-8")
 
     archive_file = ROOT / "archive.html"
     text = archive_file.read_text(encoding="utf-8")
     text = inject(text, r'(<div class="grid" id="archive-works-grid">).*?'
                          r'(</div></div><div class="archive-period" id="archive-2020-2023">)',
-                  archive_cards(), "archive 2024-2026")
+                  archive_cards(), "archive 2026")
     text = inject(text, r'(<div class="grid" id="archive-2020-2023-grid">).*?'
                          r'(</div></div><div class="archive-period" id="archive-2016-2018">)',
                   period_cards("2020–2023"), "archive 2020-2023")
@@ -564,7 +564,7 @@ def refresh_gallery_and_series() -> None:
     text = re.sub(r'<div class="section-title"><p>[^<]*</p></div>', "",
                   text, count=1)
     text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=16", text)
-    text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=29", text)
+    text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=30", text)
     archive_file.write_text(text, encoding="utf-8")
 
     for group in series_data():
@@ -589,13 +589,13 @@ def refresh_gallery_and_series() -> None:
             '<a class="back-link" href="../../../archive.html">← Back to Archive</a>',
             '<a class="back-link" href="../../../gallery.html#series">← Back to Works</a>')
         text = text.replace("assets/series-detail.css?v=6", "assets/series-detail.css?v=6")
-        text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=29", text)
+        text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=30", text)
         text = re.sub(r"assets/series-detail\.js\?v=\d+", "assets/series-detail.js?v=5", text)
         if "opt-manifest.js" not in text:
             text = text.replace(
-                '<script src="../../../assets/gallery.js?v=29" defer></script>',
+                '<script src="../../../assets/gallery.js?v=30" defer></script>',
                 '<script src="../../../assets/opt-manifest.js?v=1" defer></script>'
-                '<script src="../../../assets/gallery.js?v=29" defer></script>')
+                '<script src="../../../assets/gallery.js?v=30" defer></script>')
         page.write_text(text, encoding="utf-8")
 
 

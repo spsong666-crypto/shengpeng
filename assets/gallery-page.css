@@ -111,7 +111,7 @@
 
 .gallery .caption-details{overflow:hidden;text-overflow:ellipsis}
 
-/* Archive 2024–2026 hang: 6-column grid (cards span 2 = same width as
+/* Archive 2026 hang: 6-column grid (cards span 2 = same width as
    the 3-column grid) so the closing Claude Island pair sits centred. */
 .gallery #archive-works-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
 .gallery #archive-works-grid .card{grid-column:span 2}
