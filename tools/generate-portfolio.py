@@ -131,8 +131,8 @@ def main():
             "open into wider, more narrative spaces \u2014 figures meeting, "
             "waiting, turning away \u2014 where what passes between people "
             "matters as much as the people themselves.",
-            "I work by subtraction. A painting begins in acrylic and is "
-            "finished with oil glazes; between the two, I cover, scrape "
+            "I work by subtraction. A painting is built up in acrylic; "
+            "I cover, scrape "
             "back and repaint. Passages that feel restless or contrived "
             "are painted out, sometimes whole areas of colour. What "
             "remains is built from low-saturation tonal blocks and oblique "
