@@ -127,10 +127,10 @@ def main():
             "For many years I painted faces. A head held still against an "
             "empty ground seemed enough: everything I wanted to say about "
             "a person could gather there. The figure is still where my "
-            "work begins, but it no longer stays alone. Recent paintings "
-            "open into wider, more narrative spaces \u2014 figures meeting, "
-            "waiting, turning away \u2014 where what passes between people "
-            "matters as much as the people themselves.",
+            "work begins. What interests me is what a figure can carry "
+            "\u2014 memory, vulnerability, uncertainty \u2014 and what passes "
+            "between people, in the space between the visible and the "
+            "inner world.",
             "I work by subtraction. A painting is built up in acrylic; "
             "I cover, scrape "
             "back and repaint. Passages that feel restless or contrived "
