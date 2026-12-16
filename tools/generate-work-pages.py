@@ -226,7 +226,7 @@ def work_page(work, prev_work, next_work) -> str:
 <link rel="icon" href="../favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/site.css?v={CSS_V}">
-<link rel="stylesheet" href="../assets/header-spacing.css?v=7">
+<link rel="stylesheet" href="../assets/header-spacing.css?v=8">
 <script type="application/ld+json">{json_ld}</script>
 </head>
 <body class="work-page">
