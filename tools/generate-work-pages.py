@@ -643,6 +643,18 @@ def main() -> int:
         '</head>\n<body>\n<p>This work is now shown as '
         '<a href="three-men-waiting.html">Three Men, Waiting</a>.</p>\n'
         '</body>\n</html>\n', encoding="utf-8")
+    # Song Tan was renamed The White Hat by the artist 2026-12-16 (the old
+    # title was pinyin); keep the old URL as a redirect.
+    (works_dir / "song-tan.html").write_text(
+        '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
+        '<title>The White Hat — Shengpeng Song</title>\n'
+        '<meta name="robots" content="noindex">\n'
+        '<link rel="icon" href="../favicon.svg" type="image/svg+xml">\n'
+        f'<link rel="canonical" href="{BASE}/works/the-white-hat.html">\n'
+        '<meta http-equiv="refresh" content="0; url=the-white-hat.html">\n'
+        '</head>\n<body>\n<p>This work is now shown as '
+        '<a href="the-white-hat.html">The White Hat</a>.</p>\n'
+        '</body>\n</html>\n', encoding="utf-8")
     # Landscape – Blue 3/4/5 were removed by the artist 2026-12-15; keep
     # their old URLs as redirects to the 2014–2015 archive period.
     for slug in (("landscape-blue-3", "landscape-blue-4", "landscape-blue-5")):
