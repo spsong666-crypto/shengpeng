@@ -7,14 +7,21 @@
   padding:64px 32px 96px;
 }
 
-/* Contact: label column left (300px), content right (640px),
-   same rhythm as About. Info left, enquiry rows right. */
-.contact-main .page-title{padding:0;max-width:640px}
-.contact-main .page-title h1{font-size:clamp(34px,4.5vw,48px);margin-bottom:18px}
-.contact-main .page-title>p:last-child{font-size:15px;line-height:1.7}
+/* Contact v2: editorial two-column balance. Title left, intro right;
+   email/base left, enquiry rows right. Both columns run the full
+   height of the page so the upper right is never empty. */
+.contact-main .page-title{
+  padding:0;max-width:none;display:grid;
+  grid-template-columns:minmax(0,560px) minmax(0,380px);
+  column-gap:76px;align-items:end;
+}
+.contact-main .page-title .eyebrow{grid-column:1/-1}
+.contact-main .page-title h1{font-size:clamp(34px,4.5vw,48px);margin:0}
+.contact-main .page-title>p:last-child{font-size:15px;line-height:1.7;margin:0;padding-bottom:6px}
 .contact-main .contact{
   padding:72px 0 0;display:grid;
-  grid-template-columns:300px minmax(0,640px);column-gap:76px;align-items:start;
+  grid-template-columns:minmax(0,560px) minmax(0,380px);
+  column-gap:76px;align-items:start;
 }
 .contact-main .contact-info .email{
   font-size:clamp(19px,2.2vw,23px);letter-spacing:-.01em;
@@ -44,6 +51,8 @@
 
 @media(max-width:800px){
   .contact-main,.simple-main{padding:40px 32px 72px}
+  .contact-main .page-title{grid-template-columns:minmax(0,1fr);row-gap:18px}
+  .contact-main .page-title>p:last-child{padding-bottom:0;max-width:560px}
   .contact-main .contact{grid-template-columns:minmax(0,1fr);row-gap:52px;padding-top:52px}
 }
 @media(max-width:599px){.contact-main,.simple-main{padding-left:24px;padding-right:24px}}
