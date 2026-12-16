@@ -104,8 +104,8 @@ def main():
     pages = [
         text_page("Shengpeng Song", [
             "Contemporary painting · Germany",
-            "Exploring stillness, visual subtraction and the quiet tension of "
-            "inner presence — where silence on the canvas becomes the primary medium.",
+            "Visual subtraction: figures settled into low-saturation layers "
+            "of colour — quiet from a distance, textured up close.",
             "Selected Works",
             "shengpeng.de · spsong.art@gmail.com",
         ]),
