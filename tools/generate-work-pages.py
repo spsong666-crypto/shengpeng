@@ -133,11 +133,11 @@ def view_label(view: str) -> str:
 
 
 def header(prefix: str) -> str:
-    return f"""<header class="top"><div class="top-inner"><a class="brand" href="{prefix}index.html">Shengpeng Song</a><button class="toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg class="toggle-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6.5h18M3 12h12M3 17.5h18"/></svg></button><nav id="nav"><a href="{prefix}gallery.html">Works</a><a href="{prefix}archive.html">Archive</a><a href="{prefix}about.html">About</a><a href="{prefix}contact.html">Contact</a><a href="{prefix}de/index.html" hreflang="de" lang="de">DE</a></nav></div></header>"""
+    return f"""<header class="top"><div class="top-inner"><a class="brand" href="{prefix}index.html">Shengpeng Song</a><button class="toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg class="toggle-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6.5h18M3 12h12M3 17.5h18"/></svg></button><nav id="nav"><a href="{prefix}gallery.html">Works</a><a href="{prefix}archive.html">Archive</a><a href="{prefix}about.html">About</a><a href="{prefix}contact.html">Contact</a><span class="lang-switch"><a href="{prefix}de/index.html" hreflang="de" lang="de">DE</a><a href="{prefix}zh/index.html" hreflang="zh-CN" lang="zh-CN">中</a></span></nav></div></header>"""
 
 
 def footer(prefix: str) -> str:
-    return f"""<footer><span>© 2026 Shengpeng Song. All rights reserved. All artworks and content on this site may not be copied, reproduced, or used for AI training without permission.</span><nav class="footer-nav" aria-label="Footer"><a href="{prefix}gallery.html">Works</a> · <a href="{prefix}archive.html">Archive</a> · <a href="{prefix}about.html">About</a> · <a href="{prefix}contact.html">Contact</a> · <a href="{prefix}editions.html">Editions</a> · <a href="{prefix}interiors.html">Interiors</a> · <a href="{prefix}de/index.html" hreflang="de" lang="de">Deutsch</a></nav></footer>"""
+    return f"""<footer><span>© 2026 Shengpeng Song. All rights reserved. All artworks and content on this site may not be copied, reproduced, or used for AI training without permission.</span><nav class="footer-nav" aria-label="Footer"><a href="{prefix}gallery.html">Works</a> · <a href="{prefix}archive.html">Archive</a> · <a href="{prefix}about.html">About</a> · <a href="{prefix}contact.html">Contact</a> · <a href="{prefix}editions.html">Editions</a> · <a href="{prefix}interiors.html">Interiors</a> · <a href="{prefix}de/index.html" hreflang="de" lang="de">Deutsch</a> · <a href="{prefix}zh/index.html" hreflang="zh-CN" lang="zh-CN">中文</a></nav></footer>"""
 
 
 def work_page(work, prev_work, next_work) -> str:
@@ -226,7 +226,7 @@ def work_page(work, prev_work, next_work) -> str:
 <link rel="icon" href="../favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/site.css?v={CSS_V}">
-<link rel="stylesheet" href="../assets/header-spacing.css?v=8">
+<link rel="stylesheet" href="../assets/header-spacing.css?v=9">
 <script type="application/ld+json">{json_ld}</script>
 </head>
 <body class="work-page">
@@ -661,7 +661,8 @@ def main() -> int:
     # Draft legal pages (impressum/datenschutz) are noindex and excluded.
     urls = ["/", "/gallery.html", "/archive.html", "/about.html", "/contact.html",
             "/editions.html", "/interiors.html",
-            "/de/index.html", "/de/about.html", "/de/contact.html"]
+            "/de/index.html", "/de/about.html", "/de/contact.html",
+            "/zh/index.html", "/zh/about.html", "/zh/contact.html"]
     urls += [f"/gallery/series/{slugify(s)}/" for s in by_series
              if s in SERIES_NAMES]
     urls += [f"/works/{s}.html" for s in slugs]
