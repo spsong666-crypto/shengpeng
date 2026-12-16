@@ -102,7 +102,7 @@ CROPS = {
     'archive/2020-2023/the-orange-coat/01.jpg': (50, 25, 1490, 1895),
     'archive/2020-2023/four-together/01.jpg': (0, 0, 1500, 2000),
     'archive/2020-2023/many-faces/01.jpg': (90, 45, 1445, 1965),
-    'archive/2020-2023/at-the-desk/01.jpg': (0, 0, 2000, 1500),
+    'archive/2020-2023/at-the-desk/01.jpg': (152, 128, 1868, 1358),
     'archive/2020-2023/father-and-son/01.jpg': (230, 410, 1830, 1650),
     'archive/2020-2023/wild-flowers/01.jpg': (0, 0, 2000, 1412),
     'archive/2020-2023/three-men-waiting/01.jpg': (30, 0, 1970, 1940),
