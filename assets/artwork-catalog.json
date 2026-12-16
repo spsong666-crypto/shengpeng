@@ -1142,209 +1142,141 @@
       ]
     },
     {
-      "title": "Dreaming",
+      "title": "Hello World",
       "series": "",
       "period": "2019–2022",
-      "year": 2021,
-      "medium": "Oil on canvas",
-      "dimensions": "50 × 50 cm",
+      "year": 2019,
+      "medium": "Mixed media on canvas",
+      "dimensions": "165 × 200 cm",
       "images": [
         {
-          "path": "archive/2020-2023/dreaming/01.jpg",
+          "path": "archive/2020-2023/hello-world/01.jpg",
           "view": "primary"
         },
         {
-          "path": "archive/2020-2023/dreaming/02.jpg",
+          "path": "archive/2020-2023/hello-world/02.jpg",
           "view": "detail"
         },
         {
-          "path": "archive/2020-2023/dreaming/03.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/dreaming/04.jpg",
+          "path": "archive/2020-2023/hello-world/03.jpg",
           "view": "detail"
         }
       ]
     },
     {
-      "title": "The Elder",
+      "title": "The Gathering",
       "series": "",
       "period": "2019–2022",
-      "year": 2021,
+      "year": 2019,
       "medium": "Oil on canvas",
-      "dimensions": "50 × 50 cm",
+      "dimensions": "200 × 175 cm",
       "images": [
         {
-          "path": "archive/2020-2023/the-elder/01.jpg",
+          "path": "archive/2020-2023/the-gathering/01.jpg",
           "view": "primary"
         },
         {
-          "path": "archive/2020-2023/the-elder/02.jpg",
+          "path": "archive/2020-2023/the-gathering/02.jpg",
           "view": "detail"
         },
         {
-          "path": "archive/2020-2023/the-elder/03.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/the-elder/04.jpg",
+          "path": "archive/2020-2023/the-gathering/03.jpg",
           "view": "detail"
         }
       ]
     },
     {
-      "title": "Folded Hands",
+      "title": "Lunch Time",
       "series": "",
       "period": "2019–2022",
-      "year": 2021,
-      "medium": "Oil on canvas",
-      "dimensions": "40 × 30 cm",
+      "year": 2019,
+      "medium": "Mixed media on canvas",
+      "dimensions": "165 × 200 cm",
       "images": [
         {
-          "path": "archive/2020-2023/folded-hands/01.jpg",
+          "path": "archive/2020-2023/lunch-time/01.jpg",
           "view": "primary"
         },
         {
-          "path": "archive/2020-2023/folded-hands/02.jpg",
+          "path": "archive/2020-2023/lunch-time/02.jpg",
           "view": "detail"
         },
         {
-          "path": "archive/2020-2023/folded-hands/03.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/folded-hands/04.jpg",
+          "path": "archive/2020-2023/lunch-time/03.jpg",
           "view": "detail"
         }
       ]
     },
     {
-      "title": "Half in Shadow",
+      "title": "There Are Something",
       "series": "",
       "period": "2019–2022",
-      "year": 2021,
-      "medium": "Oil on canvas",
-      "dimensions": "50 × 50 cm",
+      "year": 2019,
+      "medium": "Mixed media on canvas",
+      "dimensions": "200 × 165 cm",
       "images": [
         {
-          "path": "archive/2020-2023/half-in-shadow/01.jpg",
+          "path": "archive/2020-2023/there-are-something/01.jpg",
           "view": "primary"
         },
         {
-          "path": "archive/2020-2023/half-in-shadow/02.jpg",
+          "path": "archive/2020-2023/there-are-something/02.jpg",
           "view": "detail"
         },
         {
-          "path": "archive/2020-2023/half-in-shadow/03.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/half-in-shadow/04.jpg",
+          "path": "archive/2020-2023/there-are-something/03.jpg",
           "view": "detail"
         }
       ]
     },
     {
-      "title": "Blue Hands",
+      "title": "Father and Son",
       "series": "",
       "period": "2019–2022",
       "year": 2021,
-      "medium": "Oil on canvas",
-      "dimensions": "40 × 30 cm",
+      "medium": "Mixed media on canvas",
+      "dimensions": "200 × 165 cm",
       "images": [
         {
-          "path": "archive/2020-2023/blue-hands/01.jpg",
+          "path": "archive/2020-2023/father-and-son/01.jpg",
           "view": "primary"
         },
         {
-          "path": "archive/2020-2023/blue-hands/02.jpg",
+          "path": "archive/2020-2023/father-and-son/02.jpg",
           "view": "detail"
         },
         {
-          "path": "archive/2020-2023/blue-hands/03.jpg",
+          "path": "archive/2020-2023/father-and-son/03.jpg",
           "view": "detail"
         },
         {
-          "path": "archive/2020-2023/blue-hands/04.jpg",
+          "path": "archive/2020-2023/father-and-son/04.jpg",
           "view": "detail"
         }
       ]
     },
     {
-      "title": "The Hooded Girl",
+      "title": "Wild Flowers",
       "series": "",
       "period": "2019–2022",
       "year": 2021,
-      "medium": "Oil on canvas",
-      "dimensions": "30 × 30 cm",
+      "medium": "Mixed media on canvas",
+      "dimensions": "50 × 60 cm",
       "images": [
         {
-          "path": "archive/2020-2023/the-hooded-girl/01.jpg",
+          "path": "archive/2020-2023/wild-flowers/01.jpg",
           "view": "primary"
         },
         {
-          "path": "archive/2020-2023/the-hooded-girl/02.jpg",
+          "path": "archive/2020-2023/wild-flowers/02.jpg",
           "view": "detail"
         },
         {
-          "path": "archive/2020-2023/the-hooded-girl/03.jpg",
+          "path": "archive/2020-2023/wild-flowers/03.jpg",
           "view": "detail"
         },
         {
-          "path": "archive/2020-2023/the-hooded-girl/04.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "A Turning",
-      "series": "",
-      "period": "2019–2022",
-      "year": 2021,
-      "medium": "Oil on canvas",
-      "dimensions": "50 × 50 cm",
-      "images": [
-        {
-          "path": "archive/2020-2023/a-turning/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/a-turning/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/a-turning/03.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/a-turning/04.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "Resting",
-      "series": "",
-      "period": "2019–2022",
-      "year": 2021,
-      "medium": "Oil on canvas",
-      "dimensions": "30 × 30 cm",
-      "images": [
-        {
-          "path": "archive/2020-2023/resting/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/resting/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/resting/03.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/resting/04.jpg",
+          "path": "archive/2020-2023/wild-flowers/04.jpg",
           "view": "detail"
         }
       ]
@@ -1360,132 +1292,6 @@
         {
           "path": "archive/2020-2023/mother-and-child/01.jpg",
           "view": "primary"
-        }
-      ]
-    },
-    {
-      "title": "The Sleeping Child",
-      "series": "",
-      "period": "2019–2022",
-      "year": 2022,
-      "medium": "Oil on canvas",
-      "dimensions": "50 × 50 cm",
-      "images": [
-        {
-          "path": "archive/2020-2023/the-sleeping-child/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/the-sleeping-child/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/the-sleeping-child/03.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "Crying Out",
-      "series": "",
-      "period": "2019–2022",
-      "year": 2022,
-      "medium": "Acrylic on canvas",
-      "dimensions": "50 × 50 cm",
-      "images": [
-        {
-          "path": "archive/2020-2023/crying-out/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/crying-out/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/crying-out/03.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/crying-out/04.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "By Candlelight",
-      "series": "",
-      "period": "2019–2022",
-      "year": 2021,
-      "medium": "Oil on canvas",
-      "dimensions": "50 × 35 cm",
-      "images": [
-        {
-          "path": "archive/2020-2023/by-candlelight/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/by-candlelight/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/by-candlelight/03.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/by-candlelight/04.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "A Flower Among Strangers",
-      "series": "",
-      "period": "2019–2022",
-      "year": 2021,
-      "medium": "Oil on canvas",
-      "dimensions": "50 × 50 cm",
-      "images": [
-        {
-          "path": "archive/2020-2023/a-flower-among-strangers/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/a-flower-among-strangers/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/a-flower-among-strangers/03.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/a-flower-among-strangers/04.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "Faces, Passing",
-      "series": "",
-      "period": "2019–2022",
-      "year": 2021,
-      "medium": "Oil on canvas",
-      "dimensions": "50 × 50 cm",
-      "images": [
-        {
-          "path": "archive/2020-2023/faces-passing/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/faces-passing/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/faces-passing/03.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/faces-passing/04.jpg",
-          "view": "detail"
         }
       ]
     },
@@ -1568,192 +1374,6 @@
       ]
     },
     {
-      "title": "Three Men, Waiting",
-      "series": "",
-      "period": "2019–2022",
-      "year": 2021,
-      "medium": "Oil on canvas",
-      "dimensions": "50 × 50 cm",
-      "images": [
-        {
-          "path": "archive/2020-2023/three-men-waiting/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/three-men-waiting/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/three-men-waiting/03.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/three-men-waiting/04.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/three-men-waiting/05.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/three-men-waiting/06.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/three-men-waiting/07.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "Two Empty Chairs",
-      "series": "",
-      "period": "2019–2022",
-      "year": 2021,
-      "medium": "Acrylic on canvas",
-      "dimensions": "50 × 35 cm",
-      "images": [
-        {
-          "path": "archive/2020-2023/two-empty-chairs/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/two-empty-chairs/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/two-empty-chairs/03.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/two-empty-chairs/04.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "Figures in the Dark",
-      "series": "",
-      "period": "2019–2022",
-      "year": 2021,
-      "medium": "Acrylic on canvas",
-      "dimensions": "50 × 35 cm",
-      "images": [
-        {
-          "path": "archive/2020-2023/figures-in-the-dark/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/figures-in-the-dark/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/figures-in-the-dark/03.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/figures-in-the-dark/04.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "Three Figures",
-      "series": "",
-      "period": "2019–2022",
-      "year": 2021,
-      "medium": "Acrylic on canvas",
-      "dimensions": "50 × 35 cm",
-      "images": [
-        {
-          "path": "archive/2020-2023/three-figures/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/three-figures/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/three-figures/03.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/three-figures/04.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "Standing in Shadow",
-      "series": "",
-      "period": "2019–2022",
-      "year": 2022,
-      "medium": "Acrylic on canvas",
-      "dimensions": "50 × 50 cm",
-      "images": [
-        {
-          "path": "archive/2020-2023/standing-in-shadow/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/standing-in-shadow/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/standing-in-shadow/03.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "Standing in the Field",
-      "series": "",
-      "period": "2019–2022",
-      "year": 2021,
-      "medium": "Oil on canvas",
-      "dimensions": "50 × 50 cm",
-      "images": [
-        {
-          "path": "archive/2020-2023/standing-in-the-field/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/standing-in-the-field/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/standing-in-the-field/03.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/standing-in-the-field/04.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "Alone in the Vastness",
-      "series": "",
-      "period": "2019–2022",
-      "year": 2022,
-      "medium": "Oil on canvas",
-      "dimensions": "50 × 50 cm",
-      "images": [
-        {
-          "path": "archive/2020-2023/alone-in-the-vastness/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/alone-in-the-vastness/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/alone-in-the-vastness/03.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
       "title": "The Waiting Crowd",
       "series": "",
       "period": "2019–2022",
@@ -1831,146 +1451,6 @@
         },
         {
           "path": "archive/2020-2023/at-the-desk/05.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "Lunch Time",
-      "series": "",
-      "period": "2019–2022",
-      "year": 2019,
-      "medium": "Mixed media on canvas",
-      "dimensions": "165 × 200 cm",
-      "images": [
-        {
-          "path": "archive/2020-2023/lunch-time/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/lunch-time/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/lunch-time/03.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "Hello World",
-      "series": "",
-      "period": "2019–2022",
-      "year": 2019,
-      "medium": "Mixed media on canvas",
-      "dimensions": "165 × 200 cm",
-      "images": [
-        {
-          "path": "archive/2020-2023/hello-world/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/hello-world/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/hello-world/03.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "There Are Something",
-      "series": "",
-      "period": "2019–2022",
-      "year": 2019,
-      "medium": "Mixed media on canvas",
-      "dimensions": "200 × 165 cm",
-      "images": [
-        {
-          "path": "archive/2020-2023/there-are-something/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/there-are-something/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/there-are-something/03.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "The Gathering",
-      "series": "",
-      "period": "2019–2022",
-      "year": 2019,
-      "medium": "Oil on canvas",
-      "dimensions": "200 × 175 cm",
-      "images": [
-        {
-          "path": "archive/2020-2023/the-gathering/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/the-gathering/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/the-gathering/03.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "Father and Son",
-      "series": "",
-      "period": "2019–2022",
-      "year": 2021,
-      "medium": "Mixed media on canvas",
-      "dimensions": "200 × 165 cm",
-      "images": [
-        {
-          "path": "archive/2020-2023/father-and-son/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/father-and-son/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/father-and-son/03.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/father-and-son/04.jpg",
-          "view": "detail"
-        }
-      ]
-    },
-    {
-      "title": "Wild Flowers",
-      "series": "",
-      "period": "2019–2022",
-      "year": 2021,
-      "medium": "Mixed media on canvas",
-      "dimensions": "50 × 60 cm",
-      "images": [
-        {
-          "path": "archive/2020-2023/wild-flowers/01.jpg",
-          "view": "primary"
-        },
-        {
-          "path": "archive/2020-2023/wild-flowers/02.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/wild-flowers/03.jpg",
-          "view": "detail"
-        },
-        {
-          "path": "archive/2020-2023/wild-flowers/04.jpg",
           "view": "detail"
         }
       ]
@@ -2089,6 +1569,526 @@
         },
         {
           "path": "archive/2020-2023/the-smiling-pig/02.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Dreaming",
+      "series": "",
+      "period": "2019–2022",
+      "year": 2021,
+      "medium": "Oil on canvas",
+      "dimensions": "50 × 50 cm",
+      "images": [
+        {
+          "path": "archive/2020-2023/dreaming/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/dreaming/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/dreaming/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/dreaming/04.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "The Elder",
+      "series": "",
+      "period": "2019–2022",
+      "year": 2021,
+      "medium": "Oil on canvas",
+      "dimensions": "50 × 50 cm",
+      "images": [
+        {
+          "path": "archive/2020-2023/the-elder/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/the-elder/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/the-elder/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/the-elder/04.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Half in Shadow",
+      "series": "",
+      "period": "2019–2022",
+      "year": 2021,
+      "medium": "Oil on canvas",
+      "dimensions": "50 × 50 cm",
+      "images": [
+        {
+          "path": "archive/2020-2023/half-in-shadow/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/half-in-shadow/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/half-in-shadow/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/half-in-shadow/04.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "A Turning",
+      "series": "",
+      "period": "2019–2022",
+      "year": 2021,
+      "medium": "Oil on canvas",
+      "dimensions": "50 × 50 cm",
+      "images": [
+        {
+          "path": "archive/2020-2023/a-turning/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/a-turning/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/a-turning/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/a-turning/04.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "The Sleeping Child",
+      "series": "",
+      "period": "2019–2022",
+      "year": 2022,
+      "medium": "Oil on canvas",
+      "dimensions": "50 × 50 cm",
+      "images": [
+        {
+          "path": "archive/2020-2023/the-sleeping-child/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/the-sleeping-child/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/the-sleeping-child/03.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Crying Out",
+      "series": "",
+      "period": "2019–2022",
+      "year": 2022,
+      "medium": "Acrylic on canvas",
+      "dimensions": "50 × 50 cm",
+      "images": [
+        {
+          "path": "archive/2020-2023/crying-out/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/crying-out/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/crying-out/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/crying-out/04.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "A Flower Among Strangers",
+      "series": "",
+      "period": "2019–2022",
+      "year": 2021,
+      "medium": "Oil on canvas",
+      "dimensions": "50 × 50 cm",
+      "images": [
+        {
+          "path": "archive/2020-2023/a-flower-among-strangers/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/a-flower-among-strangers/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/a-flower-among-strangers/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/a-flower-among-strangers/04.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Faces, Passing",
+      "series": "",
+      "period": "2019–2022",
+      "year": 2021,
+      "medium": "Oil on canvas",
+      "dimensions": "50 × 50 cm",
+      "images": [
+        {
+          "path": "archive/2020-2023/faces-passing/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/faces-passing/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/faces-passing/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/faces-passing/04.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Three Men, Waiting",
+      "series": "",
+      "period": "2019–2022",
+      "year": 2021,
+      "medium": "Oil on canvas",
+      "dimensions": "50 × 50 cm",
+      "images": [
+        {
+          "path": "archive/2020-2023/three-men-waiting/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/three-men-waiting/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/three-men-waiting/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/three-men-waiting/04.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/three-men-waiting/05.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/three-men-waiting/06.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/three-men-waiting/07.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Standing in Shadow",
+      "series": "",
+      "period": "2019–2022",
+      "year": 2022,
+      "medium": "Acrylic on canvas",
+      "dimensions": "50 × 50 cm",
+      "images": [
+        {
+          "path": "archive/2020-2023/standing-in-shadow/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/standing-in-shadow/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/standing-in-shadow/03.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Standing in the Field",
+      "series": "",
+      "period": "2019–2022",
+      "year": 2021,
+      "medium": "Oil on canvas",
+      "dimensions": "50 × 50 cm",
+      "images": [
+        {
+          "path": "archive/2020-2023/standing-in-the-field/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/standing-in-the-field/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/standing-in-the-field/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/standing-in-the-field/04.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Alone in the Vastness",
+      "series": "",
+      "period": "2019–2022",
+      "year": 2022,
+      "medium": "Oil on canvas",
+      "dimensions": "50 × 50 cm",
+      "images": [
+        {
+          "path": "archive/2020-2023/alone-in-the-vastness/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/alone-in-the-vastness/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/alone-in-the-vastness/03.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Two Empty Chairs",
+      "series": "",
+      "period": "2019–2022",
+      "year": 2021,
+      "medium": "Acrylic on canvas",
+      "dimensions": "50 × 35 cm",
+      "images": [
+        {
+          "path": "archive/2020-2023/two-empty-chairs/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/two-empty-chairs/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/two-empty-chairs/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/two-empty-chairs/04.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Figures in the Dark",
+      "series": "",
+      "period": "2019–2022",
+      "year": 2021,
+      "medium": "Acrylic on canvas",
+      "dimensions": "50 × 35 cm",
+      "images": [
+        {
+          "path": "archive/2020-2023/figures-in-the-dark/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/figures-in-the-dark/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/figures-in-the-dark/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/figures-in-the-dark/04.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Three Figures",
+      "series": "",
+      "period": "2019–2022",
+      "year": 2021,
+      "medium": "Acrylic on canvas",
+      "dimensions": "50 × 35 cm",
+      "images": [
+        {
+          "path": "archive/2020-2023/three-figures/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/three-figures/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/three-figures/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/three-figures/04.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "By Candlelight",
+      "series": "",
+      "period": "2019–2022",
+      "year": 2021,
+      "medium": "Oil on canvas",
+      "dimensions": "50 × 35 cm",
+      "images": [
+        {
+          "path": "archive/2020-2023/by-candlelight/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/by-candlelight/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/by-candlelight/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/by-candlelight/04.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Folded Hands",
+      "series": "",
+      "period": "2019–2022",
+      "year": 2021,
+      "medium": "Oil on canvas",
+      "dimensions": "40 × 30 cm",
+      "images": [
+        {
+          "path": "archive/2020-2023/folded-hands/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/folded-hands/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/folded-hands/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/folded-hands/04.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Blue Hands",
+      "series": "",
+      "period": "2019–2022",
+      "year": 2021,
+      "medium": "Oil on canvas",
+      "dimensions": "40 × 30 cm",
+      "images": [
+        {
+          "path": "archive/2020-2023/blue-hands/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/blue-hands/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/blue-hands/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/blue-hands/04.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "The Hooded Girl",
+      "series": "",
+      "period": "2019–2022",
+      "year": 2021,
+      "medium": "Oil on canvas",
+      "dimensions": "30 × 30 cm",
+      "images": [
+        {
+          "path": "archive/2020-2023/the-hooded-girl/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/the-hooded-girl/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/the-hooded-girl/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/the-hooded-girl/04.jpg",
+          "view": "detail"
+        }
+      ]
+    },
+    {
+      "title": "Resting",
+      "series": "",
+      "period": "2019–2022",
+      "year": 2021,
+      "medium": "Oil on canvas",
+      "dimensions": "30 × 30 cm",
+      "images": [
+        {
+          "path": "archive/2020-2023/resting/01.jpg",
+          "view": "primary"
+        },
+        {
+          "path": "archive/2020-2023/resting/02.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/resting/03.jpg",
+          "view": "detail"
+        },
+        {
+          "path": "archive/2020-2023/resting/04.jpg",
           "view": "detail"
         }
       ]
