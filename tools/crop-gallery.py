@@ -94,7 +94,7 @@ CROPS = {
     'archive/2020-2023/the-hooded-girl/01.jpg': (450, 0, 1950, 1500),
     'archive/2020-2023/folded-hands/01.jpg': (80, 195, 1405, 1830),
     'archive/2020-2023/by-candlelight/01.jpg': (55, 190, 1960, 1235),
-    'archive/2020-2023/three-figures/01.jpg': (0, 0, 2000, 1440),
+    'archive/2020-2023/three-figures/01.jpg': (42, 208, 1978, 1332),
     'archive/2020-2023/two-empty-chairs/01.jpg': (35, 250, 1975, 1385),
     'archive/2020-2023/figures-in-the-dark/01.jpg': (85, 135, 1915, 1260),
     'archive/2020-2023/the-rabbit-and-the-bird/01.jpg': (45, 85, 1955, 1400),
