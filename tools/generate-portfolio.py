@@ -122,6 +122,30 @@ def main():
             "at the University for the Creative Arts and Alte Schule "
             "Hohenstein.",
         ]),
+        text_page("Artist Statement", [
+            "Painting as a space between the visible and the inner world.",
+            "For many years I painted faces. A head held still against an "
+            "empty ground seemed enough: everything I wanted to say about "
+            "a person could gather there. The figure is still where my "
+            "work begins, but it no longer stays alone. Recent paintings "
+            "open into wider, more narrative spaces \u2014 figures meeting, "
+            "waiting, turning away \u2014 where what passes between people "
+            "matters as much as the people themselves.",
+            "I work by subtraction. A painting begins in acrylic and is "
+            "finished with oil glazes; between the two, I cover, scrape "
+            "back and repaint. Passages that feel restless or contrived "
+            "are painted out, sometimes whole areas of colour. What "
+            "remains is built from low-saturation tonal blocks and oblique "
+            "light, on a surface that stays quiet from a distance and "
+            "shows its texture only up close.",
+            "Behind this way of working is a long attention to Buddhist "
+            "thought \u2014 impermanence, emptiness, loving-kindness, and "
+            "the practice of looking inward. I do not illustrate these "
+            "ideas, and a painting should not preach. If the work does "
+            "anything, I hope it offers a place where the mind can settle "
+            "for a moment, and leaves the viewer slightly more at ease "
+            "than it found them.",
+        ]),
         cv_page([
             ("Education", [
                 ("2014–2015", "MA in Creative Arts, University for the Creative Arts (UCA), Canterbury, United Kingdom"),
