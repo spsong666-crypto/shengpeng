@@ -24,14 +24,16 @@ html[lang="zh-CN"] .editorial-thesis{font-family:Georgia,"Songti SC","STSong","S
  .top{height:72px}
  .top-inner{height:72px}
  .toggle{display:block;border:0;background:transparent;padding:10px}
- .top nav{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:10px 24px 25px;background:var(--bg);border-bottom:1px solid var(--line)}
+ .top nav{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:10px 32px 25px;background:var(--bg);border-bottom:1px solid var(--line)}
  .top nav.open{display:flex}
  .top nav a{padding:14px 0;border-bottom:1px solid var(--line)}
  .lang-switch{gap:22px;border-bottom:1px solid var(--line)}
  .lang-switch a+a::before{left:-13px}
- .lang-switch a{border-bottom:0}
+ .top nav .lang-switch a{border-bottom:0}
 }
 
 /* Footer aligns with the 1080px header/content container on every page. */
 footer{box-sizing:border-box;width:100%;max-width:1080px;margin:0 auto;padding:34px 32px 48px}
 @media(max-width:599px){.top-inner{padding:0 24px}footer{padding-left:24px;padding-right:24px}}
+
+@media(max-width:599px){.top nav{padding-left:24px;padding-right:24px}}

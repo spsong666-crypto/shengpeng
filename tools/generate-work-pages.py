@@ -226,7 +226,7 @@ def work_page(work, prev_work, next_work) -> str:
 <link rel="icon" href="../favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/site.css?v={CSS_V}">
-<link rel="stylesheet" href="../assets/header-spacing.css?v=10">
+<link rel="stylesheet" href="../assets/header-spacing.css?v=11">
 <script type="application/ld+json">{json_ld}</script>
 </head>
 <body class="work-page">
@@ -546,7 +546,7 @@ def refresh_gallery_and_series() -> None:
                   selected_cards(), "gallery selected")
     text = inject(text, r'(<div class="series-grid">).*?(</div><p class="archive-pointer">)',
                   series_index_cards(), "gallery series index")
-    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=18", text)
+    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=19", text)
     text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=31", text)
     gallery_file.write_text(text, encoding="utf-8")
 
@@ -574,7 +574,7 @@ def refresh_gallery_and_series() -> None:
     # buttons themselves carry years + counts (removed 2026-12-15).
     text = re.sub(r'<div class="section-title"><p>[^<]*</p></div>', "",
                   text, count=1)
-    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=18", text)
+    text = re.sub(r"assets/gallery-page\.css\?v=\d+", "assets/gallery-page.css?v=19", text)
     text = re.sub(r"assets/gallery\.js\?v=\d+", "assets/gallery.js?v=31", text)
     archive_file.write_text(text, encoding="utf-8")
 

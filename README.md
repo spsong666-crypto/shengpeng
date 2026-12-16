@@ -15,5 +15,5 @@ All artworks, images, text, and website source code in this repository are the e
   `python3 tools/generate-work-pages.py`
 - The downloadable portfolio (`assets/shengpeng-song-portfolio.pdf`) is
   generated with: `python3 tools/generate-portfolio.py` (requires Pillow).
-- German draft pages live in `de/` (home, about, contact) and need the
+- German and Chinese light versions (home/About/Contact) are published; work pages are shared in English.
   artist's review before publishing.

@@ -47,7 +47,7 @@
 
 /* Editions / Interiors: same container, text kept to a reading measure. */
 .simple-main{padding-top:64px}
-.simple-main>*{max-width:680px}
+.simple-main>*{max-width:760px}
 
 @media(max-width:800px){
   .contact-main,.simple-main{padding:40px 32px 72px}
