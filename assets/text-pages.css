@@ -7,14 +7,36 @@
   padding:64px 32px 96px;
 }
 
-/* Contact: wide column left, aside right (640px + 76px + 300px). */
+/* Contact: label column left (300px), content right (640px),
+   same rhythm as About. Info left, enquiry rows right. */
 .contact-main .page-title{padding:0;max-width:640px}
-.contact-main .page-title h1{margin-bottom:20px}
+.contact-main .page-title h1{font-size:clamp(34px,4.5vw,48px);margin-bottom:18px}
+.contact-main .page-title>p:last-child{font-size:15px;line-height:1.7}
 .contact-main .contact{
-  padding:56px 0 0;display:grid;
-  grid-template-columns:minmax(0,640px) 300px;column-gap:76px;align-items:start;
+  padding:72px 0 0;display:grid;
+  grid-template-columns:300px minmax(0,640px);column-gap:76px;align-items:start;
 }
-.contact-main .enquiry-heading{margin-top:36px}
+.contact-main .contact-info .email{
+  font-size:clamp(19px,2.2vw,23px);letter-spacing:-.01em;
+  border-bottom:1px solid var(--line);padding-bottom:6px;
+  user-select:all;overflow-wrap:anywhere;
+}
+.contact-main .contact-base-label{margin-top:44px}
+.contact-main .contact-base{font-size:15px;margin:0}
+.contact-main .enquiry-list{list-style:none;margin:0;padding:0}
+.contact-main .enquiry-list li{border-top:1px solid var(--line)}
+.contact-main .enquiry-list li:last-child{border-bottom:1px solid var(--line)}
+.contact-main .enquiry-row{
+  display:flex;justify-content:space-between;align-items:center;gap:24px;
+  padding:22px 0;border:0;
+}
+.contact-main .enquiry-text{display:grid;gap:5px}
+.contact-main .enquiry-title{font-size:17px;letter-spacing:-.01em}
+.contact-main .enquiry-desc{font-size:13.5px;color:var(--muted);line-height:1.55}
+.contact-main .enquiry-arrow{font-size:15px;color:var(--muted);flex:0 0 auto;transition:transform .18s ease,color .18s ease}
+.contact-main .enquiry-row:hover .enquiry-arrow,
+.contact-main .enquiry-row:focus-visible .enquiry-arrow{color:var(--ink);transform:translate(2px,-2px)}
+.contact-main .enquiry-row:hover .enquiry-title{color:#111}
 
 /* Editions / Interiors: same container, text kept to a reading measure. */
 .simple-main{padding-top:64px}
@@ -22,6 +44,6 @@
 
 @media(max-width:800px){
   .contact-main,.simple-main{padding:40px 32px 72px}
-  .contact-main .contact{grid-template-columns:minmax(0,1fr);row-gap:42px;padding-top:44px}
+  .contact-main .contact{grid-template-columns:minmax(0,1fr);row-gap:52px;padding-top:52px}
 }
 @media(max-width:599px){.contact-main,.simple-main{padding-left:24px;padding-right:24px}}
