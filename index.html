@@ -115,14 +115,14 @@
   </main>
   <footer><span>© 2026 Shengpeng Song. All rights reserved. All artworks and content on this site may not be copied, reproduced, or used for AI training without permission.</span><nav class="footer-nav" aria-label="Footer"><a href="gallery.html">Works</a> · <a href="archive.html">Archive</a> · <a href="about.html">About</a> · <a href="contact.html">Contact</a> · <a href="editions.html">Editions</a> · <a href="interiors.html">Interiors</a> · <a href="de/index.html" hreflang="de" lang="de">Deutsch</a> · <a href="zh/index.html" hreflang="zh-CN" lang="zh-CN">中文</a></nav></footer>
   <script src="assets/opt-manifest.js?v=1" defer></script>
-  <script src="assets/gallery.js?v=31" defer></script>
+  <script src="assets/gallery.js?v=32" defer></script>
   <script src="assets/site.js?v=1" defer></script>
   <script>
     document.querySelectorAll(".work-card .artwork-link").forEach(link => {
       link.addEventListener("click", event => {
         event.preventDefault();
         const images = JSON.parse(link.dataset.images);
-        window.openArtworkDetail(images, file => "selected-works/" + encodeURIComponent(file), link.dataset.title, {year:"2026", medium:"Acrylic on canvas", size:link.dataset.size});
+        window.openArtworkDetail(images, (file, i) => (i === 0 ? "assets/crop/selected-works/" : "selected-works/") + encodeURIComponent(file), link.dataset.title, {year:"2026", medium:"Acrylic on canvas", size:link.dataset.size});
       });
     });
   </script>
