@@ -49,8 +49,16 @@ _manifest_file = ROOT / "assets/opt-manifest.json"
 if _manifest_file.exists():
     OPT_MANIFEST = json.loads(_manifest_file.read_text(encoding="utf-8"))
 
-# Wall-free card crops (tools/crop-gallery.py); cards only, detail views
-# keep the originals.
+# Wall-free crops (tools/crop-gallery.py): cards and the Front view on
+# work pages use the painting-only crop (artist, 2026-12-18: no floor,
+# wall, wood, cloth or paper edges on the front image, same as the card).
+# Side/detail/alternate views keep the originals for scale and texture.
+# Installations and Self-Portraits keep their context front image.
+FRONT_CROP_EXCEPTIONS = {
+    "Landscape – Blue 1", "Landscape – Blue 2",
+    "Landscape – Chinese 1", "Landscape – Chinese 2",
+    "Landscape – Abandon 5", "Self-Portraits",
+}
 CROP_MANIFEST = {}
 _crop_manifest_file = ROOT / "assets/crop-manifest.json"
 if _crop_manifest_file.exists():
@@ -83,7 +91,24 @@ def card_img_attrs(rel: str, prefix: str, sizes: str) -> str:
     src = candidates[-1].rsplit(" ", 1)[0]
     dims = (f' width="{info["width"]}" height="{info["height"]}"'
             if info.get("height") else "")
-    return f'src="{src}" srcset="{", ".join(candidates)}" sizes="{sizes}"{dims}' 
+    return f'src="{src}" srcset="{", ".join(candidates)}" sizes="{sizes}"{dims}'
+
+
+def front_crop_info(title: str, rel: str):
+    """Crop info when the Front view should use the painting-only crop:
+    a crop exists and actually removes surroundings (not full-frame)."""
+    if title in FRONT_CROP_EXCEPTIONS:
+        return None
+    info = CROP_MANIFEST.get(rel)
+    if not info or not info.get("box"):
+        return None
+    size = image_size(rel)
+    if not size:
+        return None
+    left, top, right, bottom = info["box"]
+    if left <= 2 and top <= 2 and right >= size[0] - 2 and bottom >= size[1] - 2:
+        return None
+    return info
 
 
 _SIZE_CACHE = {}
@@ -175,8 +200,12 @@ def work_page(work, prev_work, next_work) -> str:
                (f", {medium}" if medium else "") +
                f" — {label}")
         loading = 'fetchpriority="high"' if i == 0 else 'loading="lazy"'
+        attrs = (card_img_attrs(img["path"], "../", WORK_SIZES)
+                 if img["view"] == "primary"
+                 and front_crop_info(title, img["path"])
+                 else img_attrs(img["path"], "../", WORK_SIZES))
         figures.append(
-            f'<figure class="work-figure"><img {img_attrs(img["path"], "../", WORK_SIZES)} '
+            f'<figure class="work-figure"><img {attrs} '
             f'alt="{esc(alt)}" {loading} decoding="async">'
             f'<figcaption>{esc(label.capitalize())}</figcaption></figure>')
     subject = "Enquiry: " + ", ".join([title] + meta_parts)
@@ -188,8 +217,11 @@ def work_page(work, prev_work, next_work) -> str:
                  if prev_work else "<span></span>")
     next_link = (f'<a href="{slugify(next_work["title"])}.html">{esc(next_work["title"])} →</a>'
                  if next_work else "<span></span>")
+    og_crop = front_crop_info(title, primary["path"])
     og_info = OPT_MANIFEST.get(primary["path"]) or {}
-    if og_info.get("variants"):
+    if og_crop:
+        og_image = f"{BASE}/assets/crop/{url_path(primary['path'])}"
+    elif og_info.get("variants"):
         stem = primary["path"].rsplit(".", 1)[0]
         og_image = f"{BASE}/assets/opt/{url_path(stem)}-{og_info['variants'][-1]}.jpg"
     else:
