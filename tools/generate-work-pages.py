@@ -137,7 +137,7 @@ def header(prefix: str) -> str:
 
 
 def footer(prefix: str) -> str:
-    return f"""<footer><span>© 2026 Shengpeng Song. All rights reserved. All artworks and content on this site may not be copied, reproduced, or used for AI training without permission.</span><nav class="footer-nav" aria-label="Footer"><a href="{prefix}gallery.html">Works</a> · <a href="{prefix}archive.html">Archive</a> · <a href="{prefix}about.html">About</a> · <a href="{prefix}contact.html">Contact</a> · <a href="{prefix}editions.html">Editions</a> · <a href="{prefix}interiors.html">Interiors</a> · <a href="{prefix}de/index.html" hreflang="de" lang="de">Deutsch</a> · <a href="{prefix}zh/index.html" hreflang="zh-CN" lang="zh-CN">中文</a></nav></footer>"""
+    return f"""<footer><span>© 2026 Shengpeng Song. All rights reserved. All artworks and content on this site may not be copied, reproduced, or used for AI training without permission.</span><nav class="footer-nav" aria-label="Footer"><a href="{prefix}gallery.html">Works</a> · <a href="{prefix}archive.html">Archive</a> · <a href="{prefix}about.html">About</a> · <a href="{prefix}contact.html">Contact</a> · <a href="{prefix}editions.html">Editions</a> · <a href="{prefix}interiors.html">Interiors</a> · <a href="{prefix}de/index.html" hreflang="de" lang="de">Deutsch</a> · <a href="{prefix}zh/index.html" hreflang="zh-CN" lang="zh-CN">中文</a> · <a href="{prefix}impressum.html">Impressum</a></nav></footer>"""
 
 
 def work_page(work, prev_work, next_work) -> str:
