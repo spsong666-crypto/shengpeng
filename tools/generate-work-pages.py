@@ -137,7 +137,7 @@ def header(prefix: str) -> str:
 
 
 def footer(prefix: str) -> str:
-    return f"""<footer><span>© 2026 Shengpeng Song. All rights reserved. All artworks and content on this site may not be copied, reproduced, or used for AI training without permission.</span><nav class="footer-nav" aria-label="Footer"><a href="{prefix}gallery.html">Works</a> · <a href="{prefix}archive.html">Archive</a> · <a href="{prefix}about.html">About</a> · <a href="{prefix}contact.html">Contact</a> · <a href="{prefix}editions.html">Editions</a> · <a href="{prefix}interiors.html">Interiors</a> · <a href="{prefix}de/index.html" hreflang="de" lang="de">Deutsch</a> · <a href="{prefix}zh/index.html" hreflang="zh-CN" lang="zh-CN">中文</a> · <a href="{prefix}impressum.html">Impressum</a></nav></footer>"""
+    return f"""<footer><span>© 2026 Shengpeng Song. All rights reserved. All artworks and content on this site may not be copied, reproduced, or used for AI training without permission.</span><nav class="footer-nav" aria-label="Footer"><a href="{prefix}gallery.html">Works</a> · <a href="{prefix}archive.html">Archive</a> · <a href="{prefix}about.html">About</a> · <a href="{prefix}contact.html">Contact</a> · <a href="{prefix}editions.html">Editions</a> · <a href="{prefix}interiors.html">Interiors</a> · <a href="{prefix}de/index.html" hreflang="de" lang="de">Deutsch</a> · <a href="{prefix}zh/index.html" hreflang="zh-CN" lang="zh-CN">中文</a> · <a href="{prefix}impressum.html">Impressum</a> · <a href="{prefix}privacy.html">Privacy</a></nav></footer>"""
 
 
 def work_page(work, prev_work, next_work) -> str:
@@ -670,9 +670,10 @@ def main() -> int:
             '<a href="../archive.html#archive-2014-2015">2014–2015 archive</a>.</p>\n'
             '</body>\n</html>\n', encoding="utf-8")
     # Sitemap: main pages, series pages, German drafts, enquiry pages, works.
-    # Draft legal pages (impressum/datenschutz) are noindex and excluded.
+    # Legal pages (impressum/datenschutz/privacy) are included below.
     urls = ["/", "/gallery.html", "/archive.html", "/about.html", "/contact.html",
-            "/editions.html", "/interiors.html",
+            "/editions.html", "/interiors.html", "/impressum.html",
+            "/datenschutz.html", "/privacy.html", "/zh/privacy.html",
             "/de/index.html", "/de/about.html", "/de/contact.html",
             "/zh/index.html", "/zh/about.html", "/zh/contact.html"]
     urls += [f"/gallery/series/{slugify(s)}/" for s in by_series
