@@ -203,3 +203,20 @@ body.home .top{background:rgba(255,255,255,.96)}
  .home .hero-home{grid-template-columns:1fr;justify-content:stretch}
  .home .hero-figure{width:100%;max-width:100%}
 }
+
+/* 2026-12-22 Selected stagger retune: hanging rhythm by shape —
+   squares breathe, portraits drop deeper, landscape rests wide,
+   small Looking Within closes low. Not uniform, not random. */
+.home .selected-grid{row-gap:120px}
+.home .selected-grid .work-card:nth-child(1){width:86%;margin-top:0;justify-self:start}
+.home .selected-grid .work-card:nth-child(2){width:78%;margin-top:120px;justify-self:end}
+.home .selected-grid .work-card:nth-child(3){width:72%;margin-top:48px;justify-self:end}
+.home .selected-grid .work-card:nth-child(4){width:84%;margin-top:170px;justify-self:start}
+.home .selected-grid .work-card:nth-child(5){width:76%;margin-top:24px;justify-self:start}
+.home .selected-grid .work-card:nth-child(6){width:84%;margin-top:140px;justify-self:end}
+.home .selected-grid .work-card:nth-child(7){width:88%;margin-top:64px;justify-self:end}
+.home .selected-grid .work-card:nth-child(8){width:64%;margin-top:180px;justify-self:start}
+@media(max-width:899px){
+ .home .selected-grid{row-gap:72px}
+ .home .selected-grid .work-card{width:100%!important;margin-top:0!important;justify-self:stretch}
+}
