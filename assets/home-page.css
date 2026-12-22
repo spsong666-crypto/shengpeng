@@ -153,13 +153,15 @@ body.home .top{background:rgba(255,255,255,.96)}
  /* inset:0 so hero-email bottom anchors to full hero, not the text block */
  .home .hero-copy{position:absolute;inset:0;padding:92px 24px 0;pointer-events:none}
  .home .hero-email{pointer-events:auto}
- .home .hero-copy h1{font-size:32px;line-height:1.3;margin:0 0 30px}
- .home .hero-copy h1 .hl-long{display:block}
- .home .hero-copy h1 .hl-short{display:block;margin-left:72px}
- .home .hero-quote{font-size:16.5px;line-height:1.65;margin:22px 0 0}
- .home .hero-quote .q-in1{display:inline-block;margin-left:28px}
- .home .hero-quote .q-in2{display:inline-block;margin-left:56px}
- .home .hero-figure figcaption{bottom:108px}
- .home .hero-email{position:absolute;left:24px;bottom:76px;color:#fff;
+ /* rhythm locked across widths: type+indents scale with vw, lines never re-wrap */
+ .home .hero-copy h1{font-size:clamp(26px,8.4vw,32px);line-height:1.3;margin:0 0 30px}
+ .home .hero-copy h1 .hl-long{display:block;white-space:nowrap}
+ .home .hero-copy h1 .hl-short{display:block;margin-left:min(72px,18vw);white-space:nowrap}
+ .home .hero-quote{font-size:clamp(14.5px,4.3vw,16.5px);line-height:1.65;margin:22px 0 0;white-space:nowrap}
+ .home .hero-quote .q-in1{display:inline-block;margin-left:min(28px,7vw)}
+ .home .hero-quote .q-in2{display:inline-block;margin-left:min(56px,14vw)}
+ /* caption+email raised clear of bottom Menu capsule */
+ .home .hero-figure figcaption{bottom:calc(132px + env(safe-area-inset-bottom))}
+ .home .hero-email{position:absolute;left:24px;bottom:calc(100px + env(safe-area-inset-bottom));color:#fff;
   text-shadow:0 1px 10px rgba(0,0,0,.45)}
 }
