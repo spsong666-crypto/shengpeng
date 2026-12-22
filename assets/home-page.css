@@ -167,8 +167,8 @@ body.home .top{background:rgba(255,255,255,.96)}
  .home .hero-copy h1 .hl-long{display:block;white-space:nowrap}
  .home .hero-copy h1 .hl-short{display:block;margin-left:min(72px,18vw);white-space:nowrap}
  .home .hero-quote{font-size:clamp(14.5px,4.3vw,16.5px);line-height:1.5;margin:0;white-space:nowrap}
- .home .hero-quote .q-in1{display:inline-block;margin-left:min(28px,7vw)}
- .home .hero-quote .q-in2{display:inline-block;margin-left:min(56px,14vw)}
+ .home .hero-quote .q-in1{display:inline-block;margin-left:min(48px,12vw)}
+ .home .hero-quote .q-in2{display:inline-block;margin-left:min(96px,24vw)}
  /* caption+email raised clear of bottom Menu capsule */
  .home .hero-figure figcaption{bottom:calc(114px + env(safe-area-inset-bottom))}
  .home .hero-email{position:absolute;left:24px;bottom:calc(82px + env(safe-area-inset-bottom));color:#fff;
