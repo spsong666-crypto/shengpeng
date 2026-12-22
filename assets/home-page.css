@@ -149,3 +149,14 @@ body.home .top-inner{max-width:none;padding-left:var(--pad);padding-right:var(--
 /* Positioning line once only: under hero title, not in nav. */
 .home .hero-copy h1{margin-bottom:14px}
 .home .hero-positioning{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6E6E6A;margin:0 0 28px}
+
+/* 2026-12-22 hero closeness: text column capped, painting pulled toward
+   text (was right-pinned: ~198px column-to-painting at 1440x900, quote
+   edge ~475px from painting). Left rail unchanged. */
+.home .hero-home{grid-template-columns:minmax(0,480px) 1fr;column-gap:clamp(40px,4vw,64px)}
+.home .hero-quote{max-width:36ch}
+.home .hero-figure{justify-self:start;width:min(100%,calc((100svh - 170px)*50/70),580px);max-width:580px}
+@media(max-width:899px){
+ .home .hero-home{grid-template-columns:1fr}
+ .home .hero-figure{width:100%;max-width:100%}
+}
