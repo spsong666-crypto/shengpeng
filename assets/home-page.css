@@ -168,6 +168,10 @@ body.home .top{background:rgba(255,255,255,.96)}
  html[lang="de"] .home .hero-copy h1 .hl-short{display:block;margin-left:72px}
  html[lang="de"] .home .hero-quote .q-desk{display:block}
  html[lang="de"] .home .hero-quote .q-in1::before{content:none}
+ /* DE quote rhythm: three short staggered lines, then one long line. */
+ html[lang="de"] .home .hero-quote .q-in1{margin-left:48px}
+ html[lang="de"] .home .hero-quote .q-in2.q-desk,
+ html[lang="de"] .home .hero-quote .q-in3.q-desk{display:inline}
 }
 @media(max-width:800px){
  .home .hero-home::before{background:linear-gradient(to bottom,rgba(20,20,18,.30),rgba(20,20,18,.10) 38%,transparent 62%),linear-gradient(to top,rgba(20,20,18,.18),transparent 22%)}
