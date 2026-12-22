@@ -98,3 +98,10 @@ body.home .top{background:rgba(255,255,255,.96)}
   .home .home-end-links{margin-top:72px}
   .home footer{margin-top:72px}
 }
+
+/* Selected size hierarchy 2026-12-22: Shared Void III larger, Looking Within I small (40x30). */
+@media(min-width:900px){
+ .home .selected-grid .work-card:nth-child(7){width:calc(100% + 32px)}
+ .home .selected-grid .work-card--small{width:64%;justify-self:end}
+}
+@media(max-width:899px){.home .selected-grid .work-card--small{width:72%}}
