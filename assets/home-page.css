@@ -160,7 +160,7 @@ body.home .top{background:rgba(255,255,255,.96)}
 @media(min-width:801px){
  .home .hero-quote br{display:none}
  html[lang="en"] .home .hero-quote .q-in1::before,html[lang="de"] .home .hero-quote .q-in1::before{content:" "}
- /* EN desktop quote lines 2026-12-22: settle, / breathe, and stay / a while, held... / and leave... Mobile lines unchanged. */
+ /* EN desktop quote 2026-12-22: two lines, short then long, break after stay. Mobile lines unchanged. */
  html[lang="en"] .home .hero-quote .q-desk{display:block}
  /* DE desktop rhythm 2026-12-22: h1 three lines (3rd indented, as mobile),
     quote forced to the mobile five lines. Mobile unchanged. */
