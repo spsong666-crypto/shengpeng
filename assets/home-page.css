@@ -47,7 +47,12 @@ body.home .top{background:rgba(255,255,255,.96)}
 .home .work-caption .caption-row{display:block}
 @media(min-width:900px){
   .home .selected-grid .work-card{width:100%}
-  .home .selected-grid .work-card:nth-child(even){margin-top:160px}
+  /* Stronger stagger 2026-12-22: right column drops more,
+     Field of Rest IV (2) lowest, Embrace I (3) pulled up, Embrace II (4) higher */
+  .home .selected-grid .work-card:nth-child(even){margin-top:220px}
+  .home .selected-grid .work-card:nth-child(2){margin-top:290px}
+  .home .selected-grid .work-card:nth-child(3){margin-top:-56px}
+  .home .selected-grid .work-card:nth-child(4){margin-top:150px}
 }
 
 /* Stillness I: room, gallery, details, series wall */
