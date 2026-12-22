@@ -173,7 +173,7 @@ body.home .top{background:rgba(255,255,255,.96)}
  .home .hero-quote .q-in2{display:inline-block;margin-left:min(96px,24vw)}
  /* caption+email raised clear of bottom Menu capsule */
  .home .hero-figure figcaption{bottom:calc(92px + env(safe-area-inset-bottom))}
- .home .hero-email{position:absolute;left:24px;bottom:calc(60px + env(safe-area-inset-bottom));color:#fff;
+ .home .hero-email{position:absolute;left:24px;bottom:calc(52px + env(safe-area-inset-bottom));color:#fff;
   text-shadow:0 1px 10px rgba(0,0,0,.45)}
 }
 
