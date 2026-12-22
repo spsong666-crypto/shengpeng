@@ -95,3 +95,20 @@ body.about .top{background:rgba(255,255,255,.96)}
  .about-intro{grid-template-columns:minmax(0,1fr);margin-bottom:72px}
  .about-section h1{font-size:28px}
 }
+
+/* 2026-12-22 preview About content: sec-head, The artist eyebrow,
+   Eastern headline, pull quote, two-column CV. */
+.about-head{display:flex;justify-content:space-between;align-items:baseline;gap:24px}
+.about-head .about-kicker{margin:0}
+.about-head-sub{margin:0;color:#6E6E6A;font-size:12.5px;letter-spacing:.04em}
+.about-txt h1{font-size:clamp(26px,3vw,40px);font-weight:300;line-height:1.25;margin:16px 0 30px;max-width:16em;color:#222}
+.about-txt p:not(.about-kicker){font-size:15.5px;line-height:1.85;color:#3d3d3d;font-weight:300;max-width:56ch}
+.about-txt .about-quote{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:clamp(20px,2.2vw,27px);line-height:1.5;color:#222;margin:40px 0;max-width:34ch}
+.about-cv{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,110px);border-top:1px solid var(--line);padding-top:64px}
+.about-cv .cv-group-title{margin:0 0 6px;color:#6E6E6A;font-size:12px;font-weight:500;letter-spacing:.2em;text-transform:uppercase}
+.about-cv .cv-group-spaced{margin-top:44px}
+.about-cv .cv-list{list-style:none;margin:0;padding:0}
+.about-cv .cv-list li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:18px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14px;line-height:1.6;font-weight:300}
+.about-cv .cv-year{color:#6E6E6A;font-size:13px;line-height:1.7;white-space:nowrap}
+.about-cv .cv-pdf{margin-top:36px}
+@media(max-width:800px){.about-cv{grid-template-columns:minmax(0,1fr);row-gap:48px;padding-top:48px}}

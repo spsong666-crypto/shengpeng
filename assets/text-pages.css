@@ -69,3 +69,16 @@ body.contact-page .top{background:rgba(255,255,255,.96)}
  .contact-main,.simple-main{padding-top:48px;padding-bottom:88px}
  .contact-main .contact{padding-top:56px}
 }
+
+/* 2026-12-22 preview Contact form: eyebrow, headline, lead, big mail,
+   three-column Enquiries / Studio / Follow. */
+.contact-preview h1{font-size:clamp(28px,3.6vw,48px);font-weight:300;line-height:1.25;letter-spacing:-.02em;margin:18px 0 14px;max-width:18em}
+.contact-preview .contact-lead{font-size:15px;line-height:1.8;color:var(--muted);font-weight:300;max-width:54ch;margin:0}
+.contact-preview .bigmail{display:inline-block;margin-top:clamp(40px,6vw,72px);font-size:clamp(21px,4.4vw,54px);font-weight:300;letter-spacing:.005em;border-bottom:1px solid var(--ink);padding-bottom:6px;word-break:break-all;line-height:1.25}
+.contact-preview .bigmail:hover{color:#555;border-bottom-color:#555}
+.contact-preview .cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,5vw,80px);margin-top:clamp(56px,8vw,96px)}
+.contact-preview .cgrid h2{font-size:12px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:0 0 16px}
+.contact-preview .cgrid p{font-size:14.5px;line-height:1.75;font-weight:300;margin:0}
+.contact-preview .cgrid a{border-bottom:1px solid var(--line);padding-bottom:2px}
+.contact-preview .cgrid a:hover{border-bottom-color:var(--ink)}
+@media(max-width:800px){.contact-preview .cgrid{grid-template-columns:minmax(0,1fr);row-gap:40px}}
