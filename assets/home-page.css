@@ -102,7 +102,6 @@ body.home .top{background:rgba(255,255,255,.96)}
 
 /* 2026-12-22 stagger redo: per-work rhythm like preview, no uniform offset.
    Positioning line sits in top bar beside the name. */
-.home .brand-positioning{margin-left:20px;margin-right:auto;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#6E6E6A;white-space:nowrap}
 .home .selected-grid .work-card:nth-child(even){margin-top:0}
 .home .selected-grid .work-card figcaption.work-caption{width:100%;margin-left:0}
 .home .selected-grid .work-card:nth-child(1){width:92%;margin-top:0}
@@ -116,7 +115,6 @@ body.home .top{background:rgba(255,255,255,.96)}
 .home .selected-grid .work-card--small .artwork-link{width:100%;margin:0}
 .home .selected-grid .work-card--small figcaption.work-caption{width:100%;margin-left:0}
 @media(max-width:899px){
- .home .brand-positioning{display:none}
  .home .selected-grid .work-card{width:100%!important;margin-top:0!important;justify-self:stretch}
 }
 
@@ -144,8 +142,6 @@ body.home .top{background:rgba(255,255,255,.96)}
 .home .hero-quote{font-size:20px;max-width:30ch;margin-bottom:32px}
 @media(max-width:899px){.home .hero-quote{font-size:19px}}
 
-/* Eyebrow once only: name+positioning above hero title, not in nav. */
-.home .hero-positioning{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6E6E6A;margin:0 0 18px}
 .home .hero-copy h1{margin-bottom:28px}
 
 /* 2026-12-22 hero closeness: text column capped, painting pulled toward
