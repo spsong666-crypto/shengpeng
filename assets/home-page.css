@@ -16,19 +16,19 @@ body.home .top{background:rgba(255,255,255,.96)}
 .home .artwork-name{font-style:italic;color:#1C1C1B}
 .home h2{font-family:Georgia,'Times New Roman',serif;font-size:28px;font-weight:400;line-height:1.2;margin:0;color:#1C1C1B}
 
-/* Hero: text + one painting, whole painting visible in first screen */
+/* Hero: text + one painting, painting leads (576px, may run slightly past one screen) */
 .home .hero-home{display:grid;grid-template-columns:minmax(0,1fr) auto;
-  column-gap:72px;align-items:center;
+  column-gap:48px;align-items:center;
   padding-top:32px;padding-bottom:0}
 .home .hero-copy h1{text-wrap:balance;font-family:Georgia,'Times New Roman',serif;
-  font-size:48px;font-weight:400;line-height:1.1;letter-spacing:-.02em;
+  font-size:clamp(36px,3vw,43px);font-weight:400;line-height:1.1;letter-spacing:-.02em;
   margin:0 0 32px;color:#1C1C1B}
 .home .hero-quote{font-family:Georgia,'Times New Roman',serif;font-size:20px;
   line-height:1.6;color:#3d3d3a;margin:0 0 32px;max-width:none;text-wrap:balance}
 .home .hero-email{display:inline-block;font-size:14px;color:#1C1C1B;
   border-bottom:1px solid #1C1C1B;padding-bottom:3px}
 .home .hero-figure{margin:0;justify-self:end;
-  width:min(560px,calc(min(74vh,100svh - 204px)*50/70))}
+  width:min(576px,52vw)}
 .home .hero-figure a{display:block;line-height:0}
 .home .hero-figure img{display:block;width:100%;height:auto}
 .home .caption-enquire{display:inline-block;margin-top:12px;color:#1C1C1B;}
@@ -105,3 +105,13 @@ body.home .top{background:rgba(255,255,255,.96)}
  .home .selected-grid .work-card--small{width:64%;justify-self:end}
 }
 @media(max-width:899px){.home .selected-grid .work-card--small{width:72%}}
+
+/* Narrow desktop: keep hero text lines intact beside the larger painting */
+@media(min-width:900px) and (max-width:1100px){
+  .home .hero-home{column-gap:36px}
+  .home .hero-copy h1{font-size:34px}
+  .home .hero-figure{width:50vw}
+}
+@media(min-width:900px) and (max-width:960px){
+  .home .hero-copy h1{font-size:32px}
+}
