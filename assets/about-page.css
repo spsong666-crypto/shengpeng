@@ -1,9 +1,9 @@
 /* About page: gallery-style sectioned layout.
-   One 1080px container aligned with header/footer. Each block is a
+   One 1180px container aligned with header/footer. Each block is a
    full-width band — photographs never interleave with running text:
    head, portrait + biography, statement, CV. */
 .about-page{
-  box-sizing:border-box;width:100%;max-width:1080px;margin:0 auto;
+  box-sizing:border-box;width:100%;max-width:1180px;margin:0 auto;
   padding:64px 32px 96px;
 }
 

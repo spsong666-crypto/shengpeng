@@ -1,9 +1,9 @@
 /* Shared geometry for text pages (Contact / Editions / Interiors).
-   Outer container matches the header and homepage exactly: 1080px,
+   Outer container matches the header and homepage exactly: 1180px,
    32px inline padding, so content edges align with logo and nav.
    About has its own stylesheet (about-page.css). */
 .contact-main,.simple-main{
-  box-sizing:border-box;width:100%;max-width:1080px;margin:0 auto;
+  box-sizing:border-box;width:100%;max-width:1180px;margin:0 auto;
   padding:64px 32px 96px;
 }
 

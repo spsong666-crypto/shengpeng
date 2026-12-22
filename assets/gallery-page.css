@@ -1,7 +1,7 @@
 /* Gallery artwork grids follow the homepage image width and rhythm. */
 .gallery main{max-width:none;margin:0 auto}
 .gallery .tabs{display:none}
-.gallery .panel{box-sizing:border-box;width:100%;max-width:1080px;margin:0 auto;padding:40px 32px 0;scroll-margin-top:96px}
+.gallery .panel{box-sizing:border-box;width:100%;max-width:1180px;margin:0 auto;padding:40px 32px 0;scroll-margin-top:96px}
 .gallery .selected-panel{padding-top:40px}
 .gallery .archive-panel{margin-top:80px;padding-top:64px;padding-bottom:72px;border-top:1px solid rgba(28,28,27,.08)}
 .gallery .section-title{margin:0 0 28px}

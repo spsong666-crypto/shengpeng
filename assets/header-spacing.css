@@ -1,11 +1,12 @@
 /* Single source of truth for the site header on every page.
-   Geometry is identical everywhere: shared --pad rail
-   clamp(20px,6vw,96px) matching home, 72px height. Do not add per-page .top/.top-inner/.brand
+   ONE site container everywhere: max-width 1180px centred,
+   32px inline padding (24px under 600px), 72px height. Do not add per-page .top/.top-inner/.brand
    rules in other stylesheets. */
 html{scrollbar-gutter:stable}
-:root{--pad:clamp(20px,6vw,96px)}
+:root{--pad:32px;--container:1180px}
+@media(max-width:599px){:root{--pad:24px}}
 .top{box-sizing:border-box;width:100%;max-width:none;height:72px;margin:0;padding:0;border:0;background:var(--bg);display:block}
-.top-inner{box-sizing:border-box;width:100%;max-width:none;height:72px;margin:0;padding:0 var(--pad);display:flex;justify-content:space-between;align-items:center;min-width:0}
+.top-inner{box-sizing:border-box;width:100%;max-width:var(--container);height:72px;margin:0 auto;padding:0 var(--pad);display:flex;justify-content:space-between;align-items:center;min-width:0}
 .brand{font-family:Arial,Helvetica,sans-serif;font-size:14.5px;font-weight:500;letter-spacing:.15em;text-transform:uppercase;color:#1C1C1B;white-space:nowrap}
 .top nav{display:flex;position:static;align-items:center;flex-direction:row;gap:28px;padding:0;background:transparent;border:0}
 .toggle{display:none}
@@ -33,5 +34,5 @@ html[lang="zh-CN"] .editorial-thesis{font-family:Georgia,"Songti SC","STSong","S
  .top nav .lang-switch a{border-bottom:0}
 }
 
-/* Footer shares the same --pad rail as the header on every page. */
-footer{box-sizing:border-box;width:100%;max-width:none;margin:0;padding:34px var(--pad) 48px}
+/* Footer shares the 1180px container rail with header + content. */
+footer{box-sizing:border-box;width:100%;max-width:var(--container);margin:0 auto;padding:34px var(--pad) 48px}

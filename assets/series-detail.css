@@ -1,6 +1,6 @@
-/* Series pages share the site container: 1080px, 32px inline padding,
+/* Series pages share the site container: 1180px, 32px inline padding,
    same grid rhythm and card labels as Works/Archive. */
-.series-detail-shell,.series-not-found{box-sizing:border-box;width:100%;max-width:1080px;margin:0 auto;padding:64px 32px 90px}
+.series-detail-shell,.series-not-found{box-sizing:border-box;width:100%;max-width:1180px;margin:0 auto;padding:64px 32px 90px}
 .series-detail-heading{padding:0 0 16px}
 .series-detail-heading h1,.series-not-found h1,.series-not-found h2{font-size:clamp(32px,4vw,48px);font-weight:400;letter-spacing:-.03em;line-height:1.1;margin:0}
 .series-detail-heading .eyebrow{margin-bottom:14px}
