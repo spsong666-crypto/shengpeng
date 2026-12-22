@@ -79,3 +79,19 @@
   .about-section .cv-list li{grid-template-columns:92px minmax(0,1fr);column-gap:18px}
 }
 .about-section .about-subkicker{margin:40px 0 14px}
+
+/* 2026-12-22 preview style: white ground, larger whitespace, 1180 rail.
+   Vow/story already in Statement; positioning line removed (nav carries
+   name + positioning, no repetition). */
+body.about{background:#fff}
+body.about .top{background:rgba(255,255,255,.96)}
+.about-page{padding-top:88px;padding-bottom:128px}
+.about-head{margin-bottom:72px}
+.about-intro{grid-template-columns:480px minmax(0,1fr);column-gap:72px;margin-bottom:112px}
+.about-section{padding:64px 0 72px}
+.about-section h1{font-family:Georgia,'Times New Roman',serif;font-size:36px;line-height:1.35}
+@media(max-width:800px){
+ .about-page{padding-top:48px;padding-bottom:88px}
+ .about-intro{grid-template-columns:minmax(0,1fr);margin-bottom:72px}
+ .about-section h1{font-size:28px}
+}

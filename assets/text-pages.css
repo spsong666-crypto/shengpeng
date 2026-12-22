@@ -56,3 +56,16 @@
   .contact-main .contact{grid-template-columns:minmax(0,1fr);row-gap:52px;padding-top:52px}
 }
 @media(max-width:599px){.contact-main,.simple-main{padding-left:24px;padding-right:24px}}
+
+/* 2026-12-22 preview style: white ground, larger whitespace, 1180 rail,
+   big easy email on Contact. */
+body.contact-page{background:#fff}
+body.contact-page .top{background:rgba(255,255,255,.96)}
+.contact-main,.simple-main{padding-top:88px;padding-bottom:128px}
+.contact-main .contact{padding-top:88px}
+.contact-main .contact-info .email{font-family:Georgia,'Times New Roman',serif;font-size:clamp(26px,3.6vw,40px);letter-spacing:-.02em;padding-bottom:8px}
+.contact-main .enquiry-row{padding:28px 0}
+@media(max-width:800px){
+ .contact-main,.simple-main{padding-top:48px;padding-bottom:88px}
+ .contact-main .contact{padding-top:56px}
+}
