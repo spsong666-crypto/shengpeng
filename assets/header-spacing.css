@@ -59,9 +59,15 @@ figcaption .caption-enquire{display:inline-block;margin-top:12px}
  .toggle{position:fixed;left:50%;transform:translateX(-50%);
   bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;
   display:flex;align-items:center;gap:8px;height:48px;padding:0 18px;
-  background:rgba(255,255,255,.88);backdrop-filter:blur(10px);
-  border:1px solid rgba(28,28,27,.14);border-radius:999px;
-  box-shadow:0 6px 24px rgba(0,0,0,.12);color:#1C1C1B;cursor:pointer}
+  background:#fff;color:#1C1C1B;
+  border:1px solid rgba(28,28,27,.2);border-radius:999px;
+  box-shadow:0 6px 24px rgba(0,0,0,.14);cursor:pointer;
+  transition:border-color .25s ease,box-shadow .25s ease}
+ /* Scrolled: stays white with black text, border + shadow step up
+    so the capsule stays visible over white pages and paintings */
+ body.scrolled .toggle{background:#fff;color:#1C1C1B;
+  border-color:rgba(28,28,27,.42);
+  box-shadow:0 12px 36px rgba(0,0,0,.3),0 2px 10px rgba(0,0,0,.18)}
  .toggle::after{content:"Menu";font-size:13px;letter-spacing:.06em}
  .toggle[aria-expanded="true"]::after{content:"Close"}
  .toggle-icon{width:20px;height:20px}

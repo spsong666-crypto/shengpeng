@@ -1,1 +1,2 @@
 const button=document.querySelector(".toggle"),navEl=document.querySelector("#nav");if(button&&navEl){button.addEventListener("click",()=>{const open=navEl.classList.toggle("open");button.setAttribute("aria-expanded",String(open))});navEl.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{navEl.classList.remove("open");button.setAttribute("aria-expanded","false")}));}
+const onScroll=()=>document.body.classList.toggle("scrolled",window.scrollY>24);addEventListener("scroll",onScroll,{passive:true});onScroll();
