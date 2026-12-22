@@ -160,3 +160,10 @@ body.home .top-inner{max-width:none;padding-left:var(--pad);padding-right:var(--
  .home .hero-home{grid-template-columns:1fr}
  .home .hero-figure{width:100%;max-width:100%}
 }
+
+/* Stillness I detail pair under room/gallery views (preview). */
+.home .room-views-grid{row-gap:96px}
+@media(max-width:899px){.home .room-views-grid{row-gap:64px}}
+.home .series-wall{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:48px;align-items:start;margin-top:96px}
+.home .series-wall-caption{font-size:12px;color:#6E6E6A;margin:18px 0 0}
+@media(max-width:899px){.home .series-wall{column-gap:16px;margin-top:64px}}
