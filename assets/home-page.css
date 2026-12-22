@@ -188,3 +188,18 @@ body.home .top{background:rgba(255,255,255,.96)}
  .home .hero-figure{justify-self:stretch;width:100%;max-width:100%}
  .home .selected-grid .work-card{width:100%!important}
 }
+
+/* 2026-12-22 hero fits one screen: painting height capped at 72vh
+   (width from 50/70), whole painting + title visible without scroll.
+   Text-to-painting gap 48px, group centred in the 1180 rail.
+   Selected cards capped 40px below hero width so hero stays largest
+   even on short screens (1280x720). */
+.home .hero-home{grid-template-columns:minmax(0,430px) auto;column-gap:48px;justify-content:center}
+.home .hero-figure{justify-self:start;width:min(638px,calc(72vh*50/70));max-width:638px}
+@media(min-width:900px){
+ .home .selected-grid .work-card{max-width:calc(72vh*50/70 - 40px)}
+}
+@media(max-width:899px){
+ .home .hero-home{grid-template-columns:1fr;justify-content:stretch}
+ .home .hero-figure{width:100%;max-width:100%}
+}
