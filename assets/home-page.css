@@ -166,7 +166,7 @@ body.home .top{background:rgba(255,255,255,.96)}
  /* DE desktop rhythm 2026-12-22: h1 three lines (3rd indented, as mobile),
     quote forced to the mobile five lines. Mobile unchanged. */
  html[lang="de"] .home .hero-copy h1 .hl-long{display:block}
- html[lang="de"] .home .hero-copy h1 .hl-short{display:block;margin-left:72px}
+ html[lang="de"] .home .hero-copy h1 .hl-short{display:block}
  html[lang="de"] .home .hero-quote .q-desk{display:block}
  html[lang="de"] .home .hero-quote .q-in1::before{content:none}
  /* DE quote rhythm: three short lines, then one long line, all flush left. */
