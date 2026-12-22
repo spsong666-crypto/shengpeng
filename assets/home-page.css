@@ -163,15 +163,6 @@ body.home .top{background:rgba(255,255,255,.96)}
 @media(max-width:899px){.home .series-wall{column-gap:16px;margin-top:64px}}
 /* Series wall exact 50x70, tops+bottoms aligned. */
 .home .series-wall img{aspect-ratio:50/70;object-fit:cover;width:100%}
-/* Series index (preview element). */
-.home .series-index{box-sizing:border-box;width:100%;max-width:1180px;margin:128px auto 0;padding-left:var(--pad);padding-right:var(--pad)}
-.home .series-index h2{font-family:Georgia,'Times New Roman',serif;font-size:28px;font-weight:400;margin:0 0 40px;color:#1C1C1B}
-.home .series-index ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:72px}
-.home .series-index li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-top:1px solid #E6E4DE;font-size:15px}
-.home .series-index li span{color:#6E6E6A;font-size:12px;white-space:nowrap}
-.home .series-index p{margin:32px 0 0;font-size:14px}
-.home .series-index p a{border-bottom:1px solid #1C1C1B;padding-bottom:3px}
-@media(max-width:899px){.home .series-index{margin-top:88px}.home .series-index ul{grid-template-columns:1fr}}
 
 /* 2026-12-22 hero scale: Stillness I must be the largest painting on
    the homepage, clearly bigger than any Selected Works card, and fill
