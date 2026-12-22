@@ -51,7 +51,9 @@ figcaption .caption-enquire{display:inline-block;margin-top:12px}
    sheet rises from bottom. Desktop untouched. */
 .nav-email{display:none}
 @media(max-width:800px){
- .top{height:60px}
+ /* backdrop-filter on .top (site.css) makes it the containing block for
+    the fixed Menu capsule, pinning it to the header instead of viewport */
+ .top{height:60px;backdrop-filter:none;-webkit-backdrop-filter:none}
  .top-inner{height:60px;justify-content:center}
  .brand{margin:0 auto;text-align:center}
  .toggle{position:fixed;left:50%;transform:translateX(-50%);
