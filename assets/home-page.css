@@ -1,222 +1,102 @@
-/* Homepage Selected Works grid and editorial intro. */
-.home main.home-main{max-width:none;margin:0 auto}
-.home .editorial-intro{box-sizing:border-box;width:100%;max-width:1180px;margin:0 auto;padding:64px 32px 72px;display:flex;justify-content:space-between;align-items:flex-end;gap:48px}
-.home .editorial-thesis{max-width:600px;margin:0;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.6;color:#1C1C1B;font-weight:400;letter-spacing:-.01em}
-.home .editorial-index{flex:0 0 auto;text-align:right;font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:.1em;line-height:1.8;color:#6E6E6A;text-transform:uppercase}
-.home .editorial-index span{display:block;white-space:nowrap}
-.home .selected-grid{width:100%;max-width:1180px;margin:0 auto;padding:0 32px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:48px;row-gap:80px;align-items:end}
-.home .work-card{min-width:0;margin:0;display:flex;flex-direction:column;align-items:stretch}
-.home .artwork-link{display:block;width:100%;line-height:0;transition:opacity .3s ease}
-.home .artwork-link:hover,.home .artwork-link:focus-visible{opacity:.92}
-.home .work-card .artwork-link img{width:100%;height:auto;display:block;object-fit:contain;background:transparent;border:0;box-shadow:none;border-radius:0}
-.home .work-card figcaption.work-caption{display:block;width:100%;max-width:100%;padding:12px 0 0;margin:0;color:#6E6E6A;font-size:11.5px;font-weight:400;line-height:1.5;text-align:left}
-.home .work-caption .caption-row{display:block}
-.home .work-caption .caption-year,.home .work-caption .caption-details{color:#6E6E6A}
-.home .work-caption .caption-details{white-space:nowrap}
-.home .work-caption .artwork-name{font-style:italic;color:#1C1C1B}
-.home .home-end-links{display:flex;flex-wrap:wrap;justify-content:center;gap:16px 40px;max-width:1180px;margin:80px auto 0;padding:0 32px}
-.home .home-end-links a{color:#555;font-size:12px;line-height:1.5}
-.home footer{max-width:1180px;margin:64px auto 0;padding:0 32px 24px;display:flex;justify-content:center;border:0;color:#6B6B66;font-size:11px;text-align:center}
-@media(min-width:600px) and (max-width:899px){
- .home .editorial-intro{flex-direction:column;align-items:flex-start;gap:24px}
- .home .editorial-index{text-align:left}
- .home .selected-grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px;row-gap:64px}
-}
-@media(max-width:767px){
- .home .editorial-thesis{font-size:17px}
-}
-@media(max-width:599px){
- .home .editorial-intro{padding-left:24px;padding-right:24px;flex-direction:column;align-items:flex-start;gap:24px}
- .home .editorial-index{text-align:left}
- .home .selected-grid{grid-template-columns:1fr;row-gap:52px;padding:0 24px}
- .home .work-card{max-width:100%}
- .home footer{padding-left:24px;padding-right:24px}
-}
-@media(max-width:899px){
- .home .editorial-intro{flex-direction:column;align-items:flex-start;gap:24px}
- .home .editorial-index{text-align:left}
-}
-/* Selected hang: same-size rows, captions bottom-aligned; the small
-   40x30 work is shown nearer its true scale in the final row. */
-.home .work-card--small .artwork-link{width:72%;margin:0 auto}
-.home .work-card--small figcaption.work-caption{width:72%;margin-left:14%}
+/* Homepage — ONE system, rewritten 2026-12-22. No patch layers.
+   Rail: 1180 container, --pad sides (32/24). White ground.
+   Type: h1 48 / h2 28 / quote 20 / body 16 / caption 12 / eyebrow 11.
+   Space: section 128 / heading-to-content 32 / image-to-caption 16. */
+body.home{background:#fff}
+body.home .top{background:rgba(255,255,255,.96)}
+.home main.home-main{max-width:none;margin:0}
+.home .hero-home,.home .selected-heading,.home .selected-grid,
+.home .room-views,.home .news-section,.home .home-contact,
+.home .home-end-links,.home footer{
+  box-sizing:border-box;width:100%;max-width:1180px;
+  margin-left:auto;margin-right:auto;
+  padding-left:var(--pad);padding-right:var(--pad)}
+.home img{border:0;box-shadow:none;border-radius:0;background:transparent}
+.home figcaption{display:block;padding-top:16px;font-size:12px;line-height:1.6;color:#6E6E6A;text-align:left}
+.home .artwork-name{font-style:italic;color:#1C1C1B}
+.home h2{font-family:Georgia,'Times New Roman',serif;font-size:28px;font-weight:400;line-height:1.2;margin:0;color:#1C1C1B}
 
-/* B方案 2026-12-22: hero one painting, staggered selected, news. */
-.home .hero-home{box-sizing:border-box;width:100%;max-width:1180px;margin:0 auto;padding:56px 32px 96px;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:64px;align-items:center}
-.home .hero-copy .hero-positioning{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6E6E6A;margin:0 0 22px}
-.home .hero-copy h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(40px,5vw,64px);font-weight:400;line-height:1.08;letter-spacing:-.02em;margin:0 0 26px;color:#1C1C1B}
-.home .hero-quote{font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.65;color:#3d3d3a;margin:0 0 30px;max-width:420px}
-.home .hero-email{display:inline-block;font-size:14px;color:#1C1C1B;border-bottom:1px solid #1C1C1B;padding-bottom:3px}
-.home .hero-figure{margin:0;justify-self:end;width:100%;max-width:600px}
+/* Hero: text + one painting, whole painting visible in first screen */
+.home .hero-home{display:grid;grid-template-columns:minmax(0,400px) auto;
+  column-gap:64px;justify-content:center;align-items:center;
+  padding-top:48px;padding-bottom:0}
+.home .hero-copy h1{font-family:Georgia,'Times New Roman',serif;
+  font-size:48px;font-weight:400;line-height:1.1;letter-spacing:-.02em;
+  margin:0 0 32px;color:#1C1C1B}
+.home .hero-quote{font-family:Georgia,'Times New Roman',serif;font-size:20px;
+  line-height:1.6;color:#3d3d3a;margin:0 0 32px;max-width:30ch}
+.home .hero-email{display:inline-block;font-size:14px;color:#1C1C1B;
+  border-bottom:1px solid #1C1C1B;padding-bottom:3px}
+.home .hero-figure{margin:0;width:min(560px,calc(70vh*50/70))}
 .home .hero-figure a{display:block;line-height:0}
-.home .hero-figure img{display:block;width:100%;height:auto;max-height:82vh;object-fit:contain;border:0;box-shadow:none;border-radius:0;background:transparent}
-.home .hero-figure figcaption{display:block;padding-top:14px;font-size:12px;line-height:1.6;color:#6E6E6A;text-align:left}
-.home .hero-figure .artwork-name{font-style:italic;color:#1C1C1B}
-.home .selected-heading{box-sizing:border-box;width:100%;max-width:1180px;margin:0 auto;padding:0 32px 8px}
-.home .selected-heading h2{font-family:Georgia,'Times New Roman',serif;font-size:28px;font-weight:400;margin:0;color:#1C1C1B}
-.home .selected-heading p{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#6E6E6A;margin:10px 0 0}
-.home .selected-grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:72px;row-gap:96px;align-items:start;padding-top:56px}
-.home .selected-grid .work-card:nth-child(even){margin-top:88px}
-.home .news-section{box-sizing:border-box;width:100%;max-width:1180px;margin:128px auto 0;padding:0 32px}
-.home .news-section h2{font-family:Georgia,'Times New Roman',serif;font-size:28px;font-weight:400;margin:0 0 40px;color:#1C1C1B}
-.home .news-list{list-style:none;margin:0;padding:0;display:grid;gap:0}
-.home .news-list li{display:grid;grid-template-columns:120px 1fr;gap:32px;padding:22px 0}
+.home .hero-figure img{display:block;width:100%;height:auto}
+.home .caption-enquire{display:inline-block;margin-top:12px;color:#1C1C1B;
+  border-bottom:1px solid #b9b9b4;padding-bottom:2px}
+
+/* Selected Works: two columns, calm stagger, hanging rhythm */
+.home .selected-heading{margin-top:128px}
+.home .selected-heading p{font-size:11px;letter-spacing:.14em;
+  text-transform:uppercase;color:#6E6E6A;margin:12px 0 0}
+.home .selected-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  column-gap:96px;row-gap:96px;align-items:start;margin-top:32px}
+.home .work-card{margin:0;min-width:0}
+.home .artwork-link{display:block;line-height:0;transition:opacity .3s ease}
+.home .artwork-link:hover,.home .artwork-link:focus-visible{opacity:.92}
+.home .work-card img{display:block;width:100%;height:auto}
+.home .work-caption .caption-row{display:block}
+@media(min-width:900px){
+  .home .selected-grid .work-card{max-width:calc(70vh*50/70 - 40px)}
+  .home .selected-grid .work-card:nth-child(odd){width:88%;justify-self:start}
+  .home .selected-grid .work-card:nth-child(even){width:80%;justify-self:end;margin-top:96px}
+  .home .selected-grid .work-card:nth-child(7){width:92%}
+  .home .selected-grid .work-card:nth-child(8){width:64%;justify-self:start}
+}
+
+/* Stillness I: room, gallery, details, series wall */
+.home .room-views{margin-top:128px}
+.home .room-views h2{margin-bottom:32px}
+.home .room-views-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  column-gap:72px;row-gap:96px;align-items:start}
+.home .room-view{margin:0}
+.home .room-view img{display:block;width:100%;height:auto}
+.home .series-wall{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  column-gap:48px;align-items:start;margin-top:96px}
+.home .series-wall img{aspect-ratio:50/70;object-fit:cover}
+.home .series-wall-caption{font-size:12px;color:#6E6E6A;margin:16px 0 0}
+
+/* News */
+.home .news-section{margin-top:128px}
+.home .news-section h2{margin-bottom:32px}
+.home .news-list{list-style:none;margin:0;padding:0}
+.home .news-list li{display:grid;grid-template-columns:120px 1fr;gap:32px;padding:16px 0}
 .home .news-year{font-size:12px;letter-spacing:.1em;color:#6E6E6A;padding-top:4px}
 .home .news-body{font-size:16px;line-height:1.7;color:#3d3d3a;max-width:640px}
 .home .news-body a{border-bottom:1px solid #b9b9b4}
-.home .home-contact{box-sizing:border-box;width:100%;max-width:1180px;margin:96px auto 0;padding:0 32px;text-align:left}
-.home .home-contact p{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#6E6E6A;margin:0 0 16px}
-.home .home-contact a{font-family:Georgia,'Times New Roman',serif;font-size:clamp(22px,3.4vw,36px);color:#1C1C1B;border-bottom:1px solid #b9b9b4;padding-bottom:4px;overflow-wrap:anywhere}
+
+/* Contact + end links + footer */
+.home .home-contact{margin-top:128px}
+.home .home-contact p{font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  color:#6E6E6A;margin:0 0 16px}
+.home .home-contact a{font-family:Georgia,'Times New Roman',serif;
+  font-size:clamp(24px,3.4vw,36px);color:#1C1C1B;
+  border-bottom:1px solid #b9b9b4;padding-bottom:4px;overflow-wrap:anywhere}
+.home .home-end-links{display:flex;flex-wrap:wrap;gap:16px 48px;margin-top:96px}
+.home .home-end-links a{font-size:13px;color:#555553}
+.home footer{margin-top:96px;padding-bottom:32px;display:flex;flex-wrap:wrap;
+  gap:12px 32px;justify-content:space-between;border:0;
+  color:#6B6B66;font-size:11px;line-height:1.6}
+
+/* Mobile: one column, same spacing scale */
 @media(max-width:899px){
- .home .hero-home{grid-template-columns:1fr;gap:40px;padding:40px var(--pad) 72px}
- .home .hero-figure{justify-self:start;max-width:100%}
- .home .hero-figure img{max-height:none}
- .home .selected-heading,.home .news-section,.home .home-contact{padding-left:var(--pad);padding-right:var(--pad)}
- .home .selected-grid{grid-template-columns:1fr;row-gap:64px;padding-top:40px}
- .home .selected-grid .work-card:nth-child(even){margin-top:0}
- .home .news-list li{grid-template-columns:72px 1fr;gap:20px}
- .home .news-section{margin-top:88px}
-}
-
-/* 2026-12-22 fix: match preview feel — white ground, bigger hero,
-   captions aligned to painting left edge, room/gallery views. */
-body.home{background:#fff}
-body.home .top{background:rgba(255,255,255,.96)}
-.home .hero-home,.home .selected-heading,.home .selected-grid,.home .news-section,.home .home-contact,.home .room-views{max-width:1180px}
-.home .hero-home{padding-top:72px;padding-bottom:120px}
-.home .hero-figure{max-width:680px}
-.home figcaption{justify-content:flex-start;text-align:left}
-.home .work-card figcaption.work-caption,.home .hero-figure figcaption,.home .room-view figcaption{width:100%;margin-left:0;padding-left:0;text-align:left}
-.home .work-card--small figcaption.work-caption{width:72%;margin-left:14%}
-.home .room-views{box-sizing:border-box;width:100%;margin:128px auto 0;padding:0 32px}
-.home .room-views h2{font-family:Georgia,'Times New Roman',serif;font-size:28px;font-weight:400;margin:0 0 48px;color:#1C1C1B}
-.home .room-views-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:72px;align-items:start}
-.home .room-view{margin:0}
-.home .room-view img{display:block;width:100%;height:auto;border:0;box-shadow:none;border-radius:0;background:transparent}
-.home .room-view figcaption{display:block;padding-top:14px;font-size:12px;line-height:1.6;color:#6E6E6A}
-.home .room-view .artwork-name{font-style:italic;color:#1C1C1B}
-@media(max-width:899px){
- .home .room-views{padding-left:var(--pad);padding-right:var(--pad);margin-top:88px}
- .home .room-views-grid{grid-template-columns:1fr;row-gap:64px}
-}
-
-/* 2026-12-22 stagger redo: per-work rhythm like preview, no uniform offset.
-   Positioning line sits in top bar beside the name. */
-.home .selected-grid .work-card:nth-child(even){margin-top:0}
-.home .selected-grid .work-card figcaption.work-caption{width:100%;margin-left:0}
-.home .selected-grid .work-card:nth-child(1){width:92%;margin-top:0}
-.home .selected-grid .work-card:nth-child(2){width:100%;margin-top:150px}
-.home .selected-grid .work-card:nth-child(3){width:84%;margin-top:36px;justify-self:end}
-.home .selected-grid .work-card:nth-child(4){width:96%;margin-top:190px}
-.home .selected-grid .work-card:nth-child(5){width:88%;margin-top:20px}
-.home .selected-grid .work-card:nth-child(6){width:100%;margin-top:130px}
-.home .selected-grid .work-card:nth-child(7){width:82%;margin-top:56px;justify-self:end}
-.home .selected-grid .work-card:nth-child(8){width:76%;margin-top:160px}
-.home .selected-grid .work-card--small .artwork-link{width:100%;margin:0}
-.home .selected-grid .work-card--small figcaption.work-caption{width:100%;margin-left:0}
-@media(max-width:899px){
- .home .selected-grid .work-card{width:100%!important;margin-top:0!important;justify-self:stretch}
-}
-
-/* 2026-12-22 alignment fix, preview geometry: ONE shared --pad rail for
-   top bar + hero + sections (was header 1080 vs home 1240 = 80px off each
-   side). Painting right-pinned, height-constrained like preview; quote+email
-   vertically centred as wall label. Hero name removed: brand carries it. */
-.home .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.home .hero-home,.home .selected-heading,.home .selected-grid,.home .news-section,.home .home-contact,.home .room-views{max-width:1180px;padding-left:var(--pad);padding-right:var(--pad)}
-.home .hero-home{grid-template-columns:1fr 1.05fr;column-gap:clamp(32px,6vw,110px);align-items:center;min-height:calc(100svh - 72px);padding-top:24px;padding-bottom:48px}
-.home .hero-copy{padding:8vh 0}
-.home .hero-quote{font-size:26px;font-style:italic;line-height:1.5;max-width:26ch;margin:0 0 36px}
-.home .hero-figure{justify-self:end;width:min(100%,calc((100svh - 210px)*50/70),540px);max-width:540px}
-.home .hero-figure img{max-height:none}
-.home footer{max-width:1180px;padding-left:var(--pad);padding-right:var(--pad)}
-@media(max-width:899px){
- .home .hero-home{grid-template-columns:1fr;gap:40px;min-height:0;padding-top:44px;padding-bottom:72px}
- .home .hero-copy{padding:0}
- .home .hero-quote{font-size:21px;max-width:34ch;margin-bottom:26px}
- .home .hero-figure{justify-self:stretch;width:100%;max-width:100%}
-}
-
-/* Hero big type is the painting title, not the artist name (brand carries it). */
-.home .hero-copy h1{font-size:clamp(34px,3.4vw,48px);margin:0 0 28px}
-.home .hero-quote{font-size:20px;max-width:30ch;margin-bottom:32px}
-@media(max-width:899px){.home .hero-quote{font-size:19px}}
-
-.home .hero-copy h1{margin-bottom:28px}
-
-/* 2026-12-22 hero closeness: text column capped, painting pulled toward
-   text (was right-pinned: ~198px column-to-painting at 1440x900, quote
-   edge ~475px from painting). Left rail unchanged. */
-.home .hero-home{grid-template-columns:minmax(0,480px) 1fr;column-gap:clamp(40px,4vw,64px)}
-.home .hero-quote{max-width:36ch}
-.home .hero-figure{justify-self:start;width:min(100%,calc((100svh - 170px)*50/70),580px);max-width:580px}
-@media(max-width:899px){
- .home .hero-home{grid-template-columns:1fr}
- .home .hero-figure{width:100%;max-width:100%}
-}
-
-/* Stillness I detail pair under room/gallery views (preview). */
-.home .room-views-grid{row-gap:96px}
-@media(max-width:899px){.home .room-views-grid{row-gap:64px}}
-.home .series-wall{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:48px;align-items:start;margin-top:96px}
-.home .series-wall-caption{font-size:12px;color:#6E6E6A;margin:18px 0 0}
-@media(max-width:899px){.home .series-wall{column-gap:16px;margin-top:64px}}
-/* Series wall exact 50x70, tops+bottoms aligned. */
-.home .series-wall img{aspect-ratio:50/70;object-fit:cover;width:100%}
-
-/* 2026-12-22 hero scale: Stillness I must be the largest painting on
-   the homepage, clearly bigger than any Selected Works card, and fill
-   the right rail so the 1180 container balances (was hero ~521px vs
-   Selected max ~522px at 1440x900, right side empty).
-   Grid 430 + 48 gap + 638 painting column = 1116 inner width.
-   Painting 600px floor on short laptops, up to 638px on tall screens,
-   right-pinned to the rail. Selected cards scaled to max 88% of a
-   510px column (~449px) with wider column gap. */
-.home .hero-home{grid-template-columns:minmax(0,430px) 1fr;column-gap:48px}
-.home .hero-figure{justify-self:end;width:min(638px,max(600px,calc((100svh - 190px)*50/70)));max-width:638px}
-.home .selected-grid{column-gap:96px}
-.home .selected-grid .work-card:nth-child(1){width:81%}
-.home .selected-grid .work-card:nth-child(2){width:88%}
-.home .selected-grid .work-card:nth-child(3){width:74%}
-.home .selected-grid .work-card:nth-child(4){width:84%}
-.home .selected-grid .work-card:nth-child(5){width:77%}
-.home .selected-grid .work-card:nth-child(6){width:88%}
-.home .selected-grid .work-card:nth-child(7){width:72%}
-.home .selected-grid .work-card:nth-child(8){width:67%}
-@media(max-width:899px){
- .home .hero-home{grid-template-columns:1fr}
- .home .hero-figure{justify-self:stretch;width:100%;max-width:100%}
- .home .selected-grid .work-card{width:100%!important}
-}
-
-/* 2026-12-22 hero fits one screen: painting height capped at 72vh
-   (width from 50/70), whole painting + title visible without scroll.
-   Text-to-painting gap 48px, group centred in the 1180 rail.
-   Selected cards capped 40px below hero width so hero stays largest
-   even on short screens (1280x720). */
-.home .hero-home{grid-template-columns:minmax(0,430px) auto;column-gap:48px;justify-content:center}
-.home .hero-figure{justify-self:start;width:min(638px,calc(72vh*50/70));max-width:638px}
-@media(min-width:900px){
- .home .selected-grid .work-card{max-width:calc(72vh*50/70 - 40px)}
-}
-@media(max-width:899px){
- .home .hero-home{grid-template-columns:1fr;justify-content:stretch}
- .home .hero-figure{width:100%;max-width:100%}
-}
-
-/* 2026-12-22 Selected stagger retune: hanging rhythm by shape —
-   squares breathe, portraits drop deeper, landscape rests wide,
-   small Looking Within closes low. Not uniform, not random. */
-.home .selected-grid{row-gap:120px}
-.home .selected-grid .work-card:nth-child(1){width:86%;margin-top:0;justify-self:start}
-.home .selected-grid .work-card:nth-child(2){width:78%;margin-top:120px;justify-self:end}
-.home .selected-grid .work-card:nth-child(3){width:72%;margin-top:48px;justify-self:end}
-.home .selected-grid .work-card:nth-child(4){width:84%;margin-top:170px;justify-self:start}
-.home .selected-grid .work-card:nth-child(5){width:76%;margin-top:24px;justify-self:start}
-.home .selected-grid .work-card:nth-child(6){width:84%;margin-top:140px;justify-self:end}
-.home .selected-grid .work-card:nth-child(7){width:88%;margin-top:64px;justify-self:end}
-.home .selected-grid .work-card:nth-child(8){width:64%;margin-top:180px;justify-self:start}
-@media(max-width:899px){
- .home .selected-grid{row-gap:72px}
- .home .selected-grid .work-card{width:100%!important;margin-top:0!important;justify-self:stretch}
+  .home .hero-home{grid-template-columns:1fr;gap:40px;padding-top:40px}
+  .home .hero-copy h1{font-size:40px;margin-bottom:24px}
+  .home .hero-quote{font-size:19px;margin-bottom:24px}
+  .home .hero-figure{width:100%}
+  .home .selected-heading,.home .room-views,.home .news-section,.home .home-contact{margin-top:88px}
+  .home .selected-grid{grid-template-columns:1fr;row-gap:72px}
+  .home .room-views-grid{grid-template-columns:1fr;row-gap:72px}
+  .home .series-wall{column-gap:16px;margin-top:72px}
+  .home .news-list li{grid-template-columns:72px 1fr;gap:20px}
+  .home .home-end-links{margin-top:72px}
+  .home footer{margin-top:72px}
 }
