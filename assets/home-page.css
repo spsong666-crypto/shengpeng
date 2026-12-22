@@ -54,7 +54,8 @@ body.home .top{background:rgba(255,255,255,.96)}
   .home .selected-grid .work-card:nth-child(2){margin-top:170px}
   .home .selected-grid .work-card:nth-child(3){margin-top:-110px}
   .home .selected-grid .work-card:nth-child(4){margin-top:130px}
-  .home .selected-grid .work-card:nth-child(5){margin-top:-130px}
+  .home .selected-grid .work-card:nth-child(5){margin-top:-160px}
+  .home .selected-grid .work-card:nth-child(6){margin-top:160px}
 }
 
 /* Stillness I: room, gallery, details, series wall */
@@ -111,7 +112,7 @@ body.home .top{background:rgba(255,255,255,.96)}
  .home .selected-grid .work-card:nth-child(8){width:130%;justify-self:end}
  /* Looking Within I left+up: clear of Shared Void III which crosses the gutter (no overlap) */
  .home .selected-grid .work-card--small{width:64%;justify-self:start;margin-top:-190px}
- .home .selected-grid .work-card:nth-child(8){margin-top:80px}
+ .home .selected-grid .work-card:nth-child(8){margin-top:50px}
 }
 @media(max-width:899px){
  /* Looking Within I: painting + caption as one block, centred on mobile */
