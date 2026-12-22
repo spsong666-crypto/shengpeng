@@ -31,8 +31,7 @@ body.home .top{background:rgba(255,255,255,.96)}
   width:min(560px,calc(min(74vh,100svh - 204px)*50/70))}
 .home .hero-figure a{display:block;line-height:0}
 .home .hero-figure img{display:block;width:100%;height:auto}
-.home .caption-enquire{display:inline-block;margin-top:12px;color:#1C1C1B;
-  border-bottom:1px solid #b9b9b4;padding-bottom:2px}
+.home .caption-enquire{display:inline-block;margin-top:12px;color:#1C1C1B;}
 
 /* Selected Works: two columns, clear stagger (right column drops 160px),
    paintings fill the column width, hanging rhythm */
