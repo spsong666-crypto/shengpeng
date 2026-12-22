@@ -109,7 +109,8 @@ body.home .top{background:rgba(255,255,255,.96)}
 @media(min-width:900px){
  .home .selected-grid .work-card:nth-child(8){width:130%;justify-self:end}
  /* Looking Within I left+up: clear of Shared Void III which crosses the gutter (no overlap) */
- .home .selected-grid .work-card--small{width:64%;justify-self:start;margin-top:-120px}
+ .home .selected-grid .work-card--small{width:64%;justify-self:start;margin-top:-190px}
+ .home .selected-grid .work-card:nth-child(8){margin-top:120px}
 }
 @media(max-width:899px){
  .home .selected-grid .work-card--small{width:72%;justify-self:end}
