@@ -139,3 +139,25 @@ body.home .top{background:rgba(255,255,255,.96)}
   text-shadow:0 1px 12px rgba(0,0,0,.4)}
  .home .hero-email{color:#fff;border-bottom-color:rgba(255,255,255,.85)}
 }
+
+/* Mobile v5 rhythm 2026-12-22: short-long-short, quote 4 lines indented,
+   softer scrim, email grouped with caption bottom-left. Desktop untouched:
+   spans inline and quote breaks only apply under 800px via block spans;
+   desktop quote <br> positions differ slightly but wording unchanged. */
+@media(min-width:801px){
+ .home .hero-quote br{display:none}
+ .home .hero-quote .q-in1::before{content:" "}
+}
+@media(max-width:800px){
+ .home .hero-home::before{background:linear-gradient(to bottom,rgba(20,20,18,.30),rgba(20,20,18,.10) 38%,transparent 62%),linear-gradient(to top,rgba(20,20,18,.18),transparent 22%)}
+ .home .hero-copy{position:absolute;top:0;left:0;right:0;padding:92px 24px 0}
+ .home .hero-copy h1{font-size:32px;line-height:1.3;margin:0 0 30px}
+ .home .hero-copy h1 .hl-long{display:block}
+ .home .hero-copy h1 .hl-short{display:block;margin-left:72px}
+ .home .hero-quote{font-size:16.5px;line-height:1.65;margin:22px 0 0}
+ .home .hero-quote .q-in1{display:inline-block;margin-left:28px}
+ .home .hero-quote .q-in2{display:inline-block;margin-left:56px}
+ .home .hero-figure figcaption{bottom:108px}
+ .home .hero-email{position:absolute;left:24px;bottom:76px;color:#fff;
+  text-shadow:0 1px 10px rgba(0,0,0,.45)}
+}
