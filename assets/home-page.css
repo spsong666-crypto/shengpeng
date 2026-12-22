@@ -17,9 +17,9 @@ body.home .top{background:rgba(255,255,255,.96)}
 .home h2{font-family:Georgia,'Times New Roman',serif;font-size:28px;font-weight:400;line-height:1.2;margin:0;color:#1C1C1B}
 
 /* Hero: text + one painting, whole painting visible in first screen */
-.home .hero-home{display:grid;grid-template-columns:minmax(0,400px) auto;
-  column-gap:64px;justify-content:center;align-items:center;
-  padding-top:48px;padding-bottom:0}
+.home .hero-home{display:grid;grid-template-columns:minmax(0,1fr) auto;
+  column-gap:72px;align-items:center;
+  padding-top:32px;padding-bottom:0}
 .home .hero-copy h1{font-family:Georgia,'Times New Roman',serif;
   font-size:48px;font-weight:400;line-height:1.1;letter-spacing:-.02em;
   margin:0 0 32px;color:#1C1C1B}
@@ -27,7 +27,8 @@ body.home .top{background:rgba(255,255,255,.96)}
   line-height:1.6;color:#3d3d3a;margin:0 0 32px;max-width:30ch}
 .home .hero-email{display:inline-block;font-size:14px;color:#1C1C1B;
   border-bottom:1px solid #1C1C1B;padding-bottom:3px}
-.home .hero-figure{margin:0;width:min(560px,calc(70vh*50/70))}
+.home .hero-figure{margin:0;justify-self:end;
+  width:min(560px,calc(min(74vh,100svh - 204px)*50/70))}
 .home .hero-figure a{display:block;line-height:0}
 .home .hero-figure img{display:block;width:100%;height:auto}
 .home .caption-enquire{display:inline-block;margin-top:12px;color:#1C1C1B;
@@ -38,18 +39,15 @@ body.home .top{background:rgba(255,255,255,.96)}
 .home .selected-heading p{font-size:11px;letter-spacing:.14em;
   text-transform:uppercase;color:#6E6E6A;margin:12px 0 0}
 .home .selected-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
-  column-gap:96px;row-gap:96px;align-items:start;margin-top:32px}
+  column-gap:64px;row-gap:96px;align-items:start;margin-top:32px}
 .home .work-card{margin:0;min-width:0}
 .home .artwork-link{display:block;line-height:0;transition:opacity .3s ease}
 .home .artwork-link:hover,.home .artwork-link:focus-visible{opacity:.92}
 .home .work-card img{display:block;width:100%;height:auto}
 .home .work-caption .caption-row{display:block}
 @media(min-width:900px){
-  .home .selected-grid .work-card{max-width:calc(70vh*50/70 - 40px)}
-  .home .selected-grid .work-card:nth-child(odd){width:88%;justify-self:start}
-  .home .selected-grid .work-card:nth-child(even){width:80%;justify-self:end;margin-top:96px}
-  .home .selected-grid .work-card:nth-child(7){width:92%}
-  .home .selected-grid .work-card:nth-child(8){width:64%;justify-self:start}
+  .home .selected-grid .work-card{width:100%}
+  .home .selected-grid .work-card:nth-child(even){margin-top:64px}
 }
 
 /* Stillness I: room, gallery, details, series wall */
