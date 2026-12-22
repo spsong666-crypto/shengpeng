@@ -53,6 +53,7 @@ body.home .top{background:rgba(255,255,255,.96)}
   .home .selected-grid .work-card:nth-child(2){margin-top:290px}
   .home .selected-grid .work-card:nth-child(3){margin-top:-56px}
   .home .selected-grid .work-card:nth-child(4){margin-top:150px}
+  .home .selected-grid .work-card:nth-child(5){margin-top:-72px}
 }
 
 /* Stillness I: room, gallery, details, series wall */
@@ -106,7 +107,7 @@ body.home .top{background:rgba(255,255,255,.96)}
 
 /* Selected size hierarchy 2026-12-22: Shared Void III larger, Looking Within I small (40x30). */
 @media(min-width:900px){
- .home .selected-grid .work-card:nth-child(7){width:130%}
+ .home .selected-grid .work-card:nth-child(8){width:130%;justify-self:end}
  .home .selected-grid .work-card--small{width:64%;justify-self:end}
 }
 @media(max-width:899px){.home .selected-grid .work-card--small{width:72%}}
