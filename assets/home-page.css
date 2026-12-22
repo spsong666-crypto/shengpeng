@@ -173,8 +173,8 @@ body.home .top{background:rgba(255,255,255,.96)}
  .home .hero-quote .q-in1{display:inline-block;margin-left:min(48px,12vw)}
  .home .hero-quote .q-in2{display:inline-block;margin-left:min(96px,24vw)}
  /* caption+email raised clear of bottom Menu capsule */
- .home .hero-figure figcaption{bottom:calc(92px + env(safe-area-inset-bottom))}
- .home .hero-email{position:absolute;left:24px;bottom:calc(64px + env(safe-area-inset-bottom));color:#fff;
+ .home .hero-figure figcaption{bottom:calc(82px + env(safe-area-inset-bottom))}
+ .home .hero-email{position:absolute;left:24px;bottom:calc(54px + env(safe-area-inset-bottom));color:#fff;
   font-size:12.5px;letter-spacing:.08em;line-height:1.15;padding-bottom:2px;
   text-shadow:0 1px 10px rgba(0,0,0,.45)}
  .home .hero-email .email-full{display:none}
