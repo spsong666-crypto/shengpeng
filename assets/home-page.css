@@ -119,3 +119,24 @@ body.home .top{background:rgba(255,255,255,.96)}
  .home .brand-positioning{display:none}
  .home .selected-grid .work-card{width:100%!important;margin-top:0!important;justify-self:stretch}
 }
+
+/* 2026-12-22 alignment fix, preview geometry: ONE shared --pad rail for
+   top bar + hero + sections (was header 1080 vs home 1240 = 80px off each
+   side). Painting right-pinned, height-constrained like preview; quote+email
+   vertically centred as wall label. Hero name removed: brand carries it. */
+.home{--pad:clamp(20px,6vw,96px)}
+.home .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+body.home .top-inner{max-width:none;padding-left:var(--pad);padding-right:var(--pad)}
+.home .hero-home,.home .selected-heading,.home .selected-grid,.home .news-section,.home .home-contact,.home .room-views{max-width:none;padding-left:var(--pad);padding-right:var(--pad)}
+.home .hero-home{grid-template-columns:1fr 1.05fr;column-gap:clamp(32px,6vw,110px);align-items:center;min-height:calc(100svh - 72px);padding-top:24px;padding-bottom:48px}
+.home .hero-copy{padding:8vh 0}
+.home .hero-quote{font-size:26px;font-style:italic;line-height:1.5;max-width:26ch;margin:0 0 36px}
+.home .hero-figure{justify-self:end;width:min(100%,calc((100svh - 210px)*50/70),540px);max-width:540px}
+.home .hero-figure img{max-height:none}
+.home footer{max-width:none;padding-left:var(--pad);padding-right:var(--pad)}
+@media(max-width:899px){
+ .home .hero-home{grid-template-columns:1fr;gap:40px;min-height:0;padding-top:44px;padding-bottom:72px}
+ .home .hero-copy{padding:0}
+ .home .hero-quote{font-size:21px;max-width:34ch;margin-bottom:26px}
+ .home .hero-figure{justify-self:stretch;width:100%;max-width:100%}
+}
