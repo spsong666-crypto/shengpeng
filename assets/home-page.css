@@ -162,6 +162,12 @@ body.home .top{background:rgba(255,255,255,.96)}
  html[lang="en"] .home .hero-quote .q-in1::before,html[lang="de"] .home .hero-quote .q-in1::before{content:" "}
  /* EN desktop quote lines 2026-12-22: settle, / breathe, and stay / a while, held... / and leave... Mobile lines unchanged. */
  html[lang="en"] .home .hero-quote .q-desk{display:block}
+ /* DE desktop rhythm 2026-12-22: h1 three lines (3rd indented, as mobile),
+    quote forced to the mobile five lines. Mobile unchanged. */
+ html[lang="de"] .home .hero-copy h1 .hl-long{display:block}
+ html[lang="de"] .home .hero-copy h1 .hl-short{display:block;margin-left:72px}
+ html[lang="de"] .home .hero-quote .q-desk{display:block}
+ html[lang="de"] .home .hero-quote .q-in1::before{content:none}
 }
 @media(max-width:800px){
  .home .hero-home::before{background:linear-gradient(to bottom,rgba(20,20,18,.30),rgba(20,20,18,.10) 38%,transparent 62%),linear-gradient(to top,rgba(20,20,18,.18),transparent 22%)}
