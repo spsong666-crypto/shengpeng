@@ -35,11 +35,11 @@ body.home .top{background:rgba(255,255,255,.96)}
 
 /* Selected Works: two columns, clear stagger (right column drops 160px),
    paintings fill the column width, hanging rhythm */
-.home .selected-heading{margin-top:128px}
+.home .selected-heading{margin-top:96px}
 .home .selected-heading p{font-size:11px;letter-spacing:.14em;
   text-transform:uppercase;color:#6E6E6A;margin:12px 0 0}
 .home .selected-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
-  column-gap:64px;row-gap:64px;align-items:start;margin-top:32px}
+  column-gap:64px;row-gap:40px;align-items:start;margin-top:32px}
 .home .work-card{margin:0;min-width:0}
 .home .artwork-link{display:block;line-height:0;transition:opacity .3s ease}
 .home .artwork-link:hover,.home .artwork-link:focus-visible{opacity:.92}
@@ -49,15 +49,15 @@ body.home .top{background:rgba(255,255,255,.96)}
   .home .selected-grid .work-card{width:100%}
   /* Stronger stagger 2026-12-22: right column drops more,
      Field of Rest IV (2) lowest, Embrace I (3) pulled up, Embrace II (4) higher */
-  .home .selected-grid .work-card:nth-child(even){margin-top:220px}
+  .home .selected-grid .work-card:nth-child(even){margin-top:190px}
   .home .selected-grid .work-card:nth-child(2){margin-top:170px}
   .home .selected-grid .work-card:nth-child(3){margin-top:-110px}
-  .home .selected-grid .work-card:nth-child(4){margin-top:150px}
+  .home .selected-grid .work-card:nth-child(4){margin-top:130px}
   .home .selected-grid .work-card:nth-child(5){margin-top:-130px}
 }
 
 /* Stillness I: room, gallery, details, series wall */
-.home .room-views{margin-top:128px}
+.home .room-views{margin-top:96px}
 .home .room-views h2{margin-bottom:32px}
 .home .room-views-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
   column-gap:72px;row-gap:96px;align-items:start}
