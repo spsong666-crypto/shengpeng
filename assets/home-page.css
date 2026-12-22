@@ -172,3 +172,28 @@ body.home .top{background:rgba(255,255,255,.96)}
 .home .series-index p{margin:32px 0 0;font-size:14px}
 .home .series-index p a{border-bottom:1px solid #1C1C1B;padding-bottom:3px}
 @media(max-width:899px){.home .series-index{margin-top:88px}.home .series-index ul{grid-template-columns:1fr}}
+
+/* 2026-12-22 hero scale: Stillness I must be the largest painting on
+   the homepage, clearly bigger than any Selected Works card, and fill
+   the right rail so the 1180 container balances (was hero ~521px vs
+   Selected max ~522px at 1440x900, right side empty).
+   Grid 430 + 48 gap + 638 painting column = 1116 inner width.
+   Painting 600px floor on short laptops, up to 638px on tall screens,
+   right-pinned to the rail. Selected cards scaled to max 88% of a
+   510px column (~449px) with wider column gap. */
+.home .hero-home{grid-template-columns:minmax(0,430px) 1fr;column-gap:48px}
+.home .hero-figure{justify-self:end;width:min(638px,max(600px,calc((100svh - 190px)*50/70)));max-width:638px}
+.home .selected-grid{column-gap:96px}
+.home .selected-grid .work-card:nth-child(1){width:81%}
+.home .selected-grid .work-card:nth-child(2){width:88%}
+.home .selected-grid .work-card:nth-child(3){width:74%}
+.home .selected-grid .work-card:nth-child(4){width:84%}
+.home .selected-grid .work-card:nth-child(5){width:77%}
+.home .selected-grid .work-card:nth-child(6){width:88%}
+.home .selected-grid .work-card:nth-child(7){width:72%}
+.home .selected-grid .work-card:nth-child(8){width:67%}
+@media(max-width:899px){
+ .home .hero-home{grid-template-columns:1fr}
+ .home .hero-figure{justify-self:stretch;width:100%;max-width:100%}
+ .home .selected-grid .work-card{width:100%!important}
+}
