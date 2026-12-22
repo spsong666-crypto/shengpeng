@@ -1,10 +1,11 @@
 /* Single source of truth for the site header on every page.
-   Geometry is identical everywhere: 1080px container, 32px inline
-   padding, 72px height. Do not add per-page .top/.top-inner/.brand
+   Geometry is identical everywhere: shared --pad rail
+   clamp(20px,6vw,96px) matching home, 72px height. Do not add per-page .top/.top-inner/.brand
    rules in other stylesheets. */
 html{scrollbar-gutter:stable}
+:root{--pad:clamp(20px,6vw,96px)}
 .top{box-sizing:border-box;width:100%;max-width:none;height:72px;margin:0;padding:0;border:0;background:var(--bg);display:block}
-.top-inner{box-sizing:border-box;width:100%;max-width:1080px;height:72px;margin:0 auto;padding:0 32px;display:flex;justify-content:space-between;align-items:center;min-width:0}
+.top-inner{box-sizing:border-box;width:100%;max-width:none;height:72px;margin:0;padding:0 var(--pad);display:flex;justify-content:space-between;align-items:center;min-width:0}
 .brand{font-family:Arial,Helvetica,sans-serif;font-size:14.5px;font-weight:500;letter-spacing:.15em;text-transform:uppercase;color:#1C1C1B;white-space:nowrap}
 .top nav{display:flex;position:static;align-items:center;flex-direction:row;gap:28px;padding:0;background:transparent;border:0}
 .toggle{display:none}
@@ -24,7 +25,7 @@ html[lang="zh-CN"] .editorial-thesis{font-family:Georgia,"Songti SC","STSong","S
  .top{height:72px}
  .top-inner{height:72px}
  .toggle{display:block;border:0;background:transparent;padding:10px}
- .top nav{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:10px 32px 25px;background:var(--bg);border-bottom:1px solid var(--line)}
+ .top nav{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:10px var(--pad) 25px;background:var(--bg);border-bottom:1px solid var(--line)}
  .top nav.open{display:flex}
  .top nav a{padding:14px 0;border-bottom:1px solid var(--line)}
  .lang-switch{gap:22px;border-bottom:1px solid var(--line)}
@@ -32,8 +33,5 @@ html[lang="zh-CN"] .editorial-thesis{font-family:Georgia,"Songti SC","STSong","S
  .top nav .lang-switch a{border-bottom:0}
 }
 
-/* Footer aligns with the 1080px header/content container on every page. */
-footer{box-sizing:border-box;width:100%;max-width:1080px;margin:0 auto;padding:34px 32px 48px}
-@media(max-width:599px){.top-inner{padding:0 24px}footer{padding-left:24px;padding-right:24px}}
-
-@media(max-width:599px){.top nav{padding-left:24px;padding-right:24px}}
+/* Footer shares the same --pad rail as the header on every page. */
+footer{box-sizing:border-box;width:100%;max-width:none;margin:0;padding:34px var(--pad) 48px}
