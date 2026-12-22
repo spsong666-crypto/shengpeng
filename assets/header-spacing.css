@@ -38,3 +38,11 @@ html[lang="zh-CN"] .editorial-thesis{font-family:Georgia,"Songti SC","STSong","S
 
 /* Footer shares the 1180px container rail with header + content. */
 footer{box-sizing:border-box;width:100%;max-width:var(--container);margin:0 auto;padding:34px var(--pad) 48px}
+
+/* 2026-12-22 caption standard site-wide: 16px from painting to title
+   line, even line spacing, Enquire on its own line 12px below details. */
+figcaption{padding-top:16px;line-height:1.6}
+.home .work-card figcaption.work-caption{padding-top:16px;line-height:1.6}
+.home .hero-figure figcaption,.home .room-view figcaption{padding-top:16px;line-height:1.6}
+.work-figure figcaption{padding-top:16px;line-height:1.6}
+figcaption .caption-enquire{display:inline-block;margin-top:12px}
