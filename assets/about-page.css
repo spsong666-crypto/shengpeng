@@ -98,9 +98,8 @@ body.about .top{background:rgba(255,255,255,.96)}
 
 /* 2026-12-22 preview About content: sec-head, The artist eyebrow,
    Eastern headline, pull quote, two-column CV. */
-.about-head{display:flex;justify-content:space-between;align-items:baseline;gap:24px}
+.about-head{margin-bottom:56px}
 .about-head .about-kicker{margin:0}
-.about-head-sub{margin:0;color:#6E6E6A;font-size:12.5px;letter-spacing:.04em}
 .about-txt h1{font-size:clamp(26px,3vw,40px);font-weight:300;line-height:1.25;margin:16px 0 30px;max-width:16em;color:#222}
 .about-txt p:not(.about-kicker){font-size:15.5px;line-height:1.85;color:#3d3d3d;font-weight:300;max-width:56ch}
 .about-txt .about-quote{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:clamp(20px,2.2vw,27px);line-height:1.5;color:#222;margin:40px 0;max-width:34ch}
