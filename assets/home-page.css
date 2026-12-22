@@ -159,7 +159,7 @@ body.home .top{background:rgba(255,255,255,.96)}
    desktop quote <br> positions differ slightly but wording unchanged. */
 @media(min-width:801px){
  .home .hero-quote br{display:none}
- .home .hero-quote .q-in1::before{content:" "}
+ html[lang="en"] .home .hero-quote .q-in1::before,html[lang="de"] .home .hero-quote .q-in1::before{content:" "}
 }
 @media(max-width:800px){
  .home .hero-home::before{background:linear-gradient(to bottom,rgba(20,20,18,.30),rgba(20,20,18,.10) 38%,transparent 62%),linear-gradient(to top,rgba(20,20,18,.18),transparent 22%)}
@@ -173,6 +173,7 @@ body.home .top{background:rgba(255,255,255,.96)}
  .home .hero-quote{font-size:clamp(14.5px,4.3vw,16.5px);line-height:1.5;margin:0;white-space:nowrap}
  .home .hero-quote .q-in1{display:inline-block;margin-left:min(48px,12vw)}
  .home .hero-quote .q-in2{display:inline-block;margin-left:min(96px,24vw)}
+ .home .hero-quote .q-in3{display:inline-block;margin-left:min(144px,36vw)}
  /* caption+email raised clear of bottom Menu capsule */
  .home .hero-figure figcaption{bottom:calc(82px + env(safe-area-inset-bottom))}
  .home .hero-email{position:absolute;left:24px;bottom:calc(54px + env(safe-area-inset-bottom));color:#fff;
