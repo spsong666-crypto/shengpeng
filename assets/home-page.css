@@ -27,6 +27,7 @@ body.home .top{background:rgba(255,255,255,.96)}
   line-height:1.6;color:#3d3d3a;margin:0 0 32px;max-width:none;text-wrap:balance}
 .home .hero-email{display:inline-block;font-size:14px;color:#1C1C1B;
   border-bottom:1px solid #1C1C1B;padding-bottom:3px}
+.home .hero-email .email-short{display:none}
 .home .hero-figure{margin:0;justify-self:end;
   width:min(576px,52vw)}
 .home .hero-figure a{display:block;line-height:0}
@@ -174,8 +175,10 @@ body.home .top{background:rgba(255,255,255,.96)}
  /* caption+email raised clear of bottom Menu capsule */
  .home .hero-figure figcaption{bottom:calc(92px + env(safe-area-inset-bottom))}
  .home .hero-email{position:absolute;left:24px;bottom:calc(64px + env(safe-area-inset-bottom));color:#fff;
-  line-height:1.15;padding-bottom:1px;
+  font-size:12.5px;letter-spacing:.08em;line-height:1.15;padding-bottom:2px;
   text-shadow:0 1px 10px rgba(0,0,0,.45)}
+ .home .hero-email .email-full{display:none}
+ .home .hero-email .email-short{display:inline}
 }
 
 /* Short phones: keep vow clear of head top, caption clear of chin */
